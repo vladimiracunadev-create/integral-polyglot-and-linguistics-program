@@ -1,0 +1,16 @@
+# Hindi: Dominio
+
+Objetivo: Desarrollar autonomía experta sin equipararla a ser nativo.
+
+Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
+
+- [001 — Hindi: matices semánticos](001.md)
+- [002 — Hindi: estilos y registros](002.md)
+- [003 — Hindi: retórica](003.md)
+- [004 — Hindi: literatura y cultura](004.md)
+- [005 — Hindi: análisis crítico](005.md)
+- [006 — Hindi: dominios especializados](006.md)
+- [007 — Hindi: interpretación y traducción avanzada](007.md)
+- [008 — Hindi: investigación y corpus](008.md)
+- [009 — Hindi: portafolio de dominio](009.md)
+- [010 — Hindi: plan de mantenimiento](010.md)

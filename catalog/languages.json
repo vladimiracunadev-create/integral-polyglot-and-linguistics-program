@@ -1,0 +1,266 @@
+[
+  {
+    "code": "en",
+    "name": "Inglés",
+    "family": "indoeuropea/germánica",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "es",
+    "name": "Español",
+    "family": "indoeuropea/romance",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "pt",
+    "name": "Portugués",
+    "family": "indoeuropea/romance",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "fr",
+    "name": "Francés",
+    "family": "indoeuropea/romance",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "it",
+    "name": "Italiano",
+    "family": "indoeuropea/romance",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "de",
+    "name": "Alemán",
+    "family": "indoeuropea/germánica",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "nl",
+    "name": "Neerlandés",
+    "family": "indoeuropea/germánica",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "ca",
+    "name": "Catalán",
+    "family": "indoeuropea/romance",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "ro",
+    "name": "Rumano",
+    "family": "indoeuropea/romance",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "sv",
+    "name": "Sueco",
+    "family": "indoeuropea/germánica",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "ru",
+    "name": "Ruso",
+    "family": "indoeuropea/eslava",
+    "script": "cirílica",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "uk",
+    "name": "Ucraniano",
+    "family": "indoeuropea/eslava",
+    "script": "cirílica",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "pl",
+    "name": "Polaco",
+    "family": "indoeuropea/eslava",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "el",
+    "name": "Griego moderno",
+    "family": "indoeuropea/helénica",
+    "script": "griega",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "tr",
+    "name": "Turco",
+    "family": "túrquica",
+    "script": "latina",
+    "reference": "A1–C2",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "ar",
+    "name": "Árabe estándar moderno",
+    "family": "afroasiática/semítica",
+    "script": "árabe",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "he",
+    "name": "Hebreo moderno",
+    "family": "afroasiática/semítica",
+    "script": "hebrea",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "fa",
+    "name": "Persa",
+    "family": "indoeuropea/irania",
+    "script": "persoárabe",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "hi",
+    "name": "Hindi",
+    "family": "indoeuropea/indoaria",
+    "script": "devanagari",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "bn",
+    "name": "Bengalí",
+    "family": "indoeuropea/indoaria",
+    "script": "bengalí",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "zh",
+    "name": "Mandarín",
+    "family": "sinotibetana",
+    "script": "hanzi",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "ja",
+    "name": "Japonés",
+    "family": "japónica",
+    "script": "kana y kanji",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "ko",
+    "name": "Coreano",
+    "family": "coreánica",
+    "script": "hangul",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "vi",
+    "name": "Vietnamita",
+    "family": "austroasiática",
+    "script": "latina",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "th",
+    "name": "Tailandés",
+    "family": "kra-dai",
+    "script": "tailandesa",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "id",
+    "name": "Indonesio",
+    "family": "austronesia",
+    "script": "latina",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "sw",
+    "name": "Suajili",
+    "family": "níger-congo/bantú",
+    "script": "latina",
+    "reference": "progresión propia",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "arn",
+    "name": "Mapudungun",
+    "family": "aislada (clasificación habitual)",
+    "script": "grafemarios diversos",
+    "reference": "contextual y comunitaria",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "ay",
+    "name": "Aimara",
+    "family": "aimara",
+    "script": "latina",
+    "reference": "contextual y comunitaria",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "qu",
+    "name": "Quechua",
+    "family": "quechua",
+    "script": "latina (variedades)",
+    "reference": "contextual y comunitaria",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "rap",
+    "name": "Rapa Nui",
+    "family": "austronesia/polinesia",
+    "script": "latina",
+    "reference": "contextual y comunitaria",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "csg",
+    "name": "Lengua de Señas Chilena",
+    "family": "lengua de señas",
+    "script": "visogestual",
+    "reference": "contextual y comunitaria",
+    "status": "propuesta por validar"
+  },
+  {
+    "code": "la",
+    "name": "Latín",
+    "family": "indoeuropea/itálica",
+    "script": "latina",
+    "reference": "lectura histórica",
+    "status": "propuesta por validar"
+  }
+]

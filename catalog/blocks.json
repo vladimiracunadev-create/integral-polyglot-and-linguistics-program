@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "core-01",
+    "title": "Fundamentos del aprendizaje",
+    "track": "core",
+    "objective": "Comprender y aplicar fundamentos del aprendizaje",
+    "count": 9
+  },
+  {
+    "id": "core-02",
+    "title": "Fonética y fonología",
+    "track": "core",
+    "objective": "Comprender y aplicar fonética y fonología",
+    "count": 10
+  },
+  {
+    "id": "core-03",
+    "title": "Gramática y estructura",
+    "track": "core",
+    "objective": "Comprender y aplicar gramática y estructura",
+    "count": 10
+  },
+  {
+    "id": "core-04",
+    "title": "Léxico y semántica",
+    "track": "core",
+    "objective": "Comprender y aplicar léxico y semántica",
+    "count": 8
+  },
+  {
+    "id": "core-05",
+    "title": "Comunicación y discurso",
+    "track": "core",
+    "objective": "Comprender y aplicar comunicación y discurso",
+    "count": 10
+  },
+  {
+    "id": "core-06",
+    "title": "Escrituras y literacidad",
+    "track": "core",
+    "objective": "Comprender y aplicar escrituras y literacidad",
+    "count": 8
+  },
+  {
+    "id": "core-07",
+    "title": "Lingüística histórica y sociolingüística",
+    "track": "core",
+    "objective": "Comprender y aplicar lingüística histórica y sociolingüística",
+    "count": 10
+  },
+  {
+    "id": "core-08",
+    "title": "Lingüística aplicada e investigación",
+    "track": "core",
+    "objective": "Comprender y aplicar lingüística aplicada e investigación",
+    "count": 14
+  },
+  {
+    "id": "core-09",
+    "title": "Tecnología para aprender",
+    "track": "core",
+    "objective": "Comprender y aplicar tecnología para aprender",
+    "count": 10
+  },
+  {
+    "id": "core-10",
+    "title": "Aplicaciones profesionales",
+    "track": "core",
+    "objective": "Comprender y aplicar aplicaciones profesionales",
+    "count": 10
+  },
+  {
+    "id": "en-01",
+    "title": "Inglés: Inicio",
+    "track": "en",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "en-02",
+    "title": "Inglés: Básico",
+    "track": "en",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "en-03",
+    "title": "Inglés: Intermedio",
+    "track": "en",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "en-04",
+    "title": "Inglés: Intermedio avanzado",
+    "track": "en",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "en-05",
+    "title": "Inglés: Avanzado",
+    "track": "en",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "en-06",
+    "title": "Inglés: Dominio",
+    "track": "en",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "es-01",
+    "title": "Español: Inicio",
+    "track": "es",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "es-02",
+    "title": "Español: Básico",
+    "track": "es",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "es-03",
+    "title": "Español: Intermedio",
+    "track": "es",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "es-04",
+    "title": "Español: Intermedio avanzado",
+    "track": "es",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "es-05",
+    "title": "Español: Avanzado",
+    "track": "es",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "es-06",
+    "title": "Español: Dominio",
+    "track": "es",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "pt-01",
+    "title": "Portugués: Inicio",
+    "track": "pt",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "pt-02",
+    "title": "Portugués: Básico",
+    "track": "pt",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "pt-03",
+    "title": "Portugués: Intermedio",
+    "track": "pt",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "pt-04",
+    "title": "Portugués: Intermedio avanzado",
+    "track": "pt",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "pt-05",
+    "title": "Portugués: Avanzado",
+    "track": "pt",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "pt-06",
+    "title": "Portugués: Dominio",
+    "track": "pt",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "fr-01",
+    "title": "Francés: Inicio",
+    "track": "fr",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "fr-02",
+    "title": "Francés: Básico",
+    "track": "fr",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "fr-03",
+    "title": "Francés: Intermedio",
+    "track": "fr",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "fr-04",
+    "title": "Francés: Intermedio avanzado",
+    "track": "fr",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "fr-05",
+    "title": "Francés: Avanzado",
+    "track": "fr",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "fr-06",
+    "title": "Francés: Dominio",
+    "track": "fr",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "it-01",
+    "title": "Italiano: Inicio",
+    "track": "it",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "it-02",
+    "title": "Italiano: Básico",
+    "track": "it",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "it-03",
+    "title": "Italiano: Intermedio",
+    "track": "it",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "it-04",
+    "title": "Italiano: Intermedio avanzado",
+    "track": "it",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "it-05",
+    "title": "Italiano: Avanzado",
+    "track": "it",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "it-06",
+    "title": "Italiano: Dominio",
+    "track": "it",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "de-01",
+    "title": "Alemán: Inicio",
+    "track": "de",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "de-02",
+    "title": "Alemán: Básico",
+    "track": "de",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "de-03",
+    "title": "Alemán: Intermedio",
+    "track": "de",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "de-04",
+    "title": "Alemán: Intermedio avanzado",
+    "track": "de",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "de-05",
+    "title": "Alemán: Avanzado",
+    "track": "de",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "de-06",
+    "title": "Alemán: Dominio",
+    "track": "de",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "nl-01",
+    "title": "Neerlandés: Inicio",
+    "track": "nl",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "nl-02",
+    "title": "Neerlandés: Básico",
+    "track": "nl",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "nl-03",
+    "title": "Neerlandés: Intermedio",
+    "track": "nl",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "nl-04",
+    "title": "Neerlandés: Intermedio avanzado",
+    "track": "nl",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "nl-05",
+    "title": "Neerlandés: Avanzado",
+    "track": "nl",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "nl-06",
+    "title": "Neerlandés: Dominio",
+    "track": "nl",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "ca-01",
+    "title": "Catalán: Inicio",
+    "track": "ca",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "ca-02",
+    "title": "Catalán: Básico",
+    "track": "ca",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "ca-03",
+    "title": "Catalán: Intermedio",
+    "track": "ca",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "ca-04",
+    "title": "Catalán: Intermedio avanzado",
+    "track": "ca",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "ca-05",
+    "title": "Catalán: Avanzado",
+    "track": "ca",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "ca-06",
+    "title": "Catalán: Dominio",
+    "track": "ca",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "ro-01",
+    "title": "Rumano: Inicio",
+    "track": "ro",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "ro-02",
+    "title": "Rumano: Básico",
+    "track": "ro",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "ro-03",
+    "title": "Rumano: Intermedio",
+    "track": "ro",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "ro-04",
+    "title": "Rumano: Intermedio avanzado",
+    "track": "ro",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "ro-05",
+    "title": "Rumano: Avanzado",
+    "track": "ro",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "ro-06",
+    "title": "Rumano: Dominio",
+    "track": "ro",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "sv-01",
+    "title": "Sueco: Inicio",
+    "track": "sv",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "sv-02",
+    "title": "Sueco: Básico",
+    "track": "sv",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "sv-03",
+    "title": "Sueco: Intermedio",
+    "track": "sv",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "sv-04",
+    "title": "Sueco: Intermedio avanzado",
+    "track": "sv",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "sv-05",
+    "title": "Sueco: Avanzado",
+    "track": "sv",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "sv-06",
+    "title": "Sueco: Dominio",
+    "track": "sv",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "ru-01",
+    "title": "Ruso: Inicio",
+    "track": "ru",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "ru-02",
+    "title": "Ruso: Básico",
+    "track": "ru",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "ru-03",
+    "title": "Ruso: Intermedio",
+    "track": "ru",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "ru-04",
+    "title": "Ruso: Intermedio avanzado",
+    "track": "ru",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "ru-05",
+    "title": "Ruso: Avanzado",
+    "track": "ru",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "ru-06",
+    "title": "Ruso: Dominio",
+    "track": "ru",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "uk-01",
+    "title": "Ucraniano: Inicio",
+    "track": "uk",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "uk-02",
+    "title": "Ucraniano: Básico",
+    "track": "uk",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "uk-03",
+    "title": "Ucraniano: Intermedio",
+    "track": "uk",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "uk-04",
+    "title": "Ucraniano: Intermedio avanzado",
+    "track": "uk",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "uk-05",
+    "title": "Ucraniano: Avanzado",
+    "track": "uk",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "uk-06",
+    "title": "Ucraniano: Dominio",
+    "track": "uk",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "pl-01",
+    "title": "Polaco: Inicio",
+    "track": "pl",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "pl-02",
+    "title": "Polaco: Básico",
+    "track": "pl",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "pl-03",
+    "title": "Polaco: Intermedio",
+    "track": "pl",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "pl-04",
+    "title": "Polaco: Intermedio avanzado",
+    "track": "pl",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "pl-05",
+    "title": "Polaco: Avanzado",
+    "track": "pl",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "pl-06",
+    "title": "Polaco: Dominio",
+    "track": "pl",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "el-01",
+    "title": "Griego moderno: Inicio",
+    "track": "el",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "el-02",
+    "title": "Griego moderno: Básico",
+    "track": "el",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "el-03",
+    "title": "Griego moderno: Intermedio",
+    "track": "el",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "el-04",
+    "title": "Griego moderno: Intermedio avanzado",
+    "track": "el",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "el-05",
+    "title": "Griego moderno: Avanzado",
+    "track": "el",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "el-06",
+    "title": "Griego moderno: Dominio",
+    "track": "el",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "tr-01",
+    "title": "Turco: Inicio",
+    "track": "tr",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "tr-02",
+    "title": "Turco: Básico",
+    "track": "tr",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "tr-03",
+    "title": "Turco: Intermedio",
+    "track": "tr",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "tr-04",
+    "title": "Turco: Intermedio avanzado",
+    "track": "tr",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "tr-05",
+    "title": "Turco: Avanzado",
+    "track": "tr",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "tr-06",
+    "title": "Turco: Dominio",
+    "track": "tr",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "ar-01",
+    "title": "Árabe estándar moderno: Inicio",
+    "track": "ar",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "ar-02",
+    "title": "Árabe estándar moderno: Básico",
+    "track": "ar",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "ar-03",
+    "title": "Árabe estándar moderno: Intermedio",
+    "track": "ar",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "ar-04",
+    "title": "Árabe estándar moderno: Intermedio avanzado",
+    "track": "ar",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "ar-05",
+    "title": "Árabe estándar moderno: Avanzado",
+    "track": "ar",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "ar-06",
+    "title": "Árabe estándar moderno: Dominio",
+    "track": "ar",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "he-01",
+    "title": "Hebreo moderno: Inicio",
+    "track": "he",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "he-02",
+    "title": "Hebreo moderno: Básico",
+    "track": "he",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "he-03",
+    "title": "Hebreo moderno: Intermedio",
+    "track": "he",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "he-04",
+    "title": "Hebreo moderno: Intermedio avanzado",
+    "track": "he",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "he-05",
+    "title": "Hebreo moderno: Avanzado",
+    "track": "he",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "he-06",
+    "title": "Hebreo moderno: Dominio",
+    "track": "he",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "fa-01",
+    "title": "Persa: Inicio",
+    "track": "fa",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "fa-02",
+    "title": "Persa: Básico",
+    "track": "fa",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "fa-03",
+    "title": "Persa: Intermedio",
+    "track": "fa",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "fa-04",
+    "title": "Persa: Intermedio avanzado",
+    "track": "fa",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "fa-05",
+    "title": "Persa: Avanzado",
+    "track": "fa",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "fa-06",
+    "title": "Persa: Dominio",
+    "track": "fa",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "hi-01",
+    "title": "Hindi: Inicio",
+    "track": "hi",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "hi-02",
+    "title": "Hindi: Básico",
+    "track": "hi",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "hi-03",
+    "title": "Hindi: Intermedio",
+    "track": "hi",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "hi-04",
+    "title": "Hindi: Intermedio avanzado",
+    "track": "hi",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "hi-05",
+    "title": "Hindi: Avanzado",
+    "track": "hi",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "hi-06",
+    "title": "Hindi: Dominio",
+    "track": "hi",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "bn-01",
+    "title": "Bengalí: Inicio",
+    "track": "bn",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "bn-02",
+    "title": "Bengalí: Básico",
+    "track": "bn",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "bn-03",
+    "title": "Bengalí: Intermedio",
+    "track": "bn",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "bn-04",
+    "title": "Bengalí: Intermedio avanzado",
+    "track": "bn",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "bn-05",
+    "title": "Bengalí: Avanzado",
+    "track": "bn",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "bn-06",
+    "title": "Bengalí: Dominio",
+    "track": "bn",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "zh-01",
+    "title": "Mandarín: Inicio",
+    "track": "zh",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "zh-02",
+    "title": "Mandarín: Básico",
+    "track": "zh",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "zh-03",
+    "title": "Mandarín: Intermedio",
+    "track": "zh",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "zh-04",
+    "title": "Mandarín: Intermedio avanzado",
+    "track": "zh",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "zh-05",
+    "title": "Mandarín: Avanzado",
+    "track": "zh",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "zh-06",
+    "title": "Mandarín: Dominio",
+    "track": "zh",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "ja-01",
+    "title": "Japonés: Inicio",
+    "track": "ja",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "ja-02",
+    "title": "Japonés: Básico",
+    "track": "ja",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "ja-03",
+    "title": "Japonés: Intermedio",
+    "track": "ja",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "ja-04",
+    "title": "Japonés: Intermedio avanzado",
+    "track": "ja",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "ja-05",
+    "title": "Japonés: Avanzado",
+    "track": "ja",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "ja-06",
+    "title": "Japonés: Dominio",
+    "track": "ja",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "ko-01",
+    "title": "Coreano: Inicio",
+    "track": "ko",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "ko-02",
+    "title": "Coreano: Básico",
+    "track": "ko",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "ko-03",
+    "title": "Coreano: Intermedio",
+    "track": "ko",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "ko-04",
+    "title": "Coreano: Intermedio avanzado",
+    "track": "ko",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "ko-05",
+    "title": "Coreano: Avanzado",
+    "track": "ko",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "ko-06",
+    "title": "Coreano: Dominio",
+    "track": "ko",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "vi-01",
+    "title": "Vietnamita: Inicio",
+    "track": "vi",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "vi-02",
+    "title": "Vietnamita: Básico",
+    "track": "vi",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "vi-03",
+    "title": "Vietnamita: Intermedio",
+    "track": "vi",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "vi-04",
+    "title": "Vietnamita: Intermedio avanzado",
+    "track": "vi",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "vi-05",
+    "title": "Vietnamita: Avanzado",
+    "track": "vi",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "vi-06",
+    "title": "Vietnamita: Dominio",
+    "track": "vi",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "th-01",
+    "title": "Tailandés: Inicio",
+    "track": "th",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "th-02",
+    "title": "Tailandés: Básico",
+    "track": "th",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "th-03",
+    "title": "Tailandés: Intermedio",
+    "track": "th",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "th-04",
+    "title": "Tailandés: Intermedio avanzado",
+    "track": "th",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "th-05",
+    "title": "Tailandés: Avanzado",
+    "track": "th",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "th-06",
+    "title": "Tailandés: Dominio",
+    "track": "th",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "id-01",
+    "title": "Indonesio: Inicio",
+    "track": "id",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "id-02",
+    "title": "Indonesio: Básico",
+    "track": "id",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "id-03",
+    "title": "Indonesio: Intermedio",
+    "track": "id",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "id-04",
+    "title": "Indonesio: Intermedio avanzado",
+    "track": "id",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "id-05",
+    "title": "Indonesio: Avanzado",
+    "track": "id",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "id-06",
+    "title": "Indonesio: Dominio",
+    "track": "id",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "sw-01",
+    "title": "Suajili: Inicio",
+    "track": "sw",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "sw-02",
+    "title": "Suajili: Básico",
+    "track": "sw",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "sw-03",
+    "title": "Suajili: Intermedio",
+    "track": "sw",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "sw-04",
+    "title": "Suajili: Intermedio avanzado",
+    "track": "sw",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "sw-05",
+    "title": "Suajili: Avanzado",
+    "track": "sw",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "sw-06",
+    "title": "Suajili: Dominio",
+    "track": "sw",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "arn-01",
+    "title": "Mapudungun: Inicio",
+    "track": "arn",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "arn-02",
+    "title": "Mapudungun: Básico",
+    "track": "arn",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "arn-03",
+    "title": "Mapudungun: Intermedio",
+    "track": "arn",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "arn-04",
+    "title": "Mapudungun: Intermedio avanzado",
+    "track": "arn",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "arn-05",
+    "title": "Mapudungun: Avanzado",
+    "track": "arn",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "arn-06",
+    "title": "Mapudungun: Dominio",
+    "track": "arn",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "ay-01",
+    "title": "Aimara: Inicio",
+    "track": "ay",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "ay-02",
+    "title": "Aimara: Básico",
+    "track": "ay",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "ay-03",
+    "title": "Aimara: Intermedio",
+    "track": "ay",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "ay-04",
+    "title": "Aimara: Intermedio avanzado",
+    "track": "ay",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "ay-05",
+    "title": "Aimara: Avanzado",
+    "track": "ay",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "ay-06",
+    "title": "Aimara: Dominio",
+    "track": "ay",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "qu-01",
+    "title": "Quechua: Inicio",
+    "track": "qu",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "qu-02",
+    "title": "Quechua: Básico",
+    "track": "qu",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "qu-03",
+    "title": "Quechua: Intermedio",
+    "track": "qu",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "qu-04",
+    "title": "Quechua: Intermedio avanzado",
+    "track": "qu",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "qu-05",
+    "title": "Quechua: Avanzado",
+    "track": "qu",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "qu-06",
+    "title": "Quechua: Dominio",
+    "track": "qu",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "rap-01",
+    "title": "Rapa Nui: Inicio",
+    "track": "rap",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "rap-02",
+    "title": "Rapa Nui: Básico",
+    "track": "rap",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "rap-03",
+    "title": "Rapa Nui: Intermedio",
+    "track": "rap",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "rap-04",
+    "title": "Rapa Nui: Intermedio avanzado",
+    "track": "rap",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "rap-05",
+    "title": "Rapa Nui: Avanzado",
+    "track": "rap",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 12
+  },
+  {
+    "id": "rap-06",
+    "title": "Rapa Nui: Dominio",
+    "track": "rap",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "csg-01",
+    "title": "Lengua de Señas Chilena: Inicio",
+    "track": "csg",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 10
+  },
+  {
+    "id": "csg-02",
+    "title": "Lengua de Señas Chilena: Básico",
+    "track": "csg",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 8
+  },
+  {
+    "id": "csg-03",
+    "title": "Lengua de Señas Chilena: Intermedio",
+    "track": "csg",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "csg-04",
+    "title": "Lengua de Señas Chilena: Intermedio avanzado",
+    "track": "csg",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "csg-05",
+    "title": "Lengua de Señas Chilena: Avanzado",
+    "track": "csg",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 11
+  },
+  {
+    "id": "csg-06",
+    "title": "Lengua de Señas Chilena: Dominio",
+    "track": "csg",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 10
+  },
+  {
+    "id": "la-01",
+    "title": "Latín: Inicio",
+    "track": "la",
+    "objective": "Reconocer sonidos o signos, presentarse, entender expresiones esenciales",
+    "count": 8
+  },
+  {
+    "id": "la-02",
+    "title": "Latín: Básico",
+    "track": "la",
+    "objective": "Resolver necesidades frecuentes",
+    "count": 9
+  },
+  {
+    "id": "la-03",
+    "title": "Latín: Intermedio",
+    "track": "la",
+    "objective": "Interactuar con independencia creciente",
+    "count": 10
+  },
+  {
+    "id": "la-04",
+    "title": "Latín: Intermedio avanzado",
+    "track": "la",
+    "objective": "Comprender y expresar ideas complejas",
+    "count": 11
+  },
+  {
+    "id": "la-05",
+    "title": "Latín: Avanzado",
+    "track": "la",
+    "objective": "Actuar en contextos académicos y profesionales",
+    "count": 13
+  },
+  {
+    "id": "la-06",
+    "title": "Latín: Dominio",
+    "track": "la",
+    "objective": "Desarrollar autonomía experta sin equipararla a ser nativo",
+    "count": 11
+  }
+]

@@ -1,0 +1,2106 @@
+id,block,number,title,track,status
+core-01-001,core-01,1,Adquisición de L1 y L2,core,planificada
+core-01-002,core-01,2,Memoria y recuperación,core,planificada
+core-01-003,core-01,3,Input comprensible,core,planificada
+core-01-004,core-01,4,Práctica espaciada,core,planificada
+core-01-005,core-01,5,Interferencia y transferencia,core,planificada
+core-01-006,core-01,6,Motivación y hábitos,core,planificada
+core-01-007,core-01,7,Autonomía y diagnóstico,core,planificada
+core-01-008,core-01,8,Estrategias poliglotas,core,planificada
+core-01-009,core-01,9,"Aprendizaje en infancia, adultez y vejez",core,planificada
+core-02-001,core-02,1,AFI y articulación,core,planificada
+core-02-002,core-02,2,Vocales y consonantes,core,planificada
+core-02-003,core-02,3,Pares mínimos,core,planificada
+core-02-004,core-02,4,Prosodia y ritmo,core,planificada
+core-02-005,core-02,5,Tono y acento,core,planificada
+core-02-006,core-02,6,Alófonos,core,planificada
+core-02-007,core-02,7,Percepción auditiva,core,planificada
+core-02-008,core-02,8,Transcripción fonética,core,planificada
+core-02-009,core-02,9,Variación dialectal,core,planificada
+core-02-010,core-02,10,Entrenamiento de pronunciación sin eliminar la identidad,core,planificada
+core-03-001,core-03,1,Morfología,core,planificada
+core-03-002,core-03,2,Sintaxis,core,planificada
+core-03-003,core-03,3,Orden de palabras,core,planificada
+core-03-004,core-03,4,Concordancia,core,planificada
+core-03-005,core-03,5,Caso,core,planificada
+core-03-006,core-03,6,Aspecto y tiempo,core,planificada
+core-03-007,core-03,7,Modalidad,core,planificada
+core-03-008,core-03,8,Negación e interrogación,core,planificada
+core-03-009,core-03,9,Tipología lingüística,core,planificada
+core-03-010,core-03,10,Gramática comparada,core,planificada
+core-04-001,core-04,1,Frecuencia y cobertura,core,planificada
+core-04-002,core-04,2,Colocaciones,core,planificada
+core-04-003,core-04,3,Polisemia,core,planificada
+core-04-004,core-04,4,Cognados y falsos amigos,core,planificada
+core-04-005,core-04,5,Campos semánticos,core,planificada
+core-04-006,core-04,6,Idiomas y expresiones,core,planificada
+core-04-007,core-04,7,Diccionarios y corpus,core,planificada
+core-04-008,core-04,8,Terminología especializada,core,planificada
+core-05-001,core-05,1,Comprensión oral,core,planificada
+core-05-002,core-05,2,Lectura extensiva e intensiva,core,planificada
+core-05-003,core-05,3,Conversación,core,planificada
+core-05-004,core-05,4,Escritura,core,planificada
+core-05-005,core-05,5,Pragmática,core,planificada
+core-05-006,core-05,6,Registro y cortesía,core,planificada
+core-05-007,core-05,7,Narración,core,planificada
+core-05-008,core-05,8,Argumentación,core,planificada
+core-05-009,core-05,9,Mediación,core,planificada
+core-05-010,core-05,10,Comunicación intercultural,core,planificada
+core-06-001,core-06,1,Alfabetos,core,planificada
+core-06-002,core-06,2,Abjads,core,planificada
+core-06-003,core-06,3,Abugidas,core,planificada
+core-06-004,core-06,4,Silabarios,core,planificada
+core-06-005,core-06,5,Logografías,core,planificada
+core-06-006,core-06,6,Transliteración,core,planificada
+core-06-007,core-06,7,Caligrafía y escritura digital,core,planificada
+core-06-008,core-06,8,Ortografía y convenciones,core,planificada
+core-07-001,core-07,1,Familias lingüísticas,core,planificada
+core-07-002,core-07,2,Cambio fonológico,core,planificada
+core-07-003,core-07,3,Reconstrucción,core,planificada
+core-07-004,core-07,4,Contacto y préstamos,core,planificada
+core-07-005,core-07,5,Dialectos,core,planificada
+core-07-006,core-07,6,Bilingüismo,core,planificada
+core-07-007,core-07,7,Lenguas en peligro,core,planificada
+core-07-008,core-07,8,Política lingüística,core,planificada
+core-07-009,core-07,9,Variación social,core,planificada
+core-07-010,core-07,10,Documentación ética,core,planificada
+core-08-001,core-08,1,Diseño de currículo,core,planificada
+core-08-002,core-08,2,Evaluación formativa,core,planificada
+core-08-003,core-08,3,Marco MCER y sus límites,core,planificada
+core-08-004,core-08,4,Análisis de errores,core,planificada
+core-08-005,core-08,5,Corpus anotados,core,planificada
+core-08-006,core-08,6,Psicolingüística,core,planificada
+core-08-007,core-08,7,Neurolingüística,core,planificada
+core-08-008,core-08,8,Métodos cuantitativos,core,planificada
+core-08-009,core-08,9,Diseño experimental,core,planificada
+core-08-010,core-08,10,Lingüística computacional,core,planificada
+core-08-011,core-08,11,Traducción e interpretación,core,planificada
+core-08-012,core-08,12,Accesibilidad comunicativa,core,planificada
+core-08-013,core-08,13,Ética de IA lingüística,core,planificada
+core-08-014,core-08,14,Investigación reproducible,core,planificada
+core-09-001,core-09,1,SRS y tarjetas,core,planificada
+core-09-002,core-09,2,Audio y control de velocidad,core,planificada
+core-09-003,core-09,3,ASR y limitaciones,core,planificada
+core-09-004,core-09,4,TTS y limitaciones,core,planificada
+core-09-005,core-09,5,Diccionarios electrónicos,core,planificada
+core-09-006,core-09,6,Corpus y concordancias,core,planificada
+core-09-007,core-09,7,Tutor IA y retroalimentación,core,planificada
+core-09-008,core-09,8,Evaluación de traducción automática,core,planificada
+core-09-009,core-09,9,Recursos offline,core,planificada
+core-09-010,core-09,10,"Privacidad, consentimiento y licencias",core,planificada
+core-10-001,core-10,1,Conversación laboral,core,planificada
+core-10-002,core-10,2,Entrevistas,core,planificada
+core-10-003,core-10,3,Inglés técnico TI,core,planificada
+core-10-004,core-10,4,Negociación,core,planificada
+core-10-005,core-10,5,Presentaciones,core,planificada
+core-10-006,core-10,6,Escritura académica,core,planificada
+core-10-007,core-10,7,Lectura científica,core,planificada
+core-10-008,core-10,8,Viajes,core,planificada
+core-10-009,core-10,9,Traducción especializada,core,planificada
+core-10-010,core-10,10,Mantenimiento multilingüe,core,planificada
+en-01-001,en-01,1,Inglés: sistema de escritura o señas,en,planificada
+en-01-002,en-01,2,Inglés: sonidos o parámetros gestuales,en,planificada
+en-01-003,en-01,3,Inglés: saludos y presentación,en,planificada
+en-01-004,en-01,4,"Inglés: números, fechas y tiempo",en,planificada
+en-01-005,en-01,5,Inglés: objetos cotidianos,en,planificada
+en-01-006,en-01,6,Inglés: preguntas básicas,en,planificada
+en-01-007,en-01,7,Inglés: negación y afirmación,en,planificada
+en-01-008,en-01,8,Inglés: interacciones de supervivencia,en,planificada
+en-02-001,en-02,1,Inglés: familia y rutinas,en,planificada
+en-02-002,en-02,2,Inglés: lugares y desplazamientos,en,planificada
+en-02-003,en-02,3,Inglés: compras y servicios,en,planificada
+en-02-004,en-02,4,Inglés: pasado y futuro según la lengua,en,planificada
+en-02-005,en-02,5,Inglés: descripciones,en,planificada
+en-02-006,en-02,6,Inglés: comprensión de mensajes,en,planificada
+en-02-007,en-02,7,Inglés: conversaciones cotidianas,en,planificada
+en-02-008,en-02,8,Inglés: lectura y producción breve,en,planificada
+en-02-009,en-02,9,Inglés: repaso integrado,en,planificada
+en-03-001,en-03,1,Inglés: narrar experiencias,en,planificada
+en-03-002,en-03,2,Inglés: opiniones y argumentos,en,planificada
+en-03-003,en-03,3,Inglés: medios y noticias,en,planificada
+en-03-004,en-03,4,Inglés: conectores,en,planificada
+en-03-005,en-03,5,Inglés: matices temporales y aspectuales,en,planificada
+en-03-006,en-03,6,Inglés: registro informal y formal,en,planificada
+en-03-007,en-03,7,Inglés: conversación espontánea,en,planificada
+en-03-008,en-03,8,Inglés: escritura funcional,en,planificada
+en-03-009,en-03,9,Inglés: variación regional,en,planificada
+en-03-010,en-03,10,Inglés: proyecto de interacción,en,planificada
+en-04-001,en-04,1,Inglés: discursos extensos,en,planificada
+en-04-002,en-04,2,Inglés: inferencia contextual,en,planificada
+en-04-003,en-04,3,Inglés: debate,en,planificada
+en-04-004,en-04,4,Inglés: textos técnicos,en,planificada
+en-04-005,en-04,5,Inglés: escritura argumentativa,en,planificada
+en-04-006,en-04,6,Inglés: colocaciones y expresiones,en,planificada
+en-04-007,en-04,7,Inglés: reparación comunicativa,en,planificada
+en-04-008,en-04,8,Inglés: mediación y síntesis,en,planificada
+en-04-009,en-04,9,Inglés: variación sociocultural,en,planificada
+en-04-010,en-04,10,Inglés: proyecto profesional,en,planificada
+en-04-011,en-04,11,Inglés: evaluación integrada,en,planificada
+en-05-001,en-05,1,Inglés: lectura especializada,en,planificada
+en-05-002,en-05,2,Inglés: pronunciación o producción gestual avanzada,en,planificada
+en-05-003,en-05,3,Inglés: subtexto y pragmática,en,planificada
+en-05-004,en-05,4,Inglés: presentaciones,en,planificada
+en-05-005,en-05,5,Inglés: redacción profesional,en,planificada
+en-05-006,en-05,6,Inglés: negociación,en,planificada
+en-05-007,en-05,7,Inglés: géneros académicos,en,planificada
+en-05-008,en-05,8,Inglés: traducción y mediación,en,planificada
+en-05-009,en-05,9,Inglés: corpus auténticos,en,planificada
+en-05-010,en-05,10,Inglés: proyecto de especialidad,en,planificada
+en-05-011,en-05,11,Inglés: edición y revisión,en,planificada
+en-05-012,en-05,12,Inglés: evaluación auténtica,en,planificada
+en-06-001,en-06,1,Inglés: matices semánticos,en,planificada
+en-06-002,en-06,2,Inglés: estilos y registros,en,planificada
+en-06-003,en-06,3,Inglés: retórica,en,planificada
+en-06-004,en-06,4,Inglés: literatura y cultura,en,planificada
+en-06-005,en-06,5,Inglés: análisis crítico,en,planificada
+en-06-006,en-06,6,Inglés: dominios especializados,en,planificada
+en-06-007,en-06,7,Inglés: interpretación y traducción avanzada,en,planificada
+en-06-008,en-06,8,Inglés: investigación y corpus,en,planificada
+en-06-009,en-06,9,Inglés: portafolio de dominio,en,planificada
+en-06-010,en-06,10,Inglés: plan de mantenimiento,en,planificada
+es-01-001,es-01,1,Español: sistema de escritura o señas,es,planificada
+es-01-002,es-01,2,Español: sonidos o parámetros gestuales,es,planificada
+es-01-003,es-01,3,Español: saludos y presentación,es,planificada
+es-01-004,es-01,4,"Español: números, fechas y tiempo",es,planificada
+es-01-005,es-01,5,Español: objetos cotidianos,es,planificada
+es-01-006,es-01,6,Español: preguntas básicas,es,planificada
+es-01-007,es-01,7,Español: negación y afirmación,es,planificada
+es-01-008,es-01,8,Español: interacciones de supervivencia,es,planificada
+es-02-001,es-02,1,Español: familia y rutinas,es,planificada
+es-02-002,es-02,2,Español: lugares y desplazamientos,es,planificada
+es-02-003,es-02,3,Español: compras y servicios,es,planificada
+es-02-004,es-02,4,Español: pasado y futuro según la lengua,es,planificada
+es-02-005,es-02,5,Español: descripciones,es,planificada
+es-02-006,es-02,6,Español: comprensión de mensajes,es,planificada
+es-02-007,es-02,7,Español: conversaciones cotidianas,es,planificada
+es-02-008,es-02,8,Español: lectura y producción breve,es,planificada
+es-02-009,es-02,9,Español: repaso integrado,es,planificada
+es-03-001,es-03,1,Español: narrar experiencias,es,planificada
+es-03-002,es-03,2,Español: opiniones y argumentos,es,planificada
+es-03-003,es-03,3,Español: medios y noticias,es,planificada
+es-03-004,es-03,4,Español: conectores,es,planificada
+es-03-005,es-03,5,Español: matices temporales y aspectuales,es,planificada
+es-03-006,es-03,6,Español: registro informal y formal,es,planificada
+es-03-007,es-03,7,Español: conversación espontánea,es,planificada
+es-03-008,es-03,8,Español: escritura funcional,es,planificada
+es-03-009,es-03,9,Español: variación regional,es,planificada
+es-03-010,es-03,10,Español: proyecto de interacción,es,planificada
+es-04-001,es-04,1,Español: discursos extensos,es,planificada
+es-04-002,es-04,2,Español: inferencia contextual,es,planificada
+es-04-003,es-04,3,Español: debate,es,planificada
+es-04-004,es-04,4,Español: textos técnicos,es,planificada
+es-04-005,es-04,5,Español: escritura argumentativa,es,planificada
+es-04-006,es-04,6,Español: colocaciones y expresiones,es,planificada
+es-04-007,es-04,7,Español: reparación comunicativa,es,planificada
+es-04-008,es-04,8,Español: mediación y síntesis,es,planificada
+es-04-009,es-04,9,Español: variación sociocultural,es,planificada
+es-04-010,es-04,10,Español: proyecto profesional,es,planificada
+es-04-011,es-04,11,Español: evaluación integrada,es,planificada
+es-05-001,es-05,1,Español: lectura especializada,es,planificada
+es-05-002,es-05,2,Español: pronunciación o producción gestual avanzada,es,planificada
+es-05-003,es-05,3,Español: subtexto y pragmática,es,planificada
+es-05-004,es-05,4,Español: presentaciones,es,planificada
+es-05-005,es-05,5,Español: redacción profesional,es,planificada
+es-05-006,es-05,6,Español: negociación,es,planificada
+es-05-007,es-05,7,Español: géneros académicos,es,planificada
+es-05-008,es-05,8,Español: traducción y mediación,es,planificada
+es-05-009,es-05,9,Español: corpus auténticos,es,planificada
+es-05-010,es-05,10,Español: proyecto de especialidad,es,planificada
+es-05-011,es-05,11,Español: edición y revisión,es,planificada
+es-05-012,es-05,12,Español: evaluación auténtica,es,planificada
+es-06-001,es-06,1,Español: matices semánticos,es,planificada
+es-06-002,es-06,2,Español: estilos y registros,es,planificada
+es-06-003,es-06,3,Español: retórica,es,planificada
+es-06-004,es-06,4,Español: literatura y cultura,es,planificada
+es-06-005,es-06,5,Español: análisis crítico,es,planificada
+es-06-006,es-06,6,Español: dominios especializados,es,planificada
+es-06-007,es-06,7,Español: interpretación y traducción avanzada,es,planificada
+es-06-008,es-06,8,Español: investigación y corpus,es,planificada
+es-06-009,es-06,9,Español: portafolio de dominio,es,planificada
+es-06-010,es-06,10,Español: plan de mantenimiento,es,planificada
+pt-01-001,pt-01,1,Portugués: sistema de escritura o señas,pt,planificada
+pt-01-002,pt-01,2,Portugués: sonidos o parámetros gestuales,pt,planificada
+pt-01-003,pt-01,3,Portugués: saludos y presentación,pt,planificada
+pt-01-004,pt-01,4,"Portugués: números, fechas y tiempo",pt,planificada
+pt-01-005,pt-01,5,Portugués: objetos cotidianos,pt,planificada
+pt-01-006,pt-01,6,Portugués: preguntas básicas,pt,planificada
+pt-01-007,pt-01,7,Portugués: negación y afirmación,pt,planificada
+pt-01-008,pt-01,8,Portugués: interacciones de supervivencia,pt,planificada
+pt-02-001,pt-02,1,Portugués: familia y rutinas,pt,planificada
+pt-02-002,pt-02,2,Portugués: lugares y desplazamientos,pt,planificada
+pt-02-003,pt-02,3,Portugués: compras y servicios,pt,planificada
+pt-02-004,pt-02,4,Portugués: pasado y futuro según la lengua,pt,planificada
+pt-02-005,pt-02,5,Portugués: descripciones,pt,planificada
+pt-02-006,pt-02,6,Portugués: comprensión de mensajes,pt,planificada
+pt-02-007,pt-02,7,Portugués: conversaciones cotidianas,pt,planificada
+pt-02-008,pt-02,8,Portugués: lectura y producción breve,pt,planificada
+pt-02-009,pt-02,9,Portugués: repaso integrado,pt,planificada
+pt-03-001,pt-03,1,Portugués: narrar experiencias,pt,planificada
+pt-03-002,pt-03,2,Portugués: opiniones y argumentos,pt,planificada
+pt-03-003,pt-03,3,Portugués: medios y noticias,pt,planificada
+pt-03-004,pt-03,4,Portugués: conectores,pt,planificada
+pt-03-005,pt-03,5,Portugués: matices temporales y aspectuales,pt,planificada
+pt-03-006,pt-03,6,Portugués: registro informal y formal,pt,planificada
+pt-03-007,pt-03,7,Portugués: conversación espontánea,pt,planificada
+pt-03-008,pt-03,8,Portugués: escritura funcional,pt,planificada
+pt-03-009,pt-03,9,Portugués: variación regional,pt,planificada
+pt-03-010,pt-03,10,Portugués: proyecto de interacción,pt,planificada
+pt-04-001,pt-04,1,Portugués: discursos extensos,pt,planificada
+pt-04-002,pt-04,2,Portugués: inferencia contextual,pt,planificada
+pt-04-003,pt-04,3,Portugués: debate,pt,planificada
+pt-04-004,pt-04,4,Portugués: textos técnicos,pt,planificada
+pt-04-005,pt-04,5,Portugués: escritura argumentativa,pt,planificada
+pt-04-006,pt-04,6,Portugués: colocaciones y expresiones,pt,planificada
+pt-04-007,pt-04,7,Portugués: reparación comunicativa,pt,planificada
+pt-04-008,pt-04,8,Portugués: mediación y síntesis,pt,planificada
+pt-04-009,pt-04,9,Portugués: variación sociocultural,pt,planificada
+pt-04-010,pt-04,10,Portugués: proyecto profesional,pt,planificada
+pt-04-011,pt-04,11,Portugués: evaluación integrada,pt,planificada
+pt-05-001,pt-05,1,Portugués: lectura especializada,pt,planificada
+pt-05-002,pt-05,2,Portugués: pronunciación o producción gestual avanzada,pt,planificada
+pt-05-003,pt-05,3,Portugués: subtexto y pragmática,pt,planificada
+pt-05-004,pt-05,4,Portugués: presentaciones,pt,planificada
+pt-05-005,pt-05,5,Portugués: redacción profesional,pt,planificada
+pt-05-006,pt-05,6,Portugués: negociación,pt,planificada
+pt-05-007,pt-05,7,Portugués: géneros académicos,pt,planificada
+pt-05-008,pt-05,8,Portugués: traducción y mediación,pt,planificada
+pt-05-009,pt-05,9,Portugués: corpus auténticos,pt,planificada
+pt-05-010,pt-05,10,Portugués: proyecto de especialidad,pt,planificada
+pt-05-011,pt-05,11,Portugués: edición y revisión,pt,planificada
+pt-05-012,pt-05,12,Portugués: evaluación auténtica,pt,planificada
+pt-06-001,pt-06,1,Portugués: matices semánticos,pt,planificada
+pt-06-002,pt-06,2,Portugués: estilos y registros,pt,planificada
+pt-06-003,pt-06,3,Portugués: retórica,pt,planificada
+pt-06-004,pt-06,4,Portugués: literatura y cultura,pt,planificada
+pt-06-005,pt-06,5,Portugués: análisis crítico,pt,planificada
+pt-06-006,pt-06,6,Portugués: dominios especializados,pt,planificada
+pt-06-007,pt-06,7,Portugués: interpretación y traducción avanzada,pt,planificada
+pt-06-008,pt-06,8,Portugués: investigación y corpus,pt,planificada
+pt-06-009,pt-06,9,Portugués: portafolio de dominio,pt,planificada
+pt-06-010,pt-06,10,Portugués: plan de mantenimiento,pt,planificada
+fr-01-001,fr-01,1,Francés: sistema de escritura o señas,fr,planificada
+fr-01-002,fr-01,2,Francés: sonidos o parámetros gestuales,fr,planificada
+fr-01-003,fr-01,3,Francés: saludos y presentación,fr,planificada
+fr-01-004,fr-01,4,"Francés: números, fechas y tiempo",fr,planificada
+fr-01-005,fr-01,5,Francés: objetos cotidianos,fr,planificada
+fr-01-006,fr-01,6,Francés: preguntas básicas,fr,planificada
+fr-01-007,fr-01,7,Francés: negación y afirmación,fr,planificada
+fr-01-008,fr-01,8,Francés: interacciones de supervivencia,fr,planificada
+fr-02-001,fr-02,1,Francés: familia y rutinas,fr,planificada
+fr-02-002,fr-02,2,Francés: lugares y desplazamientos,fr,planificada
+fr-02-003,fr-02,3,Francés: compras y servicios,fr,planificada
+fr-02-004,fr-02,4,Francés: pasado y futuro según la lengua,fr,planificada
+fr-02-005,fr-02,5,Francés: descripciones,fr,planificada
+fr-02-006,fr-02,6,Francés: comprensión de mensajes,fr,planificada
+fr-02-007,fr-02,7,Francés: conversaciones cotidianas,fr,planificada
+fr-02-008,fr-02,8,Francés: lectura y producción breve,fr,planificada
+fr-02-009,fr-02,9,Francés: repaso integrado,fr,planificada
+fr-03-001,fr-03,1,Francés: narrar experiencias,fr,planificada
+fr-03-002,fr-03,2,Francés: opiniones y argumentos,fr,planificada
+fr-03-003,fr-03,3,Francés: medios y noticias,fr,planificada
+fr-03-004,fr-03,4,Francés: conectores,fr,planificada
+fr-03-005,fr-03,5,Francés: matices temporales y aspectuales,fr,planificada
+fr-03-006,fr-03,6,Francés: registro informal y formal,fr,planificada
+fr-03-007,fr-03,7,Francés: conversación espontánea,fr,planificada
+fr-03-008,fr-03,8,Francés: escritura funcional,fr,planificada
+fr-03-009,fr-03,9,Francés: variación regional,fr,planificada
+fr-03-010,fr-03,10,Francés: proyecto de interacción,fr,planificada
+fr-04-001,fr-04,1,Francés: discursos extensos,fr,planificada
+fr-04-002,fr-04,2,Francés: inferencia contextual,fr,planificada
+fr-04-003,fr-04,3,Francés: debate,fr,planificada
+fr-04-004,fr-04,4,Francés: textos técnicos,fr,planificada
+fr-04-005,fr-04,5,Francés: escritura argumentativa,fr,planificada
+fr-04-006,fr-04,6,Francés: colocaciones y expresiones,fr,planificada
+fr-04-007,fr-04,7,Francés: reparación comunicativa,fr,planificada
+fr-04-008,fr-04,8,Francés: mediación y síntesis,fr,planificada
+fr-04-009,fr-04,9,Francés: variación sociocultural,fr,planificada
+fr-04-010,fr-04,10,Francés: proyecto profesional,fr,planificada
+fr-04-011,fr-04,11,Francés: evaluación integrada,fr,planificada
+fr-05-001,fr-05,1,Francés: lectura especializada,fr,planificada
+fr-05-002,fr-05,2,Francés: pronunciación o producción gestual avanzada,fr,planificada
+fr-05-003,fr-05,3,Francés: subtexto y pragmática,fr,planificada
+fr-05-004,fr-05,4,Francés: presentaciones,fr,planificada
+fr-05-005,fr-05,5,Francés: redacción profesional,fr,planificada
+fr-05-006,fr-05,6,Francés: negociación,fr,planificada
+fr-05-007,fr-05,7,Francés: géneros académicos,fr,planificada
+fr-05-008,fr-05,8,Francés: traducción y mediación,fr,planificada
+fr-05-009,fr-05,9,Francés: corpus auténticos,fr,planificada
+fr-05-010,fr-05,10,Francés: proyecto de especialidad,fr,planificada
+fr-05-011,fr-05,11,Francés: edición y revisión,fr,planificada
+fr-05-012,fr-05,12,Francés: evaluación auténtica,fr,planificada
+fr-06-001,fr-06,1,Francés: matices semánticos,fr,planificada
+fr-06-002,fr-06,2,Francés: estilos y registros,fr,planificada
+fr-06-003,fr-06,3,Francés: retórica,fr,planificada
+fr-06-004,fr-06,4,Francés: literatura y cultura,fr,planificada
+fr-06-005,fr-06,5,Francés: análisis crítico,fr,planificada
+fr-06-006,fr-06,6,Francés: dominios especializados,fr,planificada
+fr-06-007,fr-06,7,Francés: interpretación y traducción avanzada,fr,planificada
+fr-06-008,fr-06,8,Francés: investigación y corpus,fr,planificada
+fr-06-009,fr-06,9,Francés: portafolio de dominio,fr,planificada
+fr-06-010,fr-06,10,Francés: plan de mantenimiento,fr,planificada
+it-01-001,it-01,1,Italiano: sistema de escritura o señas,it,planificada
+it-01-002,it-01,2,Italiano: sonidos o parámetros gestuales,it,planificada
+it-01-003,it-01,3,Italiano: saludos y presentación,it,planificada
+it-01-004,it-01,4,"Italiano: números, fechas y tiempo",it,planificada
+it-01-005,it-01,5,Italiano: objetos cotidianos,it,planificada
+it-01-006,it-01,6,Italiano: preguntas básicas,it,planificada
+it-01-007,it-01,7,Italiano: negación y afirmación,it,planificada
+it-01-008,it-01,8,Italiano: interacciones de supervivencia,it,planificada
+it-02-001,it-02,1,Italiano: familia y rutinas,it,planificada
+it-02-002,it-02,2,Italiano: lugares y desplazamientos,it,planificada
+it-02-003,it-02,3,Italiano: compras y servicios,it,planificada
+it-02-004,it-02,4,Italiano: pasado y futuro según la lengua,it,planificada
+it-02-005,it-02,5,Italiano: descripciones,it,planificada
+it-02-006,it-02,6,Italiano: comprensión de mensajes,it,planificada
+it-02-007,it-02,7,Italiano: conversaciones cotidianas,it,planificada
+it-02-008,it-02,8,Italiano: lectura y producción breve,it,planificada
+it-02-009,it-02,9,Italiano: repaso integrado,it,planificada
+it-03-001,it-03,1,Italiano: narrar experiencias,it,planificada
+it-03-002,it-03,2,Italiano: opiniones y argumentos,it,planificada
+it-03-003,it-03,3,Italiano: medios y noticias,it,planificada
+it-03-004,it-03,4,Italiano: conectores,it,planificada
+it-03-005,it-03,5,Italiano: matices temporales y aspectuales,it,planificada
+it-03-006,it-03,6,Italiano: registro informal y formal,it,planificada
+it-03-007,it-03,7,Italiano: conversación espontánea,it,planificada
+it-03-008,it-03,8,Italiano: escritura funcional,it,planificada
+it-03-009,it-03,9,Italiano: variación regional,it,planificada
+it-03-010,it-03,10,Italiano: proyecto de interacción,it,planificada
+it-04-001,it-04,1,Italiano: discursos extensos,it,planificada
+it-04-002,it-04,2,Italiano: inferencia contextual,it,planificada
+it-04-003,it-04,3,Italiano: debate,it,planificada
+it-04-004,it-04,4,Italiano: textos técnicos,it,planificada
+it-04-005,it-04,5,Italiano: escritura argumentativa,it,planificada
+it-04-006,it-04,6,Italiano: colocaciones y expresiones,it,planificada
+it-04-007,it-04,7,Italiano: reparación comunicativa,it,planificada
+it-04-008,it-04,8,Italiano: mediación y síntesis,it,planificada
+it-04-009,it-04,9,Italiano: variación sociocultural,it,planificada
+it-04-010,it-04,10,Italiano: proyecto profesional,it,planificada
+it-04-011,it-04,11,Italiano: evaluación integrada,it,planificada
+it-05-001,it-05,1,Italiano: lectura especializada,it,planificada
+it-05-002,it-05,2,Italiano: pronunciación o producción gestual avanzada,it,planificada
+it-05-003,it-05,3,Italiano: subtexto y pragmática,it,planificada
+it-05-004,it-05,4,Italiano: presentaciones,it,planificada
+it-05-005,it-05,5,Italiano: redacción profesional,it,planificada
+it-05-006,it-05,6,Italiano: negociación,it,planificada
+it-05-007,it-05,7,Italiano: géneros académicos,it,planificada
+it-05-008,it-05,8,Italiano: traducción y mediación,it,planificada
+it-05-009,it-05,9,Italiano: corpus auténticos,it,planificada
+it-05-010,it-05,10,Italiano: proyecto de especialidad,it,planificada
+it-05-011,it-05,11,Italiano: edición y revisión,it,planificada
+it-05-012,it-05,12,Italiano: evaluación auténtica,it,planificada
+it-06-001,it-06,1,Italiano: matices semánticos,it,planificada
+it-06-002,it-06,2,Italiano: estilos y registros,it,planificada
+it-06-003,it-06,3,Italiano: retórica,it,planificada
+it-06-004,it-06,4,Italiano: literatura y cultura,it,planificada
+it-06-005,it-06,5,Italiano: análisis crítico,it,planificada
+it-06-006,it-06,6,Italiano: dominios especializados,it,planificada
+it-06-007,it-06,7,Italiano: interpretación y traducción avanzada,it,planificada
+it-06-008,it-06,8,Italiano: investigación y corpus,it,planificada
+it-06-009,it-06,9,Italiano: portafolio de dominio,it,planificada
+it-06-010,it-06,10,Italiano: plan de mantenimiento,it,planificada
+de-01-001,de-01,1,Alemán: sistema de escritura o señas,de,planificada
+de-01-002,de-01,2,Alemán: sonidos o parámetros gestuales,de,planificada
+de-01-003,de-01,3,Alemán: saludos y presentación,de,planificada
+de-01-004,de-01,4,"Alemán: números, fechas y tiempo",de,planificada
+de-01-005,de-01,5,Alemán: objetos cotidianos,de,planificada
+de-01-006,de-01,6,Alemán: preguntas básicas,de,planificada
+de-01-007,de-01,7,Alemán: negación y afirmación,de,planificada
+de-01-008,de-01,8,Alemán: interacciones de supervivencia,de,planificada
+de-02-001,de-02,1,Alemán: familia y rutinas,de,planificada
+de-02-002,de-02,2,Alemán: lugares y desplazamientos,de,planificada
+de-02-003,de-02,3,Alemán: compras y servicios,de,planificada
+de-02-004,de-02,4,Alemán: pasado y futuro según la lengua,de,planificada
+de-02-005,de-02,5,Alemán: descripciones,de,planificada
+de-02-006,de-02,6,Alemán: comprensión de mensajes,de,planificada
+de-02-007,de-02,7,Alemán: conversaciones cotidianas,de,planificada
+de-02-008,de-02,8,Alemán: lectura y producción breve,de,planificada
+de-02-009,de-02,9,Alemán: repaso integrado,de,planificada
+de-03-001,de-03,1,Alemán: narrar experiencias,de,planificada
+de-03-002,de-03,2,Alemán: opiniones y argumentos,de,planificada
+de-03-003,de-03,3,Alemán: medios y noticias,de,planificada
+de-03-004,de-03,4,Alemán: conectores,de,planificada
+de-03-005,de-03,5,Alemán: matices temporales y aspectuales,de,planificada
+de-03-006,de-03,6,Alemán: registro informal y formal,de,planificada
+de-03-007,de-03,7,Alemán: conversación espontánea,de,planificada
+de-03-008,de-03,8,Alemán: escritura funcional,de,planificada
+de-03-009,de-03,9,Alemán: variación regional,de,planificada
+de-03-010,de-03,10,Alemán: proyecto de interacción,de,planificada
+de-04-001,de-04,1,Alemán: discursos extensos,de,planificada
+de-04-002,de-04,2,Alemán: inferencia contextual,de,planificada
+de-04-003,de-04,3,Alemán: debate,de,planificada
+de-04-004,de-04,4,Alemán: textos técnicos,de,planificada
+de-04-005,de-04,5,Alemán: escritura argumentativa,de,planificada
+de-04-006,de-04,6,Alemán: colocaciones y expresiones,de,planificada
+de-04-007,de-04,7,Alemán: reparación comunicativa,de,planificada
+de-04-008,de-04,8,Alemán: mediación y síntesis,de,planificada
+de-04-009,de-04,9,Alemán: variación sociocultural,de,planificada
+de-04-010,de-04,10,Alemán: proyecto profesional,de,planificada
+de-04-011,de-04,11,Alemán: evaluación integrada,de,planificada
+de-05-001,de-05,1,Alemán: lectura especializada,de,planificada
+de-05-002,de-05,2,Alemán: pronunciación o producción gestual avanzada,de,planificada
+de-05-003,de-05,3,Alemán: subtexto y pragmática,de,planificada
+de-05-004,de-05,4,Alemán: presentaciones,de,planificada
+de-05-005,de-05,5,Alemán: redacción profesional,de,planificada
+de-05-006,de-05,6,Alemán: negociación,de,planificada
+de-05-007,de-05,7,Alemán: géneros académicos,de,planificada
+de-05-008,de-05,8,Alemán: traducción y mediación,de,planificada
+de-05-009,de-05,9,Alemán: corpus auténticos,de,planificada
+de-05-010,de-05,10,Alemán: proyecto de especialidad,de,planificada
+de-05-011,de-05,11,Alemán: edición y revisión,de,planificada
+de-05-012,de-05,12,Alemán: evaluación auténtica,de,planificada
+de-06-001,de-06,1,Alemán: matices semánticos,de,planificada
+de-06-002,de-06,2,Alemán: estilos y registros,de,planificada
+de-06-003,de-06,3,Alemán: retórica,de,planificada
+de-06-004,de-06,4,Alemán: literatura y cultura,de,planificada
+de-06-005,de-06,5,Alemán: análisis crítico,de,planificada
+de-06-006,de-06,6,Alemán: dominios especializados,de,planificada
+de-06-007,de-06,7,Alemán: interpretación y traducción avanzada,de,planificada
+de-06-008,de-06,8,Alemán: investigación y corpus,de,planificada
+de-06-009,de-06,9,Alemán: portafolio de dominio,de,planificada
+de-06-010,de-06,10,Alemán: plan de mantenimiento,de,planificada
+nl-01-001,nl-01,1,Neerlandés: sistema de escritura o señas,nl,planificada
+nl-01-002,nl-01,2,Neerlandés: sonidos o parámetros gestuales,nl,planificada
+nl-01-003,nl-01,3,Neerlandés: saludos y presentación,nl,planificada
+nl-01-004,nl-01,4,"Neerlandés: números, fechas y tiempo",nl,planificada
+nl-01-005,nl-01,5,Neerlandés: objetos cotidianos,nl,planificada
+nl-01-006,nl-01,6,Neerlandés: preguntas básicas,nl,planificada
+nl-01-007,nl-01,7,Neerlandés: negación y afirmación,nl,planificada
+nl-01-008,nl-01,8,Neerlandés: interacciones de supervivencia,nl,planificada
+nl-02-001,nl-02,1,Neerlandés: familia y rutinas,nl,planificada
+nl-02-002,nl-02,2,Neerlandés: lugares y desplazamientos,nl,planificada
+nl-02-003,nl-02,3,Neerlandés: compras y servicios,nl,planificada
+nl-02-004,nl-02,4,Neerlandés: pasado y futuro según la lengua,nl,planificada
+nl-02-005,nl-02,5,Neerlandés: descripciones,nl,planificada
+nl-02-006,nl-02,6,Neerlandés: comprensión de mensajes,nl,planificada
+nl-02-007,nl-02,7,Neerlandés: conversaciones cotidianas,nl,planificada
+nl-02-008,nl-02,8,Neerlandés: lectura y producción breve,nl,planificada
+nl-02-009,nl-02,9,Neerlandés: repaso integrado,nl,planificada
+nl-03-001,nl-03,1,Neerlandés: narrar experiencias,nl,planificada
+nl-03-002,nl-03,2,Neerlandés: opiniones y argumentos,nl,planificada
+nl-03-003,nl-03,3,Neerlandés: medios y noticias,nl,planificada
+nl-03-004,nl-03,4,Neerlandés: conectores,nl,planificada
+nl-03-005,nl-03,5,Neerlandés: matices temporales y aspectuales,nl,planificada
+nl-03-006,nl-03,6,Neerlandés: registro informal y formal,nl,planificada
+nl-03-007,nl-03,7,Neerlandés: conversación espontánea,nl,planificada
+nl-03-008,nl-03,8,Neerlandés: escritura funcional,nl,planificada
+nl-03-009,nl-03,9,Neerlandés: variación regional,nl,planificada
+nl-03-010,nl-03,10,Neerlandés: proyecto de interacción,nl,planificada
+nl-04-001,nl-04,1,Neerlandés: discursos extensos,nl,planificada
+nl-04-002,nl-04,2,Neerlandés: inferencia contextual,nl,planificada
+nl-04-003,nl-04,3,Neerlandés: debate,nl,planificada
+nl-04-004,nl-04,4,Neerlandés: textos técnicos,nl,planificada
+nl-04-005,nl-04,5,Neerlandés: escritura argumentativa,nl,planificada
+nl-04-006,nl-04,6,Neerlandés: colocaciones y expresiones,nl,planificada
+nl-04-007,nl-04,7,Neerlandés: reparación comunicativa,nl,planificada
+nl-04-008,nl-04,8,Neerlandés: mediación y síntesis,nl,planificada
+nl-04-009,nl-04,9,Neerlandés: variación sociocultural,nl,planificada
+nl-04-010,nl-04,10,Neerlandés: proyecto profesional,nl,planificada
+nl-04-011,nl-04,11,Neerlandés: evaluación integrada,nl,planificada
+nl-05-001,nl-05,1,Neerlandés: lectura especializada,nl,planificada
+nl-05-002,nl-05,2,Neerlandés: pronunciación o producción gestual avanzada,nl,planificada
+nl-05-003,nl-05,3,Neerlandés: subtexto y pragmática,nl,planificada
+nl-05-004,nl-05,4,Neerlandés: presentaciones,nl,planificada
+nl-05-005,nl-05,5,Neerlandés: redacción profesional,nl,planificada
+nl-05-006,nl-05,6,Neerlandés: negociación,nl,planificada
+nl-05-007,nl-05,7,Neerlandés: géneros académicos,nl,planificada
+nl-05-008,nl-05,8,Neerlandés: traducción y mediación,nl,planificada
+nl-05-009,nl-05,9,Neerlandés: corpus auténticos,nl,planificada
+nl-05-010,nl-05,10,Neerlandés: proyecto de especialidad,nl,planificada
+nl-05-011,nl-05,11,Neerlandés: edición y revisión,nl,planificada
+nl-05-012,nl-05,12,Neerlandés: evaluación auténtica,nl,planificada
+nl-06-001,nl-06,1,Neerlandés: matices semánticos,nl,planificada
+nl-06-002,nl-06,2,Neerlandés: estilos y registros,nl,planificada
+nl-06-003,nl-06,3,Neerlandés: retórica,nl,planificada
+nl-06-004,nl-06,4,Neerlandés: literatura y cultura,nl,planificada
+nl-06-005,nl-06,5,Neerlandés: análisis crítico,nl,planificada
+nl-06-006,nl-06,6,Neerlandés: dominios especializados,nl,planificada
+nl-06-007,nl-06,7,Neerlandés: interpretación y traducción avanzada,nl,planificada
+nl-06-008,nl-06,8,Neerlandés: investigación y corpus,nl,planificada
+nl-06-009,nl-06,9,Neerlandés: portafolio de dominio,nl,planificada
+nl-06-010,nl-06,10,Neerlandés: plan de mantenimiento,nl,planificada
+ca-01-001,ca-01,1,Catalán: sistema de escritura o señas,ca,planificada
+ca-01-002,ca-01,2,Catalán: sonidos o parámetros gestuales,ca,planificada
+ca-01-003,ca-01,3,Catalán: saludos y presentación,ca,planificada
+ca-01-004,ca-01,4,"Catalán: números, fechas y tiempo",ca,planificada
+ca-01-005,ca-01,5,Catalán: objetos cotidianos,ca,planificada
+ca-01-006,ca-01,6,Catalán: preguntas básicas,ca,planificada
+ca-01-007,ca-01,7,Catalán: negación y afirmación,ca,planificada
+ca-01-008,ca-01,8,Catalán: interacciones de supervivencia,ca,planificada
+ca-02-001,ca-02,1,Catalán: familia y rutinas,ca,planificada
+ca-02-002,ca-02,2,Catalán: lugares y desplazamientos,ca,planificada
+ca-02-003,ca-02,3,Catalán: compras y servicios,ca,planificada
+ca-02-004,ca-02,4,Catalán: pasado y futuro según la lengua,ca,planificada
+ca-02-005,ca-02,5,Catalán: descripciones,ca,planificada
+ca-02-006,ca-02,6,Catalán: comprensión de mensajes,ca,planificada
+ca-02-007,ca-02,7,Catalán: conversaciones cotidianas,ca,planificada
+ca-02-008,ca-02,8,Catalán: lectura y producción breve,ca,planificada
+ca-02-009,ca-02,9,Catalán: repaso integrado,ca,planificada
+ca-03-001,ca-03,1,Catalán: narrar experiencias,ca,planificada
+ca-03-002,ca-03,2,Catalán: opiniones y argumentos,ca,planificada
+ca-03-003,ca-03,3,Catalán: medios y noticias,ca,planificada
+ca-03-004,ca-03,4,Catalán: conectores,ca,planificada
+ca-03-005,ca-03,5,Catalán: matices temporales y aspectuales,ca,planificada
+ca-03-006,ca-03,6,Catalán: registro informal y formal,ca,planificada
+ca-03-007,ca-03,7,Catalán: conversación espontánea,ca,planificada
+ca-03-008,ca-03,8,Catalán: escritura funcional,ca,planificada
+ca-03-009,ca-03,9,Catalán: variación regional,ca,planificada
+ca-03-010,ca-03,10,Catalán: proyecto de interacción,ca,planificada
+ca-04-001,ca-04,1,Catalán: discursos extensos,ca,planificada
+ca-04-002,ca-04,2,Catalán: inferencia contextual,ca,planificada
+ca-04-003,ca-04,3,Catalán: debate,ca,planificada
+ca-04-004,ca-04,4,Catalán: textos técnicos,ca,planificada
+ca-04-005,ca-04,5,Catalán: escritura argumentativa,ca,planificada
+ca-04-006,ca-04,6,Catalán: colocaciones y expresiones,ca,planificada
+ca-04-007,ca-04,7,Catalán: reparación comunicativa,ca,planificada
+ca-04-008,ca-04,8,Catalán: mediación y síntesis,ca,planificada
+ca-04-009,ca-04,9,Catalán: variación sociocultural,ca,planificada
+ca-04-010,ca-04,10,Catalán: proyecto profesional,ca,planificada
+ca-04-011,ca-04,11,Catalán: evaluación integrada,ca,planificada
+ca-05-001,ca-05,1,Catalán: lectura especializada,ca,planificada
+ca-05-002,ca-05,2,Catalán: pronunciación o producción gestual avanzada,ca,planificada
+ca-05-003,ca-05,3,Catalán: subtexto y pragmática,ca,planificada
+ca-05-004,ca-05,4,Catalán: presentaciones,ca,planificada
+ca-05-005,ca-05,5,Catalán: redacción profesional,ca,planificada
+ca-05-006,ca-05,6,Catalán: negociación,ca,planificada
+ca-05-007,ca-05,7,Catalán: géneros académicos,ca,planificada
+ca-05-008,ca-05,8,Catalán: traducción y mediación,ca,planificada
+ca-05-009,ca-05,9,Catalán: corpus auténticos,ca,planificada
+ca-05-010,ca-05,10,Catalán: proyecto de especialidad,ca,planificada
+ca-05-011,ca-05,11,Catalán: edición y revisión,ca,planificada
+ca-05-012,ca-05,12,Catalán: evaluación auténtica,ca,planificada
+ca-06-001,ca-06,1,Catalán: matices semánticos,ca,planificada
+ca-06-002,ca-06,2,Catalán: estilos y registros,ca,planificada
+ca-06-003,ca-06,3,Catalán: retórica,ca,planificada
+ca-06-004,ca-06,4,Catalán: literatura y cultura,ca,planificada
+ca-06-005,ca-06,5,Catalán: análisis crítico,ca,planificada
+ca-06-006,ca-06,6,Catalán: dominios especializados,ca,planificada
+ca-06-007,ca-06,7,Catalán: interpretación y traducción avanzada,ca,planificada
+ca-06-008,ca-06,8,Catalán: investigación y corpus,ca,planificada
+ca-06-009,ca-06,9,Catalán: portafolio de dominio,ca,planificada
+ca-06-010,ca-06,10,Catalán: plan de mantenimiento,ca,planificada
+ro-01-001,ro-01,1,Rumano: sistema de escritura o señas,ro,planificada
+ro-01-002,ro-01,2,Rumano: sonidos o parámetros gestuales,ro,planificada
+ro-01-003,ro-01,3,Rumano: saludos y presentación,ro,planificada
+ro-01-004,ro-01,4,"Rumano: números, fechas y tiempo",ro,planificada
+ro-01-005,ro-01,5,Rumano: objetos cotidianos,ro,planificada
+ro-01-006,ro-01,6,Rumano: preguntas básicas,ro,planificada
+ro-01-007,ro-01,7,Rumano: negación y afirmación,ro,planificada
+ro-01-008,ro-01,8,Rumano: interacciones de supervivencia,ro,planificada
+ro-02-001,ro-02,1,Rumano: familia y rutinas,ro,planificada
+ro-02-002,ro-02,2,Rumano: lugares y desplazamientos,ro,planificada
+ro-02-003,ro-02,3,Rumano: compras y servicios,ro,planificada
+ro-02-004,ro-02,4,Rumano: pasado y futuro según la lengua,ro,planificada
+ro-02-005,ro-02,5,Rumano: descripciones,ro,planificada
+ro-02-006,ro-02,6,Rumano: comprensión de mensajes,ro,planificada
+ro-02-007,ro-02,7,Rumano: conversaciones cotidianas,ro,planificada
+ro-02-008,ro-02,8,Rumano: lectura y producción breve,ro,planificada
+ro-02-009,ro-02,9,Rumano: repaso integrado,ro,planificada
+ro-03-001,ro-03,1,Rumano: narrar experiencias,ro,planificada
+ro-03-002,ro-03,2,Rumano: opiniones y argumentos,ro,planificada
+ro-03-003,ro-03,3,Rumano: medios y noticias,ro,planificada
+ro-03-004,ro-03,4,Rumano: conectores,ro,planificada
+ro-03-005,ro-03,5,Rumano: matices temporales y aspectuales,ro,planificada
+ro-03-006,ro-03,6,Rumano: registro informal y formal,ro,planificada
+ro-03-007,ro-03,7,Rumano: conversación espontánea,ro,planificada
+ro-03-008,ro-03,8,Rumano: escritura funcional,ro,planificada
+ro-03-009,ro-03,9,Rumano: variación regional,ro,planificada
+ro-03-010,ro-03,10,Rumano: proyecto de interacción,ro,planificada
+ro-04-001,ro-04,1,Rumano: discursos extensos,ro,planificada
+ro-04-002,ro-04,2,Rumano: inferencia contextual,ro,planificada
+ro-04-003,ro-04,3,Rumano: debate,ro,planificada
+ro-04-004,ro-04,4,Rumano: textos técnicos,ro,planificada
+ro-04-005,ro-04,5,Rumano: escritura argumentativa,ro,planificada
+ro-04-006,ro-04,6,Rumano: colocaciones y expresiones,ro,planificada
+ro-04-007,ro-04,7,Rumano: reparación comunicativa,ro,planificada
+ro-04-008,ro-04,8,Rumano: mediación y síntesis,ro,planificada
+ro-04-009,ro-04,9,Rumano: variación sociocultural,ro,planificada
+ro-04-010,ro-04,10,Rumano: proyecto profesional,ro,planificada
+ro-04-011,ro-04,11,Rumano: evaluación integrada,ro,planificada
+ro-05-001,ro-05,1,Rumano: lectura especializada,ro,planificada
+ro-05-002,ro-05,2,Rumano: pronunciación o producción gestual avanzada,ro,planificada
+ro-05-003,ro-05,3,Rumano: subtexto y pragmática,ro,planificada
+ro-05-004,ro-05,4,Rumano: presentaciones,ro,planificada
+ro-05-005,ro-05,5,Rumano: redacción profesional,ro,planificada
+ro-05-006,ro-05,6,Rumano: negociación,ro,planificada
+ro-05-007,ro-05,7,Rumano: géneros académicos,ro,planificada
+ro-05-008,ro-05,8,Rumano: traducción y mediación,ro,planificada
+ro-05-009,ro-05,9,Rumano: corpus auténticos,ro,planificada
+ro-05-010,ro-05,10,Rumano: proyecto de especialidad,ro,planificada
+ro-05-011,ro-05,11,Rumano: edición y revisión,ro,planificada
+ro-05-012,ro-05,12,Rumano: evaluación auténtica,ro,planificada
+ro-06-001,ro-06,1,Rumano: matices semánticos,ro,planificada
+ro-06-002,ro-06,2,Rumano: estilos y registros,ro,planificada
+ro-06-003,ro-06,3,Rumano: retórica,ro,planificada
+ro-06-004,ro-06,4,Rumano: literatura y cultura,ro,planificada
+ro-06-005,ro-06,5,Rumano: análisis crítico,ro,planificada
+ro-06-006,ro-06,6,Rumano: dominios especializados,ro,planificada
+ro-06-007,ro-06,7,Rumano: interpretación y traducción avanzada,ro,planificada
+ro-06-008,ro-06,8,Rumano: investigación y corpus,ro,planificada
+ro-06-009,ro-06,9,Rumano: portafolio de dominio,ro,planificada
+ro-06-010,ro-06,10,Rumano: plan de mantenimiento,ro,planificada
+sv-01-001,sv-01,1,Sueco: sistema de escritura o señas,sv,planificada
+sv-01-002,sv-01,2,Sueco: sonidos o parámetros gestuales,sv,planificada
+sv-01-003,sv-01,3,Sueco: saludos y presentación,sv,planificada
+sv-01-004,sv-01,4,"Sueco: números, fechas y tiempo",sv,planificada
+sv-01-005,sv-01,5,Sueco: objetos cotidianos,sv,planificada
+sv-01-006,sv-01,6,Sueco: preguntas básicas,sv,planificada
+sv-01-007,sv-01,7,Sueco: negación y afirmación,sv,planificada
+sv-01-008,sv-01,8,Sueco: interacciones de supervivencia,sv,planificada
+sv-02-001,sv-02,1,Sueco: familia y rutinas,sv,planificada
+sv-02-002,sv-02,2,Sueco: lugares y desplazamientos,sv,planificada
+sv-02-003,sv-02,3,Sueco: compras y servicios,sv,planificada
+sv-02-004,sv-02,4,Sueco: pasado y futuro según la lengua,sv,planificada
+sv-02-005,sv-02,5,Sueco: descripciones,sv,planificada
+sv-02-006,sv-02,6,Sueco: comprensión de mensajes,sv,planificada
+sv-02-007,sv-02,7,Sueco: conversaciones cotidianas,sv,planificada
+sv-02-008,sv-02,8,Sueco: lectura y producción breve,sv,planificada
+sv-02-009,sv-02,9,Sueco: repaso integrado,sv,planificada
+sv-03-001,sv-03,1,Sueco: narrar experiencias,sv,planificada
+sv-03-002,sv-03,2,Sueco: opiniones y argumentos,sv,planificada
+sv-03-003,sv-03,3,Sueco: medios y noticias,sv,planificada
+sv-03-004,sv-03,4,Sueco: conectores,sv,planificada
+sv-03-005,sv-03,5,Sueco: matices temporales y aspectuales,sv,planificada
+sv-03-006,sv-03,6,Sueco: registro informal y formal,sv,planificada
+sv-03-007,sv-03,7,Sueco: conversación espontánea,sv,planificada
+sv-03-008,sv-03,8,Sueco: escritura funcional,sv,planificada
+sv-03-009,sv-03,9,Sueco: variación regional,sv,planificada
+sv-03-010,sv-03,10,Sueco: proyecto de interacción,sv,planificada
+sv-04-001,sv-04,1,Sueco: discursos extensos,sv,planificada
+sv-04-002,sv-04,2,Sueco: inferencia contextual,sv,planificada
+sv-04-003,sv-04,3,Sueco: debate,sv,planificada
+sv-04-004,sv-04,4,Sueco: textos técnicos,sv,planificada
+sv-04-005,sv-04,5,Sueco: escritura argumentativa,sv,planificada
+sv-04-006,sv-04,6,Sueco: colocaciones y expresiones,sv,planificada
+sv-04-007,sv-04,7,Sueco: reparación comunicativa,sv,planificada
+sv-04-008,sv-04,8,Sueco: mediación y síntesis,sv,planificada
+sv-04-009,sv-04,9,Sueco: variación sociocultural,sv,planificada
+sv-04-010,sv-04,10,Sueco: proyecto profesional,sv,planificada
+sv-04-011,sv-04,11,Sueco: evaluación integrada,sv,planificada
+sv-05-001,sv-05,1,Sueco: lectura especializada,sv,planificada
+sv-05-002,sv-05,2,Sueco: pronunciación o producción gestual avanzada,sv,planificada
+sv-05-003,sv-05,3,Sueco: subtexto y pragmática,sv,planificada
+sv-05-004,sv-05,4,Sueco: presentaciones,sv,planificada
+sv-05-005,sv-05,5,Sueco: redacción profesional,sv,planificada
+sv-05-006,sv-05,6,Sueco: negociación,sv,planificada
+sv-05-007,sv-05,7,Sueco: géneros académicos,sv,planificada
+sv-05-008,sv-05,8,Sueco: traducción y mediación,sv,planificada
+sv-05-009,sv-05,9,Sueco: corpus auténticos,sv,planificada
+sv-05-010,sv-05,10,Sueco: proyecto de especialidad,sv,planificada
+sv-05-011,sv-05,11,Sueco: edición y revisión,sv,planificada
+sv-05-012,sv-05,12,Sueco: evaluación auténtica,sv,planificada
+sv-06-001,sv-06,1,Sueco: matices semánticos,sv,planificada
+sv-06-002,sv-06,2,Sueco: estilos y registros,sv,planificada
+sv-06-003,sv-06,3,Sueco: retórica,sv,planificada
+sv-06-004,sv-06,4,Sueco: literatura y cultura,sv,planificada
+sv-06-005,sv-06,5,Sueco: análisis crítico,sv,planificada
+sv-06-006,sv-06,6,Sueco: dominios especializados,sv,planificada
+sv-06-007,sv-06,7,Sueco: interpretación y traducción avanzada,sv,planificada
+sv-06-008,sv-06,8,Sueco: investigación y corpus,sv,planificada
+sv-06-009,sv-06,9,Sueco: portafolio de dominio,sv,planificada
+sv-06-010,sv-06,10,Sueco: plan de mantenimiento,sv,planificada
+ru-01-001,ru-01,1,Ruso: sistema de escritura o señas,ru,planificada
+ru-01-002,ru-01,2,Ruso: sonidos o parámetros gestuales,ru,planificada
+ru-01-003,ru-01,3,Ruso: saludos y presentación,ru,planificada
+ru-01-004,ru-01,4,"Ruso: números, fechas y tiempo",ru,planificada
+ru-01-005,ru-01,5,Ruso: objetos cotidianos,ru,planificada
+ru-01-006,ru-01,6,Ruso: preguntas básicas,ru,planificada
+ru-01-007,ru-01,7,Ruso: negación y afirmación,ru,planificada
+ru-01-008,ru-01,8,Ruso: interacciones de supervivencia,ru,planificada
+ru-01-009,ru-01,9,Ruso: reconocimiento de grafemas y escritura guiada,ru,planificada
+ru-01-010,ru-01,10,Ruso: entrada de texto y lectura progresiva,ru,planificada
+ru-02-001,ru-02,1,Ruso: familia y rutinas,ru,planificada
+ru-02-002,ru-02,2,Ruso: lugares y desplazamientos,ru,planificada
+ru-02-003,ru-02,3,Ruso: compras y servicios,ru,planificada
+ru-02-004,ru-02,4,Ruso: pasado y futuro según la lengua,ru,planificada
+ru-02-005,ru-02,5,Ruso: descripciones,ru,planificada
+ru-02-006,ru-02,6,Ruso: comprensión de mensajes,ru,planificada
+ru-02-007,ru-02,7,Ruso: conversaciones cotidianas,ru,planificada
+ru-02-008,ru-02,8,Ruso: lectura y producción breve,ru,planificada
+ru-02-009,ru-02,9,Ruso: repaso integrado,ru,planificada
+ru-03-001,ru-03,1,Ruso: narrar experiencias,ru,planificada
+ru-03-002,ru-03,2,Ruso: opiniones y argumentos,ru,planificada
+ru-03-003,ru-03,3,Ruso: medios y noticias,ru,planificada
+ru-03-004,ru-03,4,Ruso: conectores,ru,planificada
+ru-03-005,ru-03,5,Ruso: matices temporales y aspectuales,ru,planificada
+ru-03-006,ru-03,6,Ruso: registro informal y formal,ru,planificada
+ru-03-007,ru-03,7,Ruso: conversación espontánea,ru,planificada
+ru-03-008,ru-03,8,Ruso: escritura funcional,ru,planificada
+ru-03-009,ru-03,9,Ruso: variación regional,ru,planificada
+ru-03-010,ru-03,10,Ruso: proyecto de interacción,ru,planificada
+ru-04-001,ru-04,1,Ruso: discursos extensos,ru,planificada
+ru-04-002,ru-04,2,Ruso: inferencia contextual,ru,planificada
+ru-04-003,ru-04,3,Ruso: debate,ru,planificada
+ru-04-004,ru-04,4,Ruso: textos técnicos,ru,planificada
+ru-04-005,ru-04,5,Ruso: escritura argumentativa,ru,planificada
+ru-04-006,ru-04,6,Ruso: colocaciones y expresiones,ru,planificada
+ru-04-007,ru-04,7,Ruso: reparación comunicativa,ru,planificada
+ru-04-008,ru-04,8,Ruso: mediación y síntesis,ru,planificada
+ru-04-009,ru-04,9,Ruso: variación sociocultural,ru,planificada
+ru-04-010,ru-04,10,Ruso: proyecto profesional,ru,planificada
+ru-04-011,ru-04,11,Ruso: evaluación integrada,ru,planificada
+ru-05-001,ru-05,1,Ruso: lectura especializada,ru,planificada
+ru-05-002,ru-05,2,Ruso: pronunciación o producción gestual avanzada,ru,planificada
+ru-05-003,ru-05,3,Ruso: subtexto y pragmática,ru,planificada
+ru-05-004,ru-05,4,Ruso: presentaciones,ru,planificada
+ru-05-005,ru-05,5,Ruso: redacción profesional,ru,planificada
+ru-05-006,ru-05,6,Ruso: negociación,ru,planificada
+ru-05-007,ru-05,7,Ruso: géneros académicos,ru,planificada
+ru-05-008,ru-05,8,Ruso: traducción y mediación,ru,planificada
+ru-05-009,ru-05,9,Ruso: corpus auténticos,ru,planificada
+ru-05-010,ru-05,10,Ruso: proyecto de especialidad,ru,planificada
+ru-05-011,ru-05,11,Ruso: edición y revisión,ru,planificada
+ru-05-012,ru-05,12,Ruso: evaluación auténtica,ru,planificada
+ru-06-001,ru-06,1,Ruso: matices semánticos,ru,planificada
+ru-06-002,ru-06,2,Ruso: estilos y registros,ru,planificada
+ru-06-003,ru-06,3,Ruso: retórica,ru,planificada
+ru-06-004,ru-06,4,Ruso: literatura y cultura,ru,planificada
+ru-06-005,ru-06,5,Ruso: análisis crítico,ru,planificada
+ru-06-006,ru-06,6,Ruso: dominios especializados,ru,planificada
+ru-06-007,ru-06,7,Ruso: interpretación y traducción avanzada,ru,planificada
+ru-06-008,ru-06,8,Ruso: investigación y corpus,ru,planificada
+ru-06-009,ru-06,9,Ruso: portafolio de dominio,ru,planificada
+ru-06-010,ru-06,10,Ruso: plan de mantenimiento,ru,planificada
+uk-01-001,uk-01,1,Ucraniano: sistema de escritura o señas,uk,planificada
+uk-01-002,uk-01,2,Ucraniano: sonidos o parámetros gestuales,uk,planificada
+uk-01-003,uk-01,3,Ucraniano: saludos y presentación,uk,planificada
+uk-01-004,uk-01,4,"Ucraniano: números, fechas y tiempo",uk,planificada
+uk-01-005,uk-01,5,Ucraniano: objetos cotidianos,uk,planificada
+uk-01-006,uk-01,6,Ucraniano: preguntas básicas,uk,planificada
+uk-01-007,uk-01,7,Ucraniano: negación y afirmación,uk,planificada
+uk-01-008,uk-01,8,Ucraniano: interacciones de supervivencia,uk,planificada
+uk-01-009,uk-01,9,Ucraniano: reconocimiento de grafemas y escritura guiada,uk,planificada
+uk-01-010,uk-01,10,Ucraniano: entrada de texto y lectura progresiva,uk,planificada
+uk-02-001,uk-02,1,Ucraniano: familia y rutinas,uk,planificada
+uk-02-002,uk-02,2,Ucraniano: lugares y desplazamientos,uk,planificada
+uk-02-003,uk-02,3,Ucraniano: compras y servicios,uk,planificada
+uk-02-004,uk-02,4,Ucraniano: pasado y futuro según la lengua,uk,planificada
+uk-02-005,uk-02,5,Ucraniano: descripciones,uk,planificada
+uk-02-006,uk-02,6,Ucraniano: comprensión de mensajes,uk,planificada
+uk-02-007,uk-02,7,Ucraniano: conversaciones cotidianas,uk,planificada
+uk-02-008,uk-02,8,Ucraniano: lectura y producción breve,uk,planificada
+uk-02-009,uk-02,9,Ucraniano: repaso integrado,uk,planificada
+uk-03-001,uk-03,1,Ucraniano: narrar experiencias,uk,planificada
+uk-03-002,uk-03,2,Ucraniano: opiniones y argumentos,uk,planificada
+uk-03-003,uk-03,3,Ucraniano: medios y noticias,uk,planificada
+uk-03-004,uk-03,4,Ucraniano: conectores,uk,planificada
+uk-03-005,uk-03,5,Ucraniano: matices temporales y aspectuales,uk,planificada
+uk-03-006,uk-03,6,Ucraniano: registro informal y formal,uk,planificada
+uk-03-007,uk-03,7,Ucraniano: conversación espontánea,uk,planificada
+uk-03-008,uk-03,8,Ucraniano: escritura funcional,uk,planificada
+uk-03-009,uk-03,9,Ucraniano: variación regional,uk,planificada
+uk-03-010,uk-03,10,Ucraniano: proyecto de interacción,uk,planificada
+uk-04-001,uk-04,1,Ucraniano: discursos extensos,uk,planificada
+uk-04-002,uk-04,2,Ucraniano: inferencia contextual,uk,planificada
+uk-04-003,uk-04,3,Ucraniano: debate,uk,planificada
+uk-04-004,uk-04,4,Ucraniano: textos técnicos,uk,planificada
+uk-04-005,uk-04,5,Ucraniano: escritura argumentativa,uk,planificada
+uk-04-006,uk-04,6,Ucraniano: colocaciones y expresiones,uk,planificada
+uk-04-007,uk-04,7,Ucraniano: reparación comunicativa,uk,planificada
+uk-04-008,uk-04,8,Ucraniano: mediación y síntesis,uk,planificada
+uk-04-009,uk-04,9,Ucraniano: variación sociocultural,uk,planificada
+uk-04-010,uk-04,10,Ucraniano: proyecto profesional,uk,planificada
+uk-04-011,uk-04,11,Ucraniano: evaluación integrada,uk,planificada
+uk-05-001,uk-05,1,Ucraniano: lectura especializada,uk,planificada
+uk-05-002,uk-05,2,Ucraniano: pronunciación o producción gestual avanzada,uk,planificada
+uk-05-003,uk-05,3,Ucraniano: subtexto y pragmática,uk,planificada
+uk-05-004,uk-05,4,Ucraniano: presentaciones,uk,planificada
+uk-05-005,uk-05,5,Ucraniano: redacción profesional,uk,planificada
+uk-05-006,uk-05,6,Ucraniano: negociación,uk,planificada
+uk-05-007,uk-05,7,Ucraniano: géneros académicos,uk,planificada
+uk-05-008,uk-05,8,Ucraniano: traducción y mediación,uk,planificada
+uk-05-009,uk-05,9,Ucraniano: corpus auténticos,uk,planificada
+uk-05-010,uk-05,10,Ucraniano: proyecto de especialidad,uk,planificada
+uk-05-011,uk-05,11,Ucraniano: edición y revisión,uk,planificada
+uk-05-012,uk-05,12,Ucraniano: evaluación auténtica,uk,planificada
+uk-06-001,uk-06,1,Ucraniano: matices semánticos,uk,planificada
+uk-06-002,uk-06,2,Ucraniano: estilos y registros,uk,planificada
+uk-06-003,uk-06,3,Ucraniano: retórica,uk,planificada
+uk-06-004,uk-06,4,Ucraniano: literatura y cultura,uk,planificada
+uk-06-005,uk-06,5,Ucraniano: análisis crítico,uk,planificada
+uk-06-006,uk-06,6,Ucraniano: dominios especializados,uk,planificada
+uk-06-007,uk-06,7,Ucraniano: interpretación y traducción avanzada,uk,planificada
+uk-06-008,uk-06,8,Ucraniano: investigación y corpus,uk,planificada
+uk-06-009,uk-06,9,Ucraniano: portafolio de dominio,uk,planificada
+uk-06-010,uk-06,10,Ucraniano: plan de mantenimiento,uk,planificada
+pl-01-001,pl-01,1,Polaco: sistema de escritura o señas,pl,planificada
+pl-01-002,pl-01,2,Polaco: sonidos o parámetros gestuales,pl,planificada
+pl-01-003,pl-01,3,Polaco: saludos y presentación,pl,planificada
+pl-01-004,pl-01,4,"Polaco: números, fechas y tiempo",pl,planificada
+pl-01-005,pl-01,5,Polaco: objetos cotidianos,pl,planificada
+pl-01-006,pl-01,6,Polaco: preguntas básicas,pl,planificada
+pl-01-007,pl-01,7,Polaco: negación y afirmación,pl,planificada
+pl-01-008,pl-01,8,Polaco: interacciones de supervivencia,pl,planificada
+pl-02-001,pl-02,1,Polaco: familia y rutinas,pl,planificada
+pl-02-002,pl-02,2,Polaco: lugares y desplazamientos,pl,planificada
+pl-02-003,pl-02,3,Polaco: compras y servicios,pl,planificada
+pl-02-004,pl-02,4,Polaco: pasado y futuro según la lengua,pl,planificada
+pl-02-005,pl-02,5,Polaco: descripciones,pl,planificada
+pl-02-006,pl-02,6,Polaco: comprensión de mensajes,pl,planificada
+pl-02-007,pl-02,7,Polaco: conversaciones cotidianas,pl,planificada
+pl-02-008,pl-02,8,Polaco: lectura y producción breve,pl,planificada
+pl-02-009,pl-02,9,Polaco: repaso integrado,pl,planificada
+pl-03-001,pl-03,1,Polaco: narrar experiencias,pl,planificada
+pl-03-002,pl-03,2,Polaco: opiniones y argumentos,pl,planificada
+pl-03-003,pl-03,3,Polaco: medios y noticias,pl,planificada
+pl-03-004,pl-03,4,Polaco: conectores,pl,planificada
+pl-03-005,pl-03,5,Polaco: matices temporales y aspectuales,pl,planificada
+pl-03-006,pl-03,6,Polaco: registro informal y formal,pl,planificada
+pl-03-007,pl-03,7,Polaco: conversación espontánea,pl,planificada
+pl-03-008,pl-03,8,Polaco: escritura funcional,pl,planificada
+pl-03-009,pl-03,9,Polaco: variación regional,pl,planificada
+pl-03-010,pl-03,10,Polaco: proyecto de interacción,pl,planificada
+pl-04-001,pl-04,1,Polaco: discursos extensos,pl,planificada
+pl-04-002,pl-04,2,Polaco: inferencia contextual,pl,planificada
+pl-04-003,pl-04,3,Polaco: debate,pl,planificada
+pl-04-004,pl-04,4,Polaco: textos técnicos,pl,planificada
+pl-04-005,pl-04,5,Polaco: escritura argumentativa,pl,planificada
+pl-04-006,pl-04,6,Polaco: colocaciones y expresiones,pl,planificada
+pl-04-007,pl-04,7,Polaco: reparación comunicativa,pl,planificada
+pl-04-008,pl-04,8,Polaco: mediación y síntesis,pl,planificada
+pl-04-009,pl-04,9,Polaco: variación sociocultural,pl,planificada
+pl-04-010,pl-04,10,Polaco: proyecto profesional,pl,planificada
+pl-04-011,pl-04,11,Polaco: evaluación integrada,pl,planificada
+pl-05-001,pl-05,1,Polaco: lectura especializada,pl,planificada
+pl-05-002,pl-05,2,Polaco: pronunciación o producción gestual avanzada,pl,planificada
+pl-05-003,pl-05,3,Polaco: subtexto y pragmática,pl,planificada
+pl-05-004,pl-05,4,Polaco: presentaciones,pl,planificada
+pl-05-005,pl-05,5,Polaco: redacción profesional,pl,planificada
+pl-05-006,pl-05,6,Polaco: negociación,pl,planificada
+pl-05-007,pl-05,7,Polaco: géneros académicos,pl,planificada
+pl-05-008,pl-05,8,Polaco: traducción y mediación,pl,planificada
+pl-05-009,pl-05,9,Polaco: corpus auténticos,pl,planificada
+pl-05-010,pl-05,10,Polaco: proyecto de especialidad,pl,planificada
+pl-05-011,pl-05,11,Polaco: edición y revisión,pl,planificada
+pl-05-012,pl-05,12,Polaco: evaluación auténtica,pl,planificada
+pl-06-001,pl-06,1,Polaco: matices semánticos,pl,planificada
+pl-06-002,pl-06,2,Polaco: estilos y registros,pl,planificada
+pl-06-003,pl-06,3,Polaco: retórica,pl,planificada
+pl-06-004,pl-06,4,Polaco: literatura y cultura,pl,planificada
+pl-06-005,pl-06,5,Polaco: análisis crítico,pl,planificada
+pl-06-006,pl-06,6,Polaco: dominios especializados,pl,planificada
+pl-06-007,pl-06,7,Polaco: interpretación y traducción avanzada,pl,planificada
+pl-06-008,pl-06,8,Polaco: investigación y corpus,pl,planificada
+pl-06-009,pl-06,9,Polaco: portafolio de dominio,pl,planificada
+pl-06-010,pl-06,10,Polaco: plan de mantenimiento,pl,planificada
+el-01-001,el-01,1,Griego moderno: sistema de escritura o señas,el,planificada
+el-01-002,el-01,2,Griego moderno: sonidos o parámetros gestuales,el,planificada
+el-01-003,el-01,3,Griego moderno: saludos y presentación,el,planificada
+el-01-004,el-01,4,"Griego moderno: números, fechas y tiempo",el,planificada
+el-01-005,el-01,5,Griego moderno: objetos cotidianos,el,planificada
+el-01-006,el-01,6,Griego moderno: preguntas básicas,el,planificada
+el-01-007,el-01,7,Griego moderno: negación y afirmación,el,planificada
+el-01-008,el-01,8,Griego moderno: interacciones de supervivencia,el,planificada
+el-01-009,el-01,9,Griego moderno: reconocimiento de grafemas y escritura guiada,el,planificada
+el-01-010,el-01,10,Griego moderno: entrada de texto y lectura progresiva,el,planificada
+el-02-001,el-02,1,Griego moderno: familia y rutinas,el,planificada
+el-02-002,el-02,2,Griego moderno: lugares y desplazamientos,el,planificada
+el-02-003,el-02,3,Griego moderno: compras y servicios,el,planificada
+el-02-004,el-02,4,Griego moderno: pasado y futuro según la lengua,el,planificada
+el-02-005,el-02,5,Griego moderno: descripciones,el,planificada
+el-02-006,el-02,6,Griego moderno: comprensión de mensajes,el,planificada
+el-02-007,el-02,7,Griego moderno: conversaciones cotidianas,el,planificada
+el-02-008,el-02,8,Griego moderno: lectura y producción breve,el,planificada
+el-02-009,el-02,9,Griego moderno: repaso integrado,el,planificada
+el-03-001,el-03,1,Griego moderno: narrar experiencias,el,planificada
+el-03-002,el-03,2,Griego moderno: opiniones y argumentos,el,planificada
+el-03-003,el-03,3,Griego moderno: medios y noticias,el,planificada
+el-03-004,el-03,4,Griego moderno: conectores,el,planificada
+el-03-005,el-03,5,Griego moderno: matices temporales y aspectuales,el,planificada
+el-03-006,el-03,6,Griego moderno: registro informal y formal,el,planificada
+el-03-007,el-03,7,Griego moderno: conversación espontánea,el,planificada
+el-03-008,el-03,8,Griego moderno: escritura funcional,el,planificada
+el-03-009,el-03,9,Griego moderno: variación regional,el,planificada
+el-03-010,el-03,10,Griego moderno: proyecto de interacción,el,planificada
+el-04-001,el-04,1,Griego moderno: discursos extensos,el,planificada
+el-04-002,el-04,2,Griego moderno: inferencia contextual,el,planificada
+el-04-003,el-04,3,Griego moderno: debate,el,planificada
+el-04-004,el-04,4,Griego moderno: textos técnicos,el,planificada
+el-04-005,el-04,5,Griego moderno: escritura argumentativa,el,planificada
+el-04-006,el-04,6,Griego moderno: colocaciones y expresiones,el,planificada
+el-04-007,el-04,7,Griego moderno: reparación comunicativa,el,planificada
+el-04-008,el-04,8,Griego moderno: mediación y síntesis,el,planificada
+el-04-009,el-04,9,Griego moderno: variación sociocultural,el,planificada
+el-04-010,el-04,10,Griego moderno: proyecto profesional,el,planificada
+el-04-011,el-04,11,Griego moderno: evaluación integrada,el,planificada
+el-05-001,el-05,1,Griego moderno: lectura especializada,el,planificada
+el-05-002,el-05,2,Griego moderno: pronunciación o producción gestual avanzada,el,planificada
+el-05-003,el-05,3,Griego moderno: subtexto y pragmática,el,planificada
+el-05-004,el-05,4,Griego moderno: presentaciones,el,planificada
+el-05-005,el-05,5,Griego moderno: redacción profesional,el,planificada
+el-05-006,el-05,6,Griego moderno: negociación,el,planificada
+el-05-007,el-05,7,Griego moderno: géneros académicos,el,planificada
+el-05-008,el-05,8,Griego moderno: traducción y mediación,el,planificada
+el-05-009,el-05,9,Griego moderno: corpus auténticos,el,planificada
+el-05-010,el-05,10,Griego moderno: proyecto de especialidad,el,planificada
+el-05-011,el-05,11,Griego moderno: edición y revisión,el,planificada
+el-05-012,el-05,12,Griego moderno: evaluación auténtica,el,planificada
+el-06-001,el-06,1,Griego moderno: matices semánticos,el,planificada
+el-06-002,el-06,2,Griego moderno: estilos y registros,el,planificada
+el-06-003,el-06,3,Griego moderno: retórica,el,planificada
+el-06-004,el-06,4,Griego moderno: literatura y cultura,el,planificada
+el-06-005,el-06,5,Griego moderno: análisis crítico,el,planificada
+el-06-006,el-06,6,Griego moderno: dominios especializados,el,planificada
+el-06-007,el-06,7,Griego moderno: interpretación y traducción avanzada,el,planificada
+el-06-008,el-06,8,Griego moderno: investigación y corpus,el,planificada
+el-06-009,el-06,9,Griego moderno: portafolio de dominio,el,planificada
+el-06-010,el-06,10,Griego moderno: plan de mantenimiento,el,planificada
+tr-01-001,tr-01,1,Turco: sistema de escritura o señas,tr,planificada
+tr-01-002,tr-01,2,Turco: sonidos o parámetros gestuales,tr,planificada
+tr-01-003,tr-01,3,Turco: saludos y presentación,tr,planificada
+tr-01-004,tr-01,4,"Turco: números, fechas y tiempo",tr,planificada
+tr-01-005,tr-01,5,Turco: objetos cotidianos,tr,planificada
+tr-01-006,tr-01,6,Turco: preguntas básicas,tr,planificada
+tr-01-007,tr-01,7,Turco: negación y afirmación,tr,planificada
+tr-01-008,tr-01,8,Turco: interacciones de supervivencia,tr,planificada
+tr-02-001,tr-02,1,Turco: familia y rutinas,tr,planificada
+tr-02-002,tr-02,2,Turco: lugares y desplazamientos,tr,planificada
+tr-02-003,tr-02,3,Turco: compras y servicios,tr,planificada
+tr-02-004,tr-02,4,Turco: pasado y futuro según la lengua,tr,planificada
+tr-02-005,tr-02,5,Turco: descripciones,tr,planificada
+tr-02-006,tr-02,6,Turco: comprensión de mensajes,tr,planificada
+tr-02-007,tr-02,7,Turco: conversaciones cotidianas,tr,planificada
+tr-02-008,tr-02,8,Turco: lectura y producción breve,tr,planificada
+tr-02-009,tr-02,9,Turco: repaso integrado,tr,planificada
+tr-03-001,tr-03,1,Turco: narrar experiencias,tr,planificada
+tr-03-002,tr-03,2,Turco: opiniones y argumentos,tr,planificada
+tr-03-003,tr-03,3,Turco: medios y noticias,tr,planificada
+tr-03-004,tr-03,4,Turco: conectores,tr,planificada
+tr-03-005,tr-03,5,Turco: matices temporales y aspectuales,tr,planificada
+tr-03-006,tr-03,6,Turco: registro informal y formal,tr,planificada
+tr-03-007,tr-03,7,Turco: conversación espontánea,tr,planificada
+tr-03-008,tr-03,8,Turco: escritura funcional,tr,planificada
+tr-03-009,tr-03,9,Turco: variación regional,tr,planificada
+tr-03-010,tr-03,10,Turco: proyecto de interacción,tr,planificada
+tr-04-001,tr-04,1,Turco: discursos extensos,tr,planificada
+tr-04-002,tr-04,2,Turco: inferencia contextual,tr,planificada
+tr-04-003,tr-04,3,Turco: debate,tr,planificada
+tr-04-004,tr-04,4,Turco: textos técnicos,tr,planificada
+tr-04-005,tr-04,5,Turco: escritura argumentativa,tr,planificada
+tr-04-006,tr-04,6,Turco: colocaciones y expresiones,tr,planificada
+tr-04-007,tr-04,7,Turco: reparación comunicativa,tr,planificada
+tr-04-008,tr-04,8,Turco: mediación y síntesis,tr,planificada
+tr-04-009,tr-04,9,Turco: variación sociocultural,tr,planificada
+tr-04-010,tr-04,10,Turco: proyecto profesional,tr,planificada
+tr-04-011,tr-04,11,Turco: evaluación integrada,tr,planificada
+tr-05-001,tr-05,1,Turco: lectura especializada,tr,planificada
+tr-05-002,tr-05,2,Turco: pronunciación o producción gestual avanzada,tr,planificada
+tr-05-003,tr-05,3,Turco: subtexto y pragmática,tr,planificada
+tr-05-004,tr-05,4,Turco: presentaciones,tr,planificada
+tr-05-005,tr-05,5,Turco: redacción profesional,tr,planificada
+tr-05-006,tr-05,6,Turco: negociación,tr,planificada
+tr-05-007,tr-05,7,Turco: géneros académicos,tr,planificada
+tr-05-008,tr-05,8,Turco: traducción y mediación,tr,planificada
+tr-05-009,tr-05,9,Turco: corpus auténticos,tr,planificada
+tr-05-010,tr-05,10,Turco: proyecto de especialidad,tr,planificada
+tr-05-011,tr-05,11,Turco: edición y revisión,tr,planificada
+tr-05-012,tr-05,12,Turco: evaluación auténtica,tr,planificada
+tr-06-001,tr-06,1,Turco: matices semánticos,tr,planificada
+tr-06-002,tr-06,2,Turco: estilos y registros,tr,planificada
+tr-06-003,tr-06,3,Turco: retórica,tr,planificada
+tr-06-004,tr-06,4,Turco: literatura y cultura,tr,planificada
+tr-06-005,tr-06,5,Turco: análisis crítico,tr,planificada
+tr-06-006,tr-06,6,Turco: dominios especializados,tr,planificada
+tr-06-007,tr-06,7,Turco: interpretación y traducción avanzada,tr,planificada
+tr-06-008,tr-06,8,Turco: investigación y corpus,tr,planificada
+tr-06-009,tr-06,9,Turco: portafolio de dominio,tr,planificada
+tr-06-010,tr-06,10,Turco: plan de mantenimiento,tr,planificada
+ar-01-001,ar-01,1,Árabe estándar moderno: sistema de escritura o señas,ar,planificada
+ar-01-002,ar-01,2,Árabe estándar moderno: sonidos o parámetros gestuales,ar,planificada
+ar-01-003,ar-01,3,Árabe estándar moderno: saludos y presentación,ar,planificada
+ar-01-004,ar-01,4,"Árabe estándar moderno: números, fechas y tiempo",ar,planificada
+ar-01-005,ar-01,5,Árabe estándar moderno: objetos cotidianos,ar,planificada
+ar-01-006,ar-01,6,Árabe estándar moderno: preguntas básicas,ar,planificada
+ar-01-007,ar-01,7,Árabe estándar moderno: negación y afirmación,ar,planificada
+ar-01-008,ar-01,8,Árabe estándar moderno: interacciones de supervivencia,ar,planificada
+ar-01-009,ar-01,9,Árabe estándar moderno: reconocimiento de grafemas y escritura guiada,ar,planificada
+ar-01-010,ar-01,10,Árabe estándar moderno: entrada de texto y lectura progresiva,ar,planificada
+ar-02-001,ar-02,1,Árabe estándar moderno: familia y rutinas,ar,planificada
+ar-02-002,ar-02,2,Árabe estándar moderno: lugares y desplazamientos,ar,planificada
+ar-02-003,ar-02,3,Árabe estándar moderno: compras y servicios,ar,planificada
+ar-02-004,ar-02,4,Árabe estándar moderno: pasado y futuro según la lengua,ar,planificada
+ar-02-005,ar-02,5,Árabe estándar moderno: descripciones,ar,planificada
+ar-02-006,ar-02,6,Árabe estándar moderno: comprensión de mensajes,ar,planificada
+ar-02-007,ar-02,7,Árabe estándar moderno: conversaciones cotidianas,ar,planificada
+ar-02-008,ar-02,8,Árabe estándar moderno: lectura y producción breve,ar,planificada
+ar-02-009,ar-02,9,Árabe estándar moderno: repaso integrado,ar,planificada
+ar-03-001,ar-03,1,Árabe estándar moderno: narrar experiencias,ar,planificada
+ar-03-002,ar-03,2,Árabe estándar moderno: opiniones y argumentos,ar,planificada
+ar-03-003,ar-03,3,Árabe estándar moderno: medios y noticias,ar,planificada
+ar-03-004,ar-03,4,Árabe estándar moderno: conectores,ar,planificada
+ar-03-005,ar-03,5,Árabe estándar moderno: matices temporales y aspectuales,ar,planificada
+ar-03-006,ar-03,6,Árabe estándar moderno: registro informal y formal,ar,planificada
+ar-03-007,ar-03,7,Árabe estándar moderno: conversación espontánea,ar,planificada
+ar-03-008,ar-03,8,Árabe estándar moderno: escritura funcional,ar,planificada
+ar-03-009,ar-03,9,Árabe estándar moderno: variación regional,ar,planificada
+ar-03-010,ar-03,10,Árabe estándar moderno: proyecto de interacción,ar,planificada
+ar-04-001,ar-04,1,Árabe estándar moderno: discursos extensos,ar,planificada
+ar-04-002,ar-04,2,Árabe estándar moderno: inferencia contextual,ar,planificada
+ar-04-003,ar-04,3,Árabe estándar moderno: debate,ar,planificada
+ar-04-004,ar-04,4,Árabe estándar moderno: textos técnicos,ar,planificada
+ar-04-005,ar-04,5,Árabe estándar moderno: escritura argumentativa,ar,planificada
+ar-04-006,ar-04,6,Árabe estándar moderno: colocaciones y expresiones,ar,planificada
+ar-04-007,ar-04,7,Árabe estándar moderno: reparación comunicativa,ar,planificada
+ar-04-008,ar-04,8,Árabe estándar moderno: mediación y síntesis,ar,planificada
+ar-04-009,ar-04,9,Árabe estándar moderno: variación sociocultural,ar,planificada
+ar-04-010,ar-04,10,Árabe estándar moderno: proyecto profesional,ar,planificada
+ar-04-011,ar-04,11,Árabe estándar moderno: evaluación integrada,ar,planificada
+ar-05-001,ar-05,1,Árabe estándar moderno: lectura especializada,ar,planificada
+ar-05-002,ar-05,2,Árabe estándar moderno: pronunciación o producción gestual avanzada,ar,planificada
+ar-05-003,ar-05,3,Árabe estándar moderno: subtexto y pragmática,ar,planificada
+ar-05-004,ar-05,4,Árabe estándar moderno: presentaciones,ar,planificada
+ar-05-005,ar-05,5,Árabe estándar moderno: redacción profesional,ar,planificada
+ar-05-006,ar-05,6,Árabe estándar moderno: negociación,ar,planificada
+ar-05-007,ar-05,7,Árabe estándar moderno: géneros académicos,ar,planificada
+ar-05-008,ar-05,8,Árabe estándar moderno: traducción y mediación,ar,planificada
+ar-05-009,ar-05,9,Árabe estándar moderno: corpus auténticos,ar,planificada
+ar-05-010,ar-05,10,Árabe estándar moderno: proyecto de especialidad,ar,planificada
+ar-05-011,ar-05,11,Árabe estándar moderno: edición y revisión,ar,planificada
+ar-05-012,ar-05,12,Árabe estándar moderno: evaluación auténtica,ar,planificada
+ar-06-001,ar-06,1,Árabe estándar moderno: matices semánticos,ar,planificada
+ar-06-002,ar-06,2,Árabe estándar moderno: estilos y registros,ar,planificada
+ar-06-003,ar-06,3,Árabe estándar moderno: retórica,ar,planificada
+ar-06-004,ar-06,4,Árabe estándar moderno: literatura y cultura,ar,planificada
+ar-06-005,ar-06,5,Árabe estándar moderno: análisis crítico,ar,planificada
+ar-06-006,ar-06,6,Árabe estándar moderno: dominios especializados,ar,planificada
+ar-06-007,ar-06,7,Árabe estándar moderno: interpretación y traducción avanzada,ar,planificada
+ar-06-008,ar-06,8,Árabe estándar moderno: investigación y corpus,ar,planificada
+ar-06-009,ar-06,9,Árabe estándar moderno: portafolio de dominio,ar,planificada
+ar-06-010,ar-06,10,Árabe estándar moderno: plan de mantenimiento,ar,planificada
+he-01-001,he-01,1,Hebreo moderno: sistema de escritura o señas,he,planificada
+he-01-002,he-01,2,Hebreo moderno: sonidos o parámetros gestuales,he,planificada
+he-01-003,he-01,3,Hebreo moderno: saludos y presentación,he,planificada
+he-01-004,he-01,4,"Hebreo moderno: números, fechas y tiempo",he,planificada
+he-01-005,he-01,5,Hebreo moderno: objetos cotidianos,he,planificada
+he-01-006,he-01,6,Hebreo moderno: preguntas básicas,he,planificada
+he-01-007,he-01,7,Hebreo moderno: negación y afirmación,he,planificada
+he-01-008,he-01,8,Hebreo moderno: interacciones de supervivencia,he,planificada
+he-01-009,he-01,9,Hebreo moderno: reconocimiento de grafemas y escritura guiada,he,planificada
+he-01-010,he-01,10,Hebreo moderno: entrada de texto y lectura progresiva,he,planificada
+he-02-001,he-02,1,Hebreo moderno: familia y rutinas,he,planificada
+he-02-002,he-02,2,Hebreo moderno: lugares y desplazamientos,he,planificada
+he-02-003,he-02,3,Hebreo moderno: compras y servicios,he,planificada
+he-02-004,he-02,4,Hebreo moderno: pasado y futuro según la lengua,he,planificada
+he-02-005,he-02,5,Hebreo moderno: descripciones,he,planificada
+he-02-006,he-02,6,Hebreo moderno: comprensión de mensajes,he,planificada
+he-02-007,he-02,7,Hebreo moderno: conversaciones cotidianas,he,planificada
+he-02-008,he-02,8,Hebreo moderno: lectura y producción breve,he,planificada
+he-02-009,he-02,9,Hebreo moderno: repaso integrado,he,planificada
+he-03-001,he-03,1,Hebreo moderno: narrar experiencias,he,planificada
+he-03-002,he-03,2,Hebreo moderno: opiniones y argumentos,he,planificada
+he-03-003,he-03,3,Hebreo moderno: medios y noticias,he,planificada
+he-03-004,he-03,4,Hebreo moderno: conectores,he,planificada
+he-03-005,he-03,5,Hebreo moderno: matices temporales y aspectuales,he,planificada
+he-03-006,he-03,6,Hebreo moderno: registro informal y formal,he,planificada
+he-03-007,he-03,7,Hebreo moderno: conversación espontánea,he,planificada
+he-03-008,he-03,8,Hebreo moderno: escritura funcional,he,planificada
+he-03-009,he-03,9,Hebreo moderno: variación regional,he,planificada
+he-03-010,he-03,10,Hebreo moderno: proyecto de interacción,he,planificada
+he-04-001,he-04,1,Hebreo moderno: discursos extensos,he,planificada
+he-04-002,he-04,2,Hebreo moderno: inferencia contextual,he,planificada
+he-04-003,he-04,3,Hebreo moderno: debate,he,planificada
+he-04-004,he-04,4,Hebreo moderno: textos técnicos,he,planificada
+he-04-005,he-04,5,Hebreo moderno: escritura argumentativa,he,planificada
+he-04-006,he-04,6,Hebreo moderno: colocaciones y expresiones,he,planificada
+he-04-007,he-04,7,Hebreo moderno: reparación comunicativa,he,planificada
+he-04-008,he-04,8,Hebreo moderno: mediación y síntesis,he,planificada
+he-04-009,he-04,9,Hebreo moderno: variación sociocultural,he,planificada
+he-04-010,he-04,10,Hebreo moderno: proyecto profesional,he,planificada
+he-04-011,he-04,11,Hebreo moderno: evaluación integrada,he,planificada
+he-05-001,he-05,1,Hebreo moderno: lectura especializada,he,planificada
+he-05-002,he-05,2,Hebreo moderno: pronunciación o producción gestual avanzada,he,planificada
+he-05-003,he-05,3,Hebreo moderno: subtexto y pragmática,he,planificada
+he-05-004,he-05,4,Hebreo moderno: presentaciones,he,planificada
+he-05-005,he-05,5,Hebreo moderno: redacción profesional,he,planificada
+he-05-006,he-05,6,Hebreo moderno: negociación,he,planificada
+he-05-007,he-05,7,Hebreo moderno: géneros académicos,he,planificada
+he-05-008,he-05,8,Hebreo moderno: traducción y mediación,he,planificada
+he-05-009,he-05,9,Hebreo moderno: corpus auténticos,he,planificada
+he-05-010,he-05,10,Hebreo moderno: proyecto de especialidad,he,planificada
+he-05-011,he-05,11,Hebreo moderno: edición y revisión,he,planificada
+he-05-012,he-05,12,Hebreo moderno: evaluación auténtica,he,planificada
+he-06-001,he-06,1,Hebreo moderno: matices semánticos,he,planificada
+he-06-002,he-06,2,Hebreo moderno: estilos y registros,he,planificada
+he-06-003,he-06,3,Hebreo moderno: retórica,he,planificada
+he-06-004,he-06,4,Hebreo moderno: literatura y cultura,he,planificada
+he-06-005,he-06,5,Hebreo moderno: análisis crítico,he,planificada
+he-06-006,he-06,6,Hebreo moderno: dominios especializados,he,planificada
+he-06-007,he-06,7,Hebreo moderno: interpretación y traducción avanzada,he,planificada
+he-06-008,he-06,8,Hebreo moderno: investigación y corpus,he,planificada
+he-06-009,he-06,9,Hebreo moderno: portafolio de dominio,he,planificada
+he-06-010,he-06,10,Hebreo moderno: plan de mantenimiento,he,planificada
+fa-01-001,fa-01,1,Persa: sistema de escritura o señas,fa,planificada
+fa-01-002,fa-01,2,Persa: sonidos o parámetros gestuales,fa,planificada
+fa-01-003,fa-01,3,Persa: saludos y presentación,fa,planificada
+fa-01-004,fa-01,4,"Persa: números, fechas y tiempo",fa,planificada
+fa-01-005,fa-01,5,Persa: objetos cotidianos,fa,planificada
+fa-01-006,fa-01,6,Persa: preguntas básicas,fa,planificada
+fa-01-007,fa-01,7,Persa: negación y afirmación,fa,planificada
+fa-01-008,fa-01,8,Persa: interacciones de supervivencia,fa,planificada
+fa-01-009,fa-01,9,Persa: reconocimiento de grafemas y escritura guiada,fa,planificada
+fa-01-010,fa-01,10,Persa: entrada de texto y lectura progresiva,fa,planificada
+fa-02-001,fa-02,1,Persa: familia y rutinas,fa,planificada
+fa-02-002,fa-02,2,Persa: lugares y desplazamientos,fa,planificada
+fa-02-003,fa-02,3,Persa: compras y servicios,fa,planificada
+fa-02-004,fa-02,4,Persa: pasado y futuro según la lengua,fa,planificada
+fa-02-005,fa-02,5,Persa: descripciones,fa,planificada
+fa-02-006,fa-02,6,Persa: comprensión de mensajes,fa,planificada
+fa-02-007,fa-02,7,Persa: conversaciones cotidianas,fa,planificada
+fa-02-008,fa-02,8,Persa: lectura y producción breve,fa,planificada
+fa-02-009,fa-02,9,Persa: repaso integrado,fa,planificada
+fa-03-001,fa-03,1,Persa: narrar experiencias,fa,planificada
+fa-03-002,fa-03,2,Persa: opiniones y argumentos,fa,planificada
+fa-03-003,fa-03,3,Persa: medios y noticias,fa,planificada
+fa-03-004,fa-03,4,Persa: conectores,fa,planificada
+fa-03-005,fa-03,5,Persa: matices temporales y aspectuales,fa,planificada
+fa-03-006,fa-03,6,Persa: registro informal y formal,fa,planificada
+fa-03-007,fa-03,7,Persa: conversación espontánea,fa,planificada
+fa-03-008,fa-03,8,Persa: escritura funcional,fa,planificada
+fa-03-009,fa-03,9,Persa: variación regional,fa,planificada
+fa-03-010,fa-03,10,Persa: proyecto de interacción,fa,planificada
+fa-04-001,fa-04,1,Persa: discursos extensos,fa,planificada
+fa-04-002,fa-04,2,Persa: inferencia contextual,fa,planificada
+fa-04-003,fa-04,3,Persa: debate,fa,planificada
+fa-04-004,fa-04,4,Persa: textos técnicos,fa,planificada
+fa-04-005,fa-04,5,Persa: escritura argumentativa,fa,planificada
+fa-04-006,fa-04,6,Persa: colocaciones y expresiones,fa,planificada
+fa-04-007,fa-04,7,Persa: reparación comunicativa,fa,planificada
+fa-04-008,fa-04,8,Persa: mediación y síntesis,fa,planificada
+fa-04-009,fa-04,9,Persa: variación sociocultural,fa,planificada
+fa-04-010,fa-04,10,Persa: proyecto profesional,fa,planificada
+fa-04-011,fa-04,11,Persa: evaluación integrada,fa,planificada
+fa-05-001,fa-05,1,Persa: lectura especializada,fa,planificada
+fa-05-002,fa-05,2,Persa: pronunciación o producción gestual avanzada,fa,planificada
+fa-05-003,fa-05,3,Persa: subtexto y pragmática,fa,planificada
+fa-05-004,fa-05,4,Persa: presentaciones,fa,planificada
+fa-05-005,fa-05,5,Persa: redacción profesional,fa,planificada
+fa-05-006,fa-05,6,Persa: negociación,fa,planificada
+fa-05-007,fa-05,7,Persa: géneros académicos,fa,planificada
+fa-05-008,fa-05,8,Persa: traducción y mediación,fa,planificada
+fa-05-009,fa-05,9,Persa: corpus auténticos,fa,planificada
+fa-05-010,fa-05,10,Persa: proyecto de especialidad,fa,planificada
+fa-05-011,fa-05,11,Persa: edición y revisión,fa,planificada
+fa-05-012,fa-05,12,Persa: evaluación auténtica,fa,planificada
+fa-06-001,fa-06,1,Persa: matices semánticos,fa,planificada
+fa-06-002,fa-06,2,Persa: estilos y registros,fa,planificada
+fa-06-003,fa-06,3,Persa: retórica,fa,planificada
+fa-06-004,fa-06,4,Persa: literatura y cultura,fa,planificada
+fa-06-005,fa-06,5,Persa: análisis crítico,fa,planificada
+fa-06-006,fa-06,6,Persa: dominios especializados,fa,planificada
+fa-06-007,fa-06,7,Persa: interpretación y traducción avanzada,fa,planificada
+fa-06-008,fa-06,8,Persa: investigación y corpus,fa,planificada
+fa-06-009,fa-06,9,Persa: portafolio de dominio,fa,planificada
+fa-06-010,fa-06,10,Persa: plan de mantenimiento,fa,planificada
+hi-01-001,hi-01,1,Hindi: sistema de escritura o señas,hi,planificada
+hi-01-002,hi-01,2,Hindi: sonidos o parámetros gestuales,hi,planificada
+hi-01-003,hi-01,3,Hindi: saludos y presentación,hi,planificada
+hi-01-004,hi-01,4,"Hindi: números, fechas y tiempo",hi,planificada
+hi-01-005,hi-01,5,Hindi: objetos cotidianos,hi,planificada
+hi-01-006,hi-01,6,Hindi: preguntas básicas,hi,planificada
+hi-01-007,hi-01,7,Hindi: negación y afirmación,hi,planificada
+hi-01-008,hi-01,8,Hindi: interacciones de supervivencia,hi,planificada
+hi-01-009,hi-01,9,Hindi: reconocimiento de grafemas y escritura guiada,hi,planificada
+hi-01-010,hi-01,10,Hindi: entrada de texto y lectura progresiva,hi,planificada
+hi-02-001,hi-02,1,Hindi: familia y rutinas,hi,planificada
+hi-02-002,hi-02,2,Hindi: lugares y desplazamientos,hi,planificada
+hi-02-003,hi-02,3,Hindi: compras y servicios,hi,planificada
+hi-02-004,hi-02,4,Hindi: pasado y futuro según la lengua,hi,planificada
+hi-02-005,hi-02,5,Hindi: descripciones,hi,planificada
+hi-02-006,hi-02,6,Hindi: comprensión de mensajes,hi,planificada
+hi-02-007,hi-02,7,Hindi: conversaciones cotidianas,hi,planificada
+hi-02-008,hi-02,8,Hindi: lectura y producción breve,hi,planificada
+hi-02-009,hi-02,9,Hindi: repaso integrado,hi,planificada
+hi-03-001,hi-03,1,Hindi: narrar experiencias,hi,planificada
+hi-03-002,hi-03,2,Hindi: opiniones y argumentos,hi,planificada
+hi-03-003,hi-03,3,Hindi: medios y noticias,hi,planificada
+hi-03-004,hi-03,4,Hindi: conectores,hi,planificada
+hi-03-005,hi-03,5,Hindi: matices temporales y aspectuales,hi,planificada
+hi-03-006,hi-03,6,Hindi: registro informal y formal,hi,planificada
+hi-03-007,hi-03,7,Hindi: conversación espontánea,hi,planificada
+hi-03-008,hi-03,8,Hindi: escritura funcional,hi,planificada
+hi-03-009,hi-03,9,Hindi: variación regional,hi,planificada
+hi-03-010,hi-03,10,Hindi: proyecto de interacción,hi,planificada
+hi-04-001,hi-04,1,Hindi: discursos extensos,hi,planificada
+hi-04-002,hi-04,2,Hindi: inferencia contextual,hi,planificada
+hi-04-003,hi-04,3,Hindi: debate,hi,planificada
+hi-04-004,hi-04,4,Hindi: textos técnicos,hi,planificada
+hi-04-005,hi-04,5,Hindi: escritura argumentativa,hi,planificada
+hi-04-006,hi-04,6,Hindi: colocaciones y expresiones,hi,planificada
+hi-04-007,hi-04,7,Hindi: reparación comunicativa,hi,planificada
+hi-04-008,hi-04,8,Hindi: mediación y síntesis,hi,planificada
+hi-04-009,hi-04,9,Hindi: variación sociocultural,hi,planificada
+hi-04-010,hi-04,10,Hindi: proyecto profesional,hi,planificada
+hi-04-011,hi-04,11,Hindi: evaluación integrada,hi,planificada
+hi-05-001,hi-05,1,Hindi: lectura especializada,hi,planificada
+hi-05-002,hi-05,2,Hindi: pronunciación o producción gestual avanzada,hi,planificada
+hi-05-003,hi-05,3,Hindi: subtexto y pragmática,hi,planificada
+hi-05-004,hi-05,4,Hindi: presentaciones,hi,planificada
+hi-05-005,hi-05,5,Hindi: redacción profesional,hi,planificada
+hi-05-006,hi-05,6,Hindi: negociación,hi,planificada
+hi-05-007,hi-05,7,Hindi: géneros académicos,hi,planificada
+hi-05-008,hi-05,8,Hindi: traducción y mediación,hi,planificada
+hi-05-009,hi-05,9,Hindi: corpus auténticos,hi,planificada
+hi-05-010,hi-05,10,Hindi: proyecto de especialidad,hi,planificada
+hi-05-011,hi-05,11,Hindi: edición y revisión,hi,planificada
+hi-05-012,hi-05,12,Hindi: evaluación auténtica,hi,planificada
+hi-06-001,hi-06,1,Hindi: matices semánticos,hi,planificada
+hi-06-002,hi-06,2,Hindi: estilos y registros,hi,planificada
+hi-06-003,hi-06,3,Hindi: retórica,hi,planificada
+hi-06-004,hi-06,4,Hindi: literatura y cultura,hi,planificada
+hi-06-005,hi-06,5,Hindi: análisis crítico,hi,planificada
+hi-06-006,hi-06,6,Hindi: dominios especializados,hi,planificada
+hi-06-007,hi-06,7,Hindi: interpretación y traducción avanzada,hi,planificada
+hi-06-008,hi-06,8,Hindi: investigación y corpus,hi,planificada
+hi-06-009,hi-06,9,Hindi: portafolio de dominio,hi,planificada
+hi-06-010,hi-06,10,Hindi: plan de mantenimiento,hi,planificada
+bn-01-001,bn-01,1,Bengalí: sistema de escritura o señas,bn,planificada
+bn-01-002,bn-01,2,Bengalí: sonidos o parámetros gestuales,bn,planificada
+bn-01-003,bn-01,3,Bengalí: saludos y presentación,bn,planificada
+bn-01-004,bn-01,4,"Bengalí: números, fechas y tiempo",bn,planificada
+bn-01-005,bn-01,5,Bengalí: objetos cotidianos,bn,planificada
+bn-01-006,bn-01,6,Bengalí: preguntas básicas,bn,planificada
+bn-01-007,bn-01,7,Bengalí: negación y afirmación,bn,planificada
+bn-01-008,bn-01,8,Bengalí: interacciones de supervivencia,bn,planificada
+bn-01-009,bn-01,9,Bengalí: reconocimiento de grafemas y escritura guiada,bn,planificada
+bn-01-010,bn-01,10,Bengalí: entrada de texto y lectura progresiva,bn,planificada
+bn-02-001,bn-02,1,Bengalí: familia y rutinas,bn,planificada
+bn-02-002,bn-02,2,Bengalí: lugares y desplazamientos,bn,planificada
+bn-02-003,bn-02,3,Bengalí: compras y servicios,bn,planificada
+bn-02-004,bn-02,4,Bengalí: pasado y futuro según la lengua,bn,planificada
+bn-02-005,bn-02,5,Bengalí: descripciones,bn,planificada
+bn-02-006,bn-02,6,Bengalí: comprensión de mensajes,bn,planificada
+bn-02-007,bn-02,7,Bengalí: conversaciones cotidianas,bn,planificada
+bn-02-008,bn-02,8,Bengalí: lectura y producción breve,bn,planificada
+bn-02-009,bn-02,9,Bengalí: repaso integrado,bn,planificada
+bn-03-001,bn-03,1,Bengalí: narrar experiencias,bn,planificada
+bn-03-002,bn-03,2,Bengalí: opiniones y argumentos,bn,planificada
+bn-03-003,bn-03,3,Bengalí: medios y noticias,bn,planificada
+bn-03-004,bn-03,4,Bengalí: conectores,bn,planificada
+bn-03-005,bn-03,5,Bengalí: matices temporales y aspectuales,bn,planificada
+bn-03-006,bn-03,6,Bengalí: registro informal y formal,bn,planificada
+bn-03-007,bn-03,7,Bengalí: conversación espontánea,bn,planificada
+bn-03-008,bn-03,8,Bengalí: escritura funcional,bn,planificada
+bn-03-009,bn-03,9,Bengalí: variación regional,bn,planificada
+bn-03-010,bn-03,10,Bengalí: proyecto de interacción,bn,planificada
+bn-04-001,bn-04,1,Bengalí: discursos extensos,bn,planificada
+bn-04-002,bn-04,2,Bengalí: inferencia contextual,bn,planificada
+bn-04-003,bn-04,3,Bengalí: debate,bn,planificada
+bn-04-004,bn-04,4,Bengalí: textos técnicos,bn,planificada
+bn-04-005,bn-04,5,Bengalí: escritura argumentativa,bn,planificada
+bn-04-006,bn-04,6,Bengalí: colocaciones y expresiones,bn,planificada
+bn-04-007,bn-04,7,Bengalí: reparación comunicativa,bn,planificada
+bn-04-008,bn-04,8,Bengalí: mediación y síntesis,bn,planificada
+bn-04-009,bn-04,9,Bengalí: variación sociocultural,bn,planificada
+bn-04-010,bn-04,10,Bengalí: proyecto profesional,bn,planificada
+bn-04-011,bn-04,11,Bengalí: evaluación integrada,bn,planificada
+bn-05-001,bn-05,1,Bengalí: lectura especializada,bn,planificada
+bn-05-002,bn-05,2,Bengalí: pronunciación o producción gestual avanzada,bn,planificada
+bn-05-003,bn-05,3,Bengalí: subtexto y pragmática,bn,planificada
+bn-05-004,bn-05,4,Bengalí: presentaciones,bn,planificada
+bn-05-005,bn-05,5,Bengalí: redacción profesional,bn,planificada
+bn-05-006,bn-05,6,Bengalí: negociación,bn,planificada
+bn-05-007,bn-05,7,Bengalí: géneros académicos,bn,planificada
+bn-05-008,bn-05,8,Bengalí: traducción y mediación,bn,planificada
+bn-05-009,bn-05,9,Bengalí: corpus auténticos,bn,planificada
+bn-05-010,bn-05,10,Bengalí: proyecto de especialidad,bn,planificada
+bn-05-011,bn-05,11,Bengalí: edición y revisión,bn,planificada
+bn-05-012,bn-05,12,Bengalí: evaluación auténtica,bn,planificada
+bn-06-001,bn-06,1,Bengalí: matices semánticos,bn,planificada
+bn-06-002,bn-06,2,Bengalí: estilos y registros,bn,planificada
+bn-06-003,bn-06,3,Bengalí: retórica,bn,planificada
+bn-06-004,bn-06,4,Bengalí: literatura y cultura,bn,planificada
+bn-06-005,bn-06,5,Bengalí: análisis crítico,bn,planificada
+bn-06-006,bn-06,6,Bengalí: dominios especializados,bn,planificada
+bn-06-007,bn-06,7,Bengalí: interpretación y traducción avanzada,bn,planificada
+bn-06-008,bn-06,8,Bengalí: investigación y corpus,bn,planificada
+bn-06-009,bn-06,9,Bengalí: portafolio de dominio,bn,planificada
+bn-06-010,bn-06,10,Bengalí: plan de mantenimiento,bn,planificada
+zh-01-001,zh-01,1,Mandarín: sistema de escritura o señas,zh,planificada
+zh-01-002,zh-01,2,Mandarín: sonidos o parámetros gestuales,zh,planificada
+zh-01-003,zh-01,3,Mandarín: saludos y presentación,zh,planificada
+zh-01-004,zh-01,4,"Mandarín: números, fechas y tiempo",zh,planificada
+zh-01-005,zh-01,5,Mandarín: objetos cotidianos,zh,planificada
+zh-01-006,zh-01,6,Mandarín: preguntas básicas,zh,planificada
+zh-01-007,zh-01,7,Mandarín: negación y afirmación,zh,planificada
+zh-01-008,zh-01,8,Mandarín: interacciones de supervivencia,zh,planificada
+zh-01-009,zh-01,9,Mandarín: reconocimiento de grafemas y escritura guiada,zh,planificada
+zh-01-010,zh-01,10,Mandarín: entrada de texto y lectura progresiva,zh,planificada
+zh-02-001,zh-02,1,Mandarín: familia y rutinas,zh,planificada
+zh-02-002,zh-02,2,Mandarín: lugares y desplazamientos,zh,planificada
+zh-02-003,zh-02,3,Mandarín: compras y servicios,zh,planificada
+zh-02-004,zh-02,4,Mandarín: pasado y futuro según la lengua,zh,planificada
+zh-02-005,zh-02,5,Mandarín: descripciones,zh,planificada
+zh-02-006,zh-02,6,Mandarín: comprensión de mensajes,zh,planificada
+zh-02-007,zh-02,7,Mandarín: conversaciones cotidianas,zh,planificada
+zh-02-008,zh-02,8,Mandarín: lectura y producción breve,zh,planificada
+zh-02-009,zh-02,9,Mandarín: repaso integrado,zh,planificada
+zh-03-001,zh-03,1,Mandarín: narrar experiencias,zh,planificada
+zh-03-002,zh-03,2,Mandarín: opiniones y argumentos,zh,planificada
+zh-03-003,zh-03,3,Mandarín: medios y noticias,zh,planificada
+zh-03-004,zh-03,4,Mandarín: conectores,zh,planificada
+zh-03-005,zh-03,5,Mandarín: matices temporales y aspectuales,zh,planificada
+zh-03-006,zh-03,6,Mandarín: registro informal y formal,zh,planificada
+zh-03-007,zh-03,7,Mandarín: conversación espontánea,zh,planificada
+zh-03-008,zh-03,8,Mandarín: escritura funcional,zh,planificada
+zh-03-009,zh-03,9,Mandarín: variación regional,zh,planificada
+zh-03-010,zh-03,10,Mandarín: proyecto de interacción,zh,planificada
+zh-04-001,zh-04,1,Mandarín: discursos extensos,zh,planificada
+zh-04-002,zh-04,2,Mandarín: inferencia contextual,zh,planificada
+zh-04-003,zh-04,3,Mandarín: debate,zh,planificada
+zh-04-004,zh-04,4,Mandarín: textos técnicos,zh,planificada
+zh-04-005,zh-04,5,Mandarín: escritura argumentativa,zh,planificada
+zh-04-006,zh-04,6,Mandarín: colocaciones y expresiones,zh,planificada
+zh-04-007,zh-04,7,Mandarín: reparación comunicativa,zh,planificada
+zh-04-008,zh-04,8,Mandarín: mediación y síntesis,zh,planificada
+zh-04-009,zh-04,9,Mandarín: variación sociocultural,zh,planificada
+zh-04-010,zh-04,10,Mandarín: proyecto profesional,zh,planificada
+zh-04-011,zh-04,11,Mandarín: evaluación integrada,zh,planificada
+zh-05-001,zh-05,1,Mandarín: lectura especializada,zh,planificada
+zh-05-002,zh-05,2,Mandarín: pronunciación o producción gestual avanzada,zh,planificada
+zh-05-003,zh-05,3,Mandarín: subtexto y pragmática,zh,planificada
+zh-05-004,zh-05,4,Mandarín: presentaciones,zh,planificada
+zh-05-005,zh-05,5,Mandarín: redacción profesional,zh,planificada
+zh-05-006,zh-05,6,Mandarín: negociación,zh,planificada
+zh-05-007,zh-05,7,Mandarín: géneros académicos,zh,planificada
+zh-05-008,zh-05,8,Mandarín: traducción y mediación,zh,planificada
+zh-05-009,zh-05,9,Mandarín: corpus auténticos,zh,planificada
+zh-05-010,zh-05,10,Mandarín: proyecto de especialidad,zh,planificada
+zh-05-011,zh-05,11,Mandarín: edición y revisión,zh,planificada
+zh-05-012,zh-05,12,Mandarín: evaluación auténtica,zh,planificada
+zh-06-001,zh-06,1,Mandarín: matices semánticos,zh,planificada
+zh-06-002,zh-06,2,Mandarín: estilos y registros,zh,planificada
+zh-06-003,zh-06,3,Mandarín: retórica,zh,planificada
+zh-06-004,zh-06,4,Mandarín: literatura y cultura,zh,planificada
+zh-06-005,zh-06,5,Mandarín: análisis crítico,zh,planificada
+zh-06-006,zh-06,6,Mandarín: dominios especializados,zh,planificada
+zh-06-007,zh-06,7,Mandarín: interpretación y traducción avanzada,zh,planificada
+zh-06-008,zh-06,8,Mandarín: investigación y corpus,zh,planificada
+zh-06-009,zh-06,9,Mandarín: portafolio de dominio,zh,planificada
+zh-06-010,zh-06,10,Mandarín: plan de mantenimiento,zh,planificada
+ja-01-001,ja-01,1,Japonés: sistema de escritura o señas,ja,planificada
+ja-01-002,ja-01,2,Japonés: sonidos o parámetros gestuales,ja,planificada
+ja-01-003,ja-01,3,Japonés: saludos y presentación,ja,planificada
+ja-01-004,ja-01,4,"Japonés: números, fechas y tiempo",ja,planificada
+ja-01-005,ja-01,5,Japonés: objetos cotidianos,ja,planificada
+ja-01-006,ja-01,6,Japonés: preguntas básicas,ja,planificada
+ja-01-007,ja-01,7,Japonés: negación y afirmación,ja,planificada
+ja-01-008,ja-01,8,Japonés: interacciones de supervivencia,ja,planificada
+ja-01-009,ja-01,9,Japonés: reconocimiento de grafemas y escritura guiada,ja,planificada
+ja-01-010,ja-01,10,Japonés: entrada de texto y lectura progresiva,ja,planificada
+ja-02-001,ja-02,1,Japonés: familia y rutinas,ja,planificada
+ja-02-002,ja-02,2,Japonés: lugares y desplazamientos,ja,planificada
+ja-02-003,ja-02,3,Japonés: compras y servicios,ja,planificada
+ja-02-004,ja-02,4,Japonés: pasado y futuro según la lengua,ja,planificada
+ja-02-005,ja-02,5,Japonés: descripciones,ja,planificada
+ja-02-006,ja-02,6,Japonés: comprensión de mensajes,ja,planificada
+ja-02-007,ja-02,7,Japonés: conversaciones cotidianas,ja,planificada
+ja-02-008,ja-02,8,Japonés: lectura y producción breve,ja,planificada
+ja-02-009,ja-02,9,Japonés: repaso integrado,ja,planificada
+ja-03-001,ja-03,1,Japonés: narrar experiencias,ja,planificada
+ja-03-002,ja-03,2,Japonés: opiniones y argumentos,ja,planificada
+ja-03-003,ja-03,3,Japonés: medios y noticias,ja,planificada
+ja-03-004,ja-03,4,Japonés: conectores,ja,planificada
+ja-03-005,ja-03,5,Japonés: matices temporales y aspectuales,ja,planificada
+ja-03-006,ja-03,6,Japonés: registro informal y formal,ja,planificada
+ja-03-007,ja-03,7,Japonés: conversación espontánea,ja,planificada
+ja-03-008,ja-03,8,Japonés: escritura funcional,ja,planificada
+ja-03-009,ja-03,9,Japonés: variación regional,ja,planificada
+ja-03-010,ja-03,10,Japonés: proyecto de interacción,ja,planificada
+ja-04-001,ja-04,1,Japonés: discursos extensos,ja,planificada
+ja-04-002,ja-04,2,Japonés: inferencia contextual,ja,planificada
+ja-04-003,ja-04,3,Japonés: debate,ja,planificada
+ja-04-004,ja-04,4,Japonés: textos técnicos,ja,planificada
+ja-04-005,ja-04,5,Japonés: escritura argumentativa,ja,planificada
+ja-04-006,ja-04,6,Japonés: colocaciones y expresiones,ja,planificada
+ja-04-007,ja-04,7,Japonés: reparación comunicativa,ja,planificada
+ja-04-008,ja-04,8,Japonés: mediación y síntesis,ja,planificada
+ja-04-009,ja-04,9,Japonés: variación sociocultural,ja,planificada
+ja-04-010,ja-04,10,Japonés: proyecto profesional,ja,planificada
+ja-04-011,ja-04,11,Japonés: evaluación integrada,ja,planificada
+ja-05-001,ja-05,1,Japonés: lectura especializada,ja,planificada
+ja-05-002,ja-05,2,Japonés: pronunciación o producción gestual avanzada,ja,planificada
+ja-05-003,ja-05,3,Japonés: subtexto y pragmática,ja,planificada
+ja-05-004,ja-05,4,Japonés: presentaciones,ja,planificada
+ja-05-005,ja-05,5,Japonés: redacción profesional,ja,planificada
+ja-05-006,ja-05,6,Japonés: negociación,ja,planificada
+ja-05-007,ja-05,7,Japonés: géneros académicos,ja,planificada
+ja-05-008,ja-05,8,Japonés: traducción y mediación,ja,planificada
+ja-05-009,ja-05,9,Japonés: corpus auténticos,ja,planificada
+ja-05-010,ja-05,10,Japonés: proyecto de especialidad,ja,planificada
+ja-05-011,ja-05,11,Japonés: edición y revisión,ja,planificada
+ja-05-012,ja-05,12,Japonés: evaluación auténtica,ja,planificada
+ja-06-001,ja-06,1,Japonés: matices semánticos,ja,planificada
+ja-06-002,ja-06,2,Japonés: estilos y registros,ja,planificada
+ja-06-003,ja-06,3,Japonés: retórica,ja,planificada
+ja-06-004,ja-06,4,Japonés: literatura y cultura,ja,planificada
+ja-06-005,ja-06,5,Japonés: análisis crítico,ja,planificada
+ja-06-006,ja-06,6,Japonés: dominios especializados,ja,planificada
+ja-06-007,ja-06,7,Japonés: interpretación y traducción avanzada,ja,planificada
+ja-06-008,ja-06,8,Japonés: investigación y corpus,ja,planificada
+ja-06-009,ja-06,9,Japonés: portafolio de dominio,ja,planificada
+ja-06-010,ja-06,10,Japonés: plan de mantenimiento,ja,planificada
+ko-01-001,ko-01,1,Coreano: sistema de escritura o señas,ko,planificada
+ko-01-002,ko-01,2,Coreano: sonidos o parámetros gestuales,ko,planificada
+ko-01-003,ko-01,3,Coreano: saludos y presentación,ko,planificada
+ko-01-004,ko-01,4,"Coreano: números, fechas y tiempo",ko,planificada
+ko-01-005,ko-01,5,Coreano: objetos cotidianos,ko,planificada
+ko-01-006,ko-01,6,Coreano: preguntas básicas,ko,planificada
+ko-01-007,ko-01,7,Coreano: negación y afirmación,ko,planificada
+ko-01-008,ko-01,8,Coreano: interacciones de supervivencia,ko,planificada
+ko-01-009,ko-01,9,Coreano: reconocimiento de grafemas y escritura guiada,ko,planificada
+ko-01-010,ko-01,10,Coreano: entrada de texto y lectura progresiva,ko,planificada
+ko-02-001,ko-02,1,Coreano: familia y rutinas,ko,planificada
+ko-02-002,ko-02,2,Coreano: lugares y desplazamientos,ko,planificada
+ko-02-003,ko-02,3,Coreano: compras y servicios,ko,planificada
+ko-02-004,ko-02,4,Coreano: pasado y futuro según la lengua,ko,planificada
+ko-02-005,ko-02,5,Coreano: descripciones,ko,planificada
+ko-02-006,ko-02,6,Coreano: comprensión de mensajes,ko,planificada
+ko-02-007,ko-02,7,Coreano: conversaciones cotidianas,ko,planificada
+ko-02-008,ko-02,8,Coreano: lectura y producción breve,ko,planificada
+ko-02-009,ko-02,9,Coreano: repaso integrado,ko,planificada
+ko-03-001,ko-03,1,Coreano: narrar experiencias,ko,planificada
+ko-03-002,ko-03,2,Coreano: opiniones y argumentos,ko,planificada
+ko-03-003,ko-03,3,Coreano: medios y noticias,ko,planificada
+ko-03-004,ko-03,4,Coreano: conectores,ko,planificada
+ko-03-005,ko-03,5,Coreano: matices temporales y aspectuales,ko,planificada
+ko-03-006,ko-03,6,Coreano: registro informal y formal,ko,planificada
+ko-03-007,ko-03,7,Coreano: conversación espontánea,ko,planificada
+ko-03-008,ko-03,8,Coreano: escritura funcional,ko,planificada
+ko-03-009,ko-03,9,Coreano: variación regional,ko,planificada
+ko-03-010,ko-03,10,Coreano: proyecto de interacción,ko,planificada
+ko-04-001,ko-04,1,Coreano: discursos extensos,ko,planificada
+ko-04-002,ko-04,2,Coreano: inferencia contextual,ko,planificada
+ko-04-003,ko-04,3,Coreano: debate,ko,planificada
+ko-04-004,ko-04,4,Coreano: textos técnicos,ko,planificada
+ko-04-005,ko-04,5,Coreano: escritura argumentativa,ko,planificada
+ko-04-006,ko-04,6,Coreano: colocaciones y expresiones,ko,planificada
+ko-04-007,ko-04,7,Coreano: reparación comunicativa,ko,planificada
+ko-04-008,ko-04,8,Coreano: mediación y síntesis,ko,planificada
+ko-04-009,ko-04,9,Coreano: variación sociocultural,ko,planificada
+ko-04-010,ko-04,10,Coreano: proyecto profesional,ko,planificada
+ko-04-011,ko-04,11,Coreano: evaluación integrada,ko,planificada
+ko-05-001,ko-05,1,Coreano: lectura especializada,ko,planificada
+ko-05-002,ko-05,2,Coreano: pronunciación o producción gestual avanzada,ko,planificada
+ko-05-003,ko-05,3,Coreano: subtexto y pragmática,ko,planificada
+ko-05-004,ko-05,4,Coreano: presentaciones,ko,planificada
+ko-05-005,ko-05,5,Coreano: redacción profesional,ko,planificada
+ko-05-006,ko-05,6,Coreano: negociación,ko,planificada
+ko-05-007,ko-05,7,Coreano: géneros académicos,ko,planificada
+ko-05-008,ko-05,8,Coreano: traducción y mediación,ko,planificada
+ko-05-009,ko-05,9,Coreano: corpus auténticos,ko,planificada
+ko-05-010,ko-05,10,Coreano: proyecto de especialidad,ko,planificada
+ko-05-011,ko-05,11,Coreano: edición y revisión,ko,planificada
+ko-05-012,ko-05,12,Coreano: evaluación auténtica,ko,planificada
+ko-06-001,ko-06,1,Coreano: matices semánticos,ko,planificada
+ko-06-002,ko-06,2,Coreano: estilos y registros,ko,planificada
+ko-06-003,ko-06,3,Coreano: retórica,ko,planificada
+ko-06-004,ko-06,4,Coreano: literatura y cultura,ko,planificada
+ko-06-005,ko-06,5,Coreano: análisis crítico,ko,planificada
+ko-06-006,ko-06,6,Coreano: dominios especializados,ko,planificada
+ko-06-007,ko-06,7,Coreano: interpretación y traducción avanzada,ko,planificada
+ko-06-008,ko-06,8,Coreano: investigación y corpus,ko,planificada
+ko-06-009,ko-06,9,Coreano: portafolio de dominio,ko,planificada
+ko-06-010,ko-06,10,Coreano: plan de mantenimiento,ko,planificada
+vi-01-001,vi-01,1,Vietnamita: sistema de escritura o señas,vi,planificada
+vi-01-002,vi-01,2,Vietnamita: sonidos o parámetros gestuales,vi,planificada
+vi-01-003,vi-01,3,Vietnamita: saludos y presentación,vi,planificada
+vi-01-004,vi-01,4,"Vietnamita: números, fechas y tiempo",vi,planificada
+vi-01-005,vi-01,5,Vietnamita: objetos cotidianos,vi,planificada
+vi-01-006,vi-01,6,Vietnamita: preguntas básicas,vi,planificada
+vi-01-007,vi-01,7,Vietnamita: negación y afirmación,vi,planificada
+vi-01-008,vi-01,8,Vietnamita: interacciones de supervivencia,vi,planificada
+vi-02-001,vi-02,1,Vietnamita: familia y rutinas,vi,planificada
+vi-02-002,vi-02,2,Vietnamita: lugares y desplazamientos,vi,planificada
+vi-02-003,vi-02,3,Vietnamita: compras y servicios,vi,planificada
+vi-02-004,vi-02,4,Vietnamita: pasado y futuro según la lengua,vi,planificada
+vi-02-005,vi-02,5,Vietnamita: descripciones,vi,planificada
+vi-02-006,vi-02,6,Vietnamita: comprensión de mensajes,vi,planificada
+vi-02-007,vi-02,7,Vietnamita: conversaciones cotidianas,vi,planificada
+vi-02-008,vi-02,8,Vietnamita: lectura y producción breve,vi,planificada
+vi-02-009,vi-02,9,Vietnamita: repaso integrado,vi,planificada
+vi-03-001,vi-03,1,Vietnamita: narrar experiencias,vi,planificada
+vi-03-002,vi-03,2,Vietnamita: opiniones y argumentos,vi,planificada
+vi-03-003,vi-03,3,Vietnamita: medios y noticias,vi,planificada
+vi-03-004,vi-03,4,Vietnamita: conectores,vi,planificada
+vi-03-005,vi-03,5,Vietnamita: matices temporales y aspectuales,vi,planificada
+vi-03-006,vi-03,6,Vietnamita: registro informal y formal,vi,planificada
+vi-03-007,vi-03,7,Vietnamita: conversación espontánea,vi,planificada
+vi-03-008,vi-03,8,Vietnamita: escritura funcional,vi,planificada
+vi-03-009,vi-03,9,Vietnamita: variación regional,vi,planificada
+vi-03-010,vi-03,10,Vietnamita: proyecto de interacción,vi,planificada
+vi-04-001,vi-04,1,Vietnamita: discursos extensos,vi,planificada
+vi-04-002,vi-04,2,Vietnamita: inferencia contextual,vi,planificada
+vi-04-003,vi-04,3,Vietnamita: debate,vi,planificada
+vi-04-004,vi-04,4,Vietnamita: textos técnicos,vi,planificada
+vi-04-005,vi-04,5,Vietnamita: escritura argumentativa,vi,planificada
+vi-04-006,vi-04,6,Vietnamita: colocaciones y expresiones,vi,planificada
+vi-04-007,vi-04,7,Vietnamita: reparación comunicativa,vi,planificada
+vi-04-008,vi-04,8,Vietnamita: mediación y síntesis,vi,planificada
+vi-04-009,vi-04,9,Vietnamita: variación sociocultural,vi,planificada
+vi-04-010,vi-04,10,Vietnamita: proyecto profesional,vi,planificada
+vi-04-011,vi-04,11,Vietnamita: evaluación integrada,vi,planificada
+vi-05-001,vi-05,1,Vietnamita: lectura especializada,vi,planificada
+vi-05-002,vi-05,2,Vietnamita: pronunciación o producción gestual avanzada,vi,planificada
+vi-05-003,vi-05,3,Vietnamita: subtexto y pragmática,vi,planificada
+vi-05-004,vi-05,4,Vietnamita: presentaciones,vi,planificada
+vi-05-005,vi-05,5,Vietnamita: redacción profesional,vi,planificada
+vi-05-006,vi-05,6,Vietnamita: negociación,vi,planificada
+vi-05-007,vi-05,7,Vietnamita: géneros académicos,vi,planificada
+vi-05-008,vi-05,8,Vietnamita: traducción y mediación,vi,planificada
+vi-05-009,vi-05,9,Vietnamita: corpus auténticos,vi,planificada
+vi-05-010,vi-05,10,Vietnamita: proyecto de especialidad,vi,planificada
+vi-05-011,vi-05,11,Vietnamita: edición y revisión,vi,planificada
+vi-05-012,vi-05,12,Vietnamita: evaluación auténtica,vi,planificada
+vi-06-001,vi-06,1,Vietnamita: matices semánticos,vi,planificada
+vi-06-002,vi-06,2,Vietnamita: estilos y registros,vi,planificada
+vi-06-003,vi-06,3,Vietnamita: retórica,vi,planificada
+vi-06-004,vi-06,4,Vietnamita: literatura y cultura,vi,planificada
+vi-06-005,vi-06,5,Vietnamita: análisis crítico,vi,planificada
+vi-06-006,vi-06,6,Vietnamita: dominios especializados,vi,planificada
+vi-06-007,vi-06,7,Vietnamita: interpretación y traducción avanzada,vi,planificada
+vi-06-008,vi-06,8,Vietnamita: investigación y corpus,vi,planificada
+vi-06-009,vi-06,9,Vietnamita: portafolio de dominio,vi,planificada
+vi-06-010,vi-06,10,Vietnamita: plan de mantenimiento,vi,planificada
+th-01-001,th-01,1,Tailandés: sistema de escritura o señas,th,planificada
+th-01-002,th-01,2,Tailandés: sonidos o parámetros gestuales,th,planificada
+th-01-003,th-01,3,Tailandés: saludos y presentación,th,planificada
+th-01-004,th-01,4,"Tailandés: números, fechas y tiempo",th,planificada
+th-01-005,th-01,5,Tailandés: objetos cotidianos,th,planificada
+th-01-006,th-01,6,Tailandés: preguntas básicas,th,planificada
+th-01-007,th-01,7,Tailandés: negación y afirmación,th,planificada
+th-01-008,th-01,8,Tailandés: interacciones de supervivencia,th,planificada
+th-01-009,th-01,9,Tailandés: reconocimiento de grafemas y escritura guiada,th,planificada
+th-01-010,th-01,10,Tailandés: entrada de texto y lectura progresiva,th,planificada
+th-02-001,th-02,1,Tailandés: familia y rutinas,th,planificada
+th-02-002,th-02,2,Tailandés: lugares y desplazamientos,th,planificada
+th-02-003,th-02,3,Tailandés: compras y servicios,th,planificada
+th-02-004,th-02,4,Tailandés: pasado y futuro según la lengua,th,planificada
+th-02-005,th-02,5,Tailandés: descripciones,th,planificada
+th-02-006,th-02,6,Tailandés: comprensión de mensajes,th,planificada
+th-02-007,th-02,7,Tailandés: conversaciones cotidianas,th,planificada
+th-02-008,th-02,8,Tailandés: lectura y producción breve,th,planificada
+th-02-009,th-02,9,Tailandés: repaso integrado,th,planificada
+th-03-001,th-03,1,Tailandés: narrar experiencias,th,planificada
+th-03-002,th-03,2,Tailandés: opiniones y argumentos,th,planificada
+th-03-003,th-03,3,Tailandés: medios y noticias,th,planificada
+th-03-004,th-03,4,Tailandés: conectores,th,planificada
+th-03-005,th-03,5,Tailandés: matices temporales y aspectuales,th,planificada
+th-03-006,th-03,6,Tailandés: registro informal y formal,th,planificada
+th-03-007,th-03,7,Tailandés: conversación espontánea,th,planificada
+th-03-008,th-03,8,Tailandés: escritura funcional,th,planificada
+th-03-009,th-03,9,Tailandés: variación regional,th,planificada
+th-03-010,th-03,10,Tailandés: proyecto de interacción,th,planificada
+th-04-001,th-04,1,Tailandés: discursos extensos,th,planificada
+th-04-002,th-04,2,Tailandés: inferencia contextual,th,planificada
+th-04-003,th-04,3,Tailandés: debate,th,planificada
+th-04-004,th-04,4,Tailandés: textos técnicos,th,planificada
+th-04-005,th-04,5,Tailandés: escritura argumentativa,th,planificada
+th-04-006,th-04,6,Tailandés: colocaciones y expresiones,th,planificada
+th-04-007,th-04,7,Tailandés: reparación comunicativa,th,planificada
+th-04-008,th-04,8,Tailandés: mediación y síntesis,th,planificada
+th-04-009,th-04,9,Tailandés: variación sociocultural,th,planificada
+th-04-010,th-04,10,Tailandés: proyecto profesional,th,planificada
+th-04-011,th-04,11,Tailandés: evaluación integrada,th,planificada
+th-05-001,th-05,1,Tailandés: lectura especializada,th,planificada
+th-05-002,th-05,2,Tailandés: pronunciación o producción gestual avanzada,th,planificada
+th-05-003,th-05,3,Tailandés: subtexto y pragmática,th,planificada
+th-05-004,th-05,4,Tailandés: presentaciones,th,planificada
+th-05-005,th-05,5,Tailandés: redacción profesional,th,planificada
+th-05-006,th-05,6,Tailandés: negociación,th,planificada
+th-05-007,th-05,7,Tailandés: géneros académicos,th,planificada
+th-05-008,th-05,8,Tailandés: traducción y mediación,th,planificada
+th-05-009,th-05,9,Tailandés: corpus auténticos,th,planificada
+th-05-010,th-05,10,Tailandés: proyecto de especialidad,th,planificada
+th-05-011,th-05,11,Tailandés: edición y revisión,th,planificada
+th-05-012,th-05,12,Tailandés: evaluación auténtica,th,planificada
+th-06-001,th-06,1,Tailandés: matices semánticos,th,planificada
+th-06-002,th-06,2,Tailandés: estilos y registros,th,planificada
+th-06-003,th-06,3,Tailandés: retórica,th,planificada
+th-06-004,th-06,4,Tailandés: literatura y cultura,th,planificada
+th-06-005,th-06,5,Tailandés: análisis crítico,th,planificada
+th-06-006,th-06,6,Tailandés: dominios especializados,th,planificada
+th-06-007,th-06,7,Tailandés: interpretación y traducción avanzada,th,planificada
+th-06-008,th-06,8,Tailandés: investigación y corpus,th,planificada
+th-06-009,th-06,9,Tailandés: portafolio de dominio,th,planificada
+th-06-010,th-06,10,Tailandés: plan de mantenimiento,th,planificada
+id-01-001,id-01,1,Indonesio: sistema de escritura o señas,id,planificada
+id-01-002,id-01,2,Indonesio: sonidos o parámetros gestuales,id,planificada
+id-01-003,id-01,3,Indonesio: saludos y presentación,id,planificada
+id-01-004,id-01,4,"Indonesio: números, fechas y tiempo",id,planificada
+id-01-005,id-01,5,Indonesio: objetos cotidianos,id,planificada
+id-01-006,id-01,6,Indonesio: preguntas básicas,id,planificada
+id-01-007,id-01,7,Indonesio: negación y afirmación,id,planificada
+id-01-008,id-01,8,Indonesio: interacciones de supervivencia,id,planificada
+id-02-001,id-02,1,Indonesio: familia y rutinas,id,planificada
+id-02-002,id-02,2,Indonesio: lugares y desplazamientos,id,planificada
+id-02-003,id-02,3,Indonesio: compras y servicios,id,planificada
+id-02-004,id-02,4,Indonesio: pasado y futuro según la lengua,id,planificada
+id-02-005,id-02,5,Indonesio: descripciones,id,planificada
+id-02-006,id-02,6,Indonesio: comprensión de mensajes,id,planificada
+id-02-007,id-02,7,Indonesio: conversaciones cotidianas,id,planificada
+id-02-008,id-02,8,Indonesio: lectura y producción breve,id,planificada
+id-02-009,id-02,9,Indonesio: repaso integrado,id,planificada
+id-03-001,id-03,1,Indonesio: narrar experiencias,id,planificada
+id-03-002,id-03,2,Indonesio: opiniones y argumentos,id,planificada
+id-03-003,id-03,3,Indonesio: medios y noticias,id,planificada
+id-03-004,id-03,4,Indonesio: conectores,id,planificada
+id-03-005,id-03,5,Indonesio: matices temporales y aspectuales,id,planificada
+id-03-006,id-03,6,Indonesio: registro informal y formal,id,planificada
+id-03-007,id-03,7,Indonesio: conversación espontánea,id,planificada
+id-03-008,id-03,8,Indonesio: escritura funcional,id,planificada
+id-03-009,id-03,9,Indonesio: variación regional,id,planificada
+id-03-010,id-03,10,Indonesio: proyecto de interacción,id,planificada
+id-04-001,id-04,1,Indonesio: discursos extensos,id,planificada
+id-04-002,id-04,2,Indonesio: inferencia contextual,id,planificada
+id-04-003,id-04,3,Indonesio: debate,id,planificada
+id-04-004,id-04,4,Indonesio: textos técnicos,id,planificada
+id-04-005,id-04,5,Indonesio: escritura argumentativa,id,planificada
+id-04-006,id-04,6,Indonesio: colocaciones y expresiones,id,planificada
+id-04-007,id-04,7,Indonesio: reparación comunicativa,id,planificada
+id-04-008,id-04,8,Indonesio: mediación y síntesis,id,planificada
+id-04-009,id-04,9,Indonesio: variación sociocultural,id,planificada
+id-04-010,id-04,10,Indonesio: proyecto profesional,id,planificada
+id-04-011,id-04,11,Indonesio: evaluación integrada,id,planificada
+id-05-001,id-05,1,Indonesio: lectura especializada,id,planificada
+id-05-002,id-05,2,Indonesio: pronunciación o producción gestual avanzada,id,planificada
+id-05-003,id-05,3,Indonesio: subtexto y pragmática,id,planificada
+id-05-004,id-05,4,Indonesio: presentaciones,id,planificada
+id-05-005,id-05,5,Indonesio: redacción profesional,id,planificada
+id-05-006,id-05,6,Indonesio: negociación,id,planificada
+id-05-007,id-05,7,Indonesio: géneros académicos,id,planificada
+id-05-008,id-05,8,Indonesio: traducción y mediación,id,planificada
+id-05-009,id-05,9,Indonesio: corpus auténticos,id,planificada
+id-05-010,id-05,10,Indonesio: proyecto de especialidad,id,planificada
+id-05-011,id-05,11,Indonesio: edición y revisión,id,planificada
+id-05-012,id-05,12,Indonesio: evaluación auténtica,id,planificada
+id-06-001,id-06,1,Indonesio: matices semánticos,id,planificada
+id-06-002,id-06,2,Indonesio: estilos y registros,id,planificada
+id-06-003,id-06,3,Indonesio: retórica,id,planificada
+id-06-004,id-06,4,Indonesio: literatura y cultura,id,planificada
+id-06-005,id-06,5,Indonesio: análisis crítico,id,planificada
+id-06-006,id-06,6,Indonesio: dominios especializados,id,planificada
+id-06-007,id-06,7,Indonesio: interpretación y traducción avanzada,id,planificada
+id-06-008,id-06,8,Indonesio: investigación y corpus,id,planificada
+id-06-009,id-06,9,Indonesio: portafolio de dominio,id,planificada
+id-06-010,id-06,10,Indonesio: plan de mantenimiento,id,planificada
+sw-01-001,sw-01,1,Suajili: sistema de escritura o señas,sw,planificada
+sw-01-002,sw-01,2,Suajili: sonidos o parámetros gestuales,sw,planificada
+sw-01-003,sw-01,3,Suajili: saludos y presentación,sw,planificada
+sw-01-004,sw-01,4,"Suajili: números, fechas y tiempo",sw,planificada
+sw-01-005,sw-01,5,Suajili: objetos cotidianos,sw,planificada
+sw-01-006,sw-01,6,Suajili: preguntas básicas,sw,planificada
+sw-01-007,sw-01,7,Suajili: negación y afirmación,sw,planificada
+sw-01-008,sw-01,8,Suajili: interacciones de supervivencia,sw,planificada
+sw-02-001,sw-02,1,Suajili: familia y rutinas,sw,planificada
+sw-02-002,sw-02,2,Suajili: lugares y desplazamientos,sw,planificada
+sw-02-003,sw-02,3,Suajili: compras y servicios,sw,planificada
+sw-02-004,sw-02,4,Suajili: pasado y futuro según la lengua,sw,planificada
+sw-02-005,sw-02,5,Suajili: descripciones,sw,planificada
+sw-02-006,sw-02,6,Suajili: comprensión de mensajes,sw,planificada
+sw-02-007,sw-02,7,Suajili: conversaciones cotidianas,sw,planificada
+sw-02-008,sw-02,8,Suajili: lectura y producción breve,sw,planificada
+sw-02-009,sw-02,9,Suajili: repaso integrado,sw,planificada
+sw-03-001,sw-03,1,Suajili: narrar experiencias,sw,planificada
+sw-03-002,sw-03,2,Suajili: opiniones y argumentos,sw,planificada
+sw-03-003,sw-03,3,Suajili: medios y noticias,sw,planificada
+sw-03-004,sw-03,4,Suajili: conectores,sw,planificada
+sw-03-005,sw-03,5,Suajili: matices temporales y aspectuales,sw,planificada
+sw-03-006,sw-03,6,Suajili: registro informal y formal,sw,planificada
+sw-03-007,sw-03,7,Suajili: conversación espontánea,sw,planificada
+sw-03-008,sw-03,8,Suajili: escritura funcional,sw,planificada
+sw-03-009,sw-03,9,Suajili: variación regional,sw,planificada
+sw-03-010,sw-03,10,Suajili: proyecto de interacción,sw,planificada
+sw-04-001,sw-04,1,Suajili: discursos extensos,sw,planificada
+sw-04-002,sw-04,2,Suajili: inferencia contextual,sw,planificada
+sw-04-003,sw-04,3,Suajili: debate,sw,planificada
+sw-04-004,sw-04,4,Suajili: textos técnicos,sw,planificada
+sw-04-005,sw-04,5,Suajili: escritura argumentativa,sw,planificada
+sw-04-006,sw-04,6,Suajili: colocaciones y expresiones,sw,planificada
+sw-04-007,sw-04,7,Suajili: reparación comunicativa,sw,planificada
+sw-04-008,sw-04,8,Suajili: mediación y síntesis,sw,planificada
+sw-04-009,sw-04,9,Suajili: variación sociocultural,sw,planificada
+sw-04-010,sw-04,10,Suajili: proyecto profesional,sw,planificada
+sw-04-011,sw-04,11,Suajili: evaluación integrada,sw,planificada
+sw-05-001,sw-05,1,Suajili: lectura especializada,sw,planificada
+sw-05-002,sw-05,2,Suajili: pronunciación o producción gestual avanzada,sw,planificada
+sw-05-003,sw-05,3,Suajili: subtexto y pragmática,sw,planificada
+sw-05-004,sw-05,4,Suajili: presentaciones,sw,planificada
+sw-05-005,sw-05,5,Suajili: redacción profesional,sw,planificada
+sw-05-006,sw-05,6,Suajili: negociación,sw,planificada
+sw-05-007,sw-05,7,Suajili: géneros académicos,sw,planificada
+sw-05-008,sw-05,8,Suajili: traducción y mediación,sw,planificada
+sw-05-009,sw-05,9,Suajili: corpus auténticos,sw,planificada
+sw-05-010,sw-05,10,Suajili: proyecto de especialidad,sw,planificada
+sw-05-011,sw-05,11,Suajili: edición y revisión,sw,planificada
+sw-05-012,sw-05,12,Suajili: evaluación auténtica,sw,planificada
+sw-06-001,sw-06,1,Suajili: matices semánticos,sw,planificada
+sw-06-002,sw-06,2,Suajili: estilos y registros,sw,planificada
+sw-06-003,sw-06,3,Suajili: retórica,sw,planificada
+sw-06-004,sw-06,4,Suajili: literatura y cultura,sw,planificada
+sw-06-005,sw-06,5,Suajili: análisis crítico,sw,planificada
+sw-06-006,sw-06,6,Suajili: dominios especializados,sw,planificada
+sw-06-007,sw-06,7,Suajili: interpretación y traducción avanzada,sw,planificada
+sw-06-008,sw-06,8,Suajili: investigación y corpus,sw,planificada
+sw-06-009,sw-06,9,Suajili: portafolio de dominio,sw,planificada
+sw-06-010,sw-06,10,Suajili: plan de mantenimiento,sw,planificada
+arn-01-001,arn-01,1,Mapudungun: sistema de escritura o señas,arn,planificada
+arn-01-002,arn-01,2,Mapudungun: sonidos o parámetros gestuales,arn,planificada
+arn-01-003,arn-01,3,Mapudungun: saludos y presentación,arn,planificada
+arn-01-004,arn-01,4,"Mapudungun: números, fechas y tiempo",arn,planificada
+arn-01-005,arn-01,5,Mapudungun: objetos cotidianos,arn,planificada
+arn-01-006,arn-01,6,Mapudungun: preguntas básicas,arn,planificada
+arn-01-007,arn-01,7,Mapudungun: negación y afirmación,arn,planificada
+arn-01-008,arn-01,8,Mapudungun: interacciones de supervivencia,arn,planificada
+arn-02-001,arn-02,1,Mapudungun: familia y rutinas,arn,planificada
+arn-02-002,arn-02,2,Mapudungun: lugares y desplazamientos,arn,planificada
+arn-02-003,arn-02,3,Mapudungun: compras y servicios,arn,planificada
+arn-02-004,arn-02,4,Mapudungun: pasado y futuro según la lengua,arn,planificada
+arn-02-005,arn-02,5,Mapudungun: descripciones,arn,planificada
+arn-02-006,arn-02,6,Mapudungun: comprensión de mensajes,arn,planificada
+arn-02-007,arn-02,7,Mapudungun: conversaciones cotidianas,arn,planificada
+arn-02-008,arn-02,8,Mapudungun: lectura y producción breve,arn,planificada
+arn-02-009,arn-02,9,Mapudungun: repaso integrado,arn,planificada
+arn-03-001,arn-03,1,Mapudungun: narrar experiencias,arn,planificada
+arn-03-002,arn-03,2,Mapudungun: opiniones y argumentos,arn,planificada
+arn-03-003,arn-03,3,Mapudungun: medios y noticias,arn,planificada
+arn-03-004,arn-03,4,Mapudungun: conectores,arn,planificada
+arn-03-005,arn-03,5,Mapudungun: matices temporales y aspectuales,arn,planificada
+arn-03-006,arn-03,6,Mapudungun: registro informal y formal,arn,planificada
+arn-03-007,arn-03,7,Mapudungun: conversación espontánea,arn,planificada
+arn-03-008,arn-03,8,Mapudungun: escritura funcional,arn,planificada
+arn-03-009,arn-03,9,Mapudungun: variación regional,arn,planificada
+arn-03-010,arn-03,10,Mapudungun: proyecto de interacción,arn,planificada
+arn-04-001,arn-04,1,Mapudungun: discursos extensos,arn,planificada
+arn-04-002,arn-04,2,Mapudungun: inferencia contextual,arn,planificada
+arn-04-003,arn-04,3,Mapudungun: debate,arn,planificada
+arn-04-004,arn-04,4,Mapudungun: textos técnicos,arn,planificada
+arn-04-005,arn-04,5,Mapudungun: escritura argumentativa,arn,planificada
+arn-04-006,arn-04,6,Mapudungun: colocaciones y expresiones,arn,planificada
+arn-04-007,arn-04,7,Mapudungun: reparación comunicativa,arn,planificada
+arn-04-008,arn-04,8,Mapudungun: mediación y síntesis,arn,planificada
+arn-04-009,arn-04,9,Mapudungun: variación sociocultural,arn,planificada
+arn-04-010,arn-04,10,Mapudungun: proyecto profesional,arn,planificada
+arn-04-011,arn-04,11,Mapudungun: evaluación integrada,arn,planificada
+arn-05-001,arn-05,1,Mapudungun: lectura especializada,arn,planificada
+arn-05-002,arn-05,2,Mapudungun: pronunciación o producción gestual avanzada,arn,planificada
+arn-05-003,arn-05,3,Mapudungun: subtexto y pragmática,arn,planificada
+arn-05-004,arn-05,4,Mapudungun: presentaciones,arn,planificada
+arn-05-005,arn-05,5,Mapudungun: redacción profesional,arn,planificada
+arn-05-006,arn-05,6,Mapudungun: negociación,arn,planificada
+arn-05-007,arn-05,7,Mapudungun: géneros académicos,arn,planificada
+arn-05-008,arn-05,8,Mapudungun: traducción y mediación,arn,planificada
+arn-05-009,arn-05,9,Mapudungun: corpus auténticos,arn,planificada
+arn-05-010,arn-05,10,Mapudungun: proyecto de especialidad,arn,planificada
+arn-05-011,arn-05,11,Mapudungun: edición y revisión,arn,planificada
+arn-05-012,arn-05,12,Mapudungun: evaluación auténtica,arn,planificada
+arn-06-001,arn-06,1,Mapudungun: matices semánticos,arn,planificada
+arn-06-002,arn-06,2,Mapudungun: estilos y registros,arn,planificada
+arn-06-003,arn-06,3,Mapudungun: retórica,arn,planificada
+arn-06-004,arn-06,4,Mapudungun: literatura y cultura,arn,planificada
+arn-06-005,arn-06,5,Mapudungun: análisis crítico,arn,planificada
+arn-06-006,arn-06,6,Mapudungun: dominios especializados,arn,planificada
+arn-06-007,arn-06,7,Mapudungun: interpretación y traducción avanzada,arn,planificada
+arn-06-008,arn-06,8,Mapudungun: investigación y corpus,arn,planificada
+arn-06-009,arn-06,9,Mapudungun: portafolio de dominio,arn,planificada
+arn-06-010,arn-06,10,Mapudungun: plan de mantenimiento,arn,planificada
+ay-01-001,ay-01,1,Aimara: sistema de escritura o señas,ay,planificada
+ay-01-002,ay-01,2,Aimara: sonidos o parámetros gestuales,ay,planificada
+ay-01-003,ay-01,3,Aimara: saludos y presentación,ay,planificada
+ay-01-004,ay-01,4,"Aimara: números, fechas y tiempo",ay,planificada
+ay-01-005,ay-01,5,Aimara: objetos cotidianos,ay,planificada
+ay-01-006,ay-01,6,Aimara: preguntas básicas,ay,planificada
+ay-01-007,ay-01,7,Aimara: negación y afirmación,ay,planificada
+ay-01-008,ay-01,8,Aimara: interacciones de supervivencia,ay,planificada
+ay-02-001,ay-02,1,Aimara: familia y rutinas,ay,planificada
+ay-02-002,ay-02,2,Aimara: lugares y desplazamientos,ay,planificada
+ay-02-003,ay-02,3,Aimara: compras y servicios,ay,planificada
+ay-02-004,ay-02,4,Aimara: pasado y futuro según la lengua,ay,planificada
+ay-02-005,ay-02,5,Aimara: descripciones,ay,planificada
+ay-02-006,ay-02,6,Aimara: comprensión de mensajes,ay,planificada
+ay-02-007,ay-02,7,Aimara: conversaciones cotidianas,ay,planificada
+ay-02-008,ay-02,8,Aimara: lectura y producción breve,ay,planificada
+ay-02-009,ay-02,9,Aimara: repaso integrado,ay,planificada
+ay-03-001,ay-03,1,Aimara: narrar experiencias,ay,planificada
+ay-03-002,ay-03,2,Aimara: opiniones y argumentos,ay,planificada
+ay-03-003,ay-03,3,Aimara: medios y noticias,ay,planificada
+ay-03-004,ay-03,4,Aimara: conectores,ay,planificada
+ay-03-005,ay-03,5,Aimara: matices temporales y aspectuales,ay,planificada
+ay-03-006,ay-03,6,Aimara: registro informal y formal,ay,planificada
+ay-03-007,ay-03,7,Aimara: conversación espontánea,ay,planificada
+ay-03-008,ay-03,8,Aimara: escritura funcional,ay,planificada
+ay-03-009,ay-03,9,Aimara: variación regional,ay,planificada
+ay-03-010,ay-03,10,Aimara: proyecto de interacción,ay,planificada
+ay-04-001,ay-04,1,Aimara: discursos extensos,ay,planificada
+ay-04-002,ay-04,2,Aimara: inferencia contextual,ay,planificada
+ay-04-003,ay-04,3,Aimara: debate,ay,planificada
+ay-04-004,ay-04,4,Aimara: textos técnicos,ay,planificada
+ay-04-005,ay-04,5,Aimara: escritura argumentativa,ay,planificada
+ay-04-006,ay-04,6,Aimara: colocaciones y expresiones,ay,planificada
+ay-04-007,ay-04,7,Aimara: reparación comunicativa,ay,planificada
+ay-04-008,ay-04,8,Aimara: mediación y síntesis,ay,planificada
+ay-04-009,ay-04,9,Aimara: variación sociocultural,ay,planificada
+ay-04-010,ay-04,10,Aimara: proyecto profesional,ay,planificada
+ay-04-011,ay-04,11,Aimara: evaluación integrada,ay,planificada
+ay-05-001,ay-05,1,Aimara: lectura especializada,ay,planificada
+ay-05-002,ay-05,2,Aimara: pronunciación o producción gestual avanzada,ay,planificada
+ay-05-003,ay-05,3,Aimara: subtexto y pragmática,ay,planificada
+ay-05-004,ay-05,4,Aimara: presentaciones,ay,planificada
+ay-05-005,ay-05,5,Aimara: redacción profesional,ay,planificada
+ay-05-006,ay-05,6,Aimara: negociación,ay,planificada
+ay-05-007,ay-05,7,Aimara: géneros académicos,ay,planificada
+ay-05-008,ay-05,8,Aimara: traducción y mediación,ay,planificada
+ay-05-009,ay-05,9,Aimara: corpus auténticos,ay,planificada
+ay-05-010,ay-05,10,Aimara: proyecto de especialidad,ay,planificada
+ay-05-011,ay-05,11,Aimara: edición y revisión,ay,planificada
+ay-05-012,ay-05,12,Aimara: evaluación auténtica,ay,planificada
+ay-06-001,ay-06,1,Aimara: matices semánticos,ay,planificada
+ay-06-002,ay-06,2,Aimara: estilos y registros,ay,planificada
+ay-06-003,ay-06,3,Aimara: retórica,ay,planificada
+ay-06-004,ay-06,4,Aimara: literatura y cultura,ay,planificada
+ay-06-005,ay-06,5,Aimara: análisis crítico,ay,planificada
+ay-06-006,ay-06,6,Aimara: dominios especializados,ay,planificada
+ay-06-007,ay-06,7,Aimara: interpretación y traducción avanzada,ay,planificada
+ay-06-008,ay-06,8,Aimara: investigación y corpus,ay,planificada
+ay-06-009,ay-06,9,Aimara: portafolio de dominio,ay,planificada
+ay-06-010,ay-06,10,Aimara: plan de mantenimiento,ay,planificada
+qu-01-001,qu-01,1,Quechua: sistema de escritura o señas,qu,planificada
+qu-01-002,qu-01,2,Quechua: sonidos o parámetros gestuales,qu,planificada
+qu-01-003,qu-01,3,Quechua: saludos y presentación,qu,planificada
+qu-01-004,qu-01,4,"Quechua: números, fechas y tiempo",qu,planificada
+qu-01-005,qu-01,5,Quechua: objetos cotidianos,qu,planificada
+qu-01-006,qu-01,6,Quechua: preguntas básicas,qu,planificada
+qu-01-007,qu-01,7,Quechua: negación y afirmación,qu,planificada
+qu-01-008,qu-01,8,Quechua: interacciones de supervivencia,qu,planificada
+qu-02-001,qu-02,1,Quechua: familia y rutinas,qu,planificada
+qu-02-002,qu-02,2,Quechua: lugares y desplazamientos,qu,planificada
+qu-02-003,qu-02,3,Quechua: compras y servicios,qu,planificada
+qu-02-004,qu-02,4,Quechua: pasado y futuro según la lengua,qu,planificada
+qu-02-005,qu-02,5,Quechua: descripciones,qu,planificada
+qu-02-006,qu-02,6,Quechua: comprensión de mensajes,qu,planificada
+qu-02-007,qu-02,7,Quechua: conversaciones cotidianas,qu,planificada
+qu-02-008,qu-02,8,Quechua: lectura y producción breve,qu,planificada
+qu-02-009,qu-02,9,Quechua: repaso integrado,qu,planificada
+qu-03-001,qu-03,1,Quechua: narrar experiencias,qu,planificada
+qu-03-002,qu-03,2,Quechua: opiniones y argumentos,qu,planificada
+qu-03-003,qu-03,3,Quechua: medios y noticias,qu,planificada
+qu-03-004,qu-03,4,Quechua: conectores,qu,planificada
+qu-03-005,qu-03,5,Quechua: matices temporales y aspectuales,qu,planificada
+qu-03-006,qu-03,6,Quechua: registro informal y formal,qu,planificada
+qu-03-007,qu-03,7,Quechua: conversación espontánea,qu,planificada
+qu-03-008,qu-03,8,Quechua: escritura funcional,qu,planificada
+qu-03-009,qu-03,9,Quechua: variación regional,qu,planificada
+qu-03-010,qu-03,10,Quechua: proyecto de interacción,qu,planificada
+qu-04-001,qu-04,1,Quechua: discursos extensos,qu,planificada
+qu-04-002,qu-04,2,Quechua: inferencia contextual,qu,planificada
+qu-04-003,qu-04,3,Quechua: debate,qu,planificada
+qu-04-004,qu-04,4,Quechua: textos técnicos,qu,planificada
+qu-04-005,qu-04,5,Quechua: escritura argumentativa,qu,planificada
+qu-04-006,qu-04,6,Quechua: colocaciones y expresiones,qu,planificada
+qu-04-007,qu-04,7,Quechua: reparación comunicativa,qu,planificada
+qu-04-008,qu-04,8,Quechua: mediación y síntesis,qu,planificada
+qu-04-009,qu-04,9,Quechua: variación sociocultural,qu,planificada
+qu-04-010,qu-04,10,Quechua: proyecto profesional,qu,planificada
+qu-04-011,qu-04,11,Quechua: evaluación integrada,qu,planificada
+qu-05-001,qu-05,1,Quechua: lectura especializada,qu,planificada
+qu-05-002,qu-05,2,Quechua: pronunciación o producción gestual avanzada,qu,planificada
+qu-05-003,qu-05,3,Quechua: subtexto y pragmática,qu,planificada
+qu-05-004,qu-05,4,Quechua: presentaciones,qu,planificada
+qu-05-005,qu-05,5,Quechua: redacción profesional,qu,planificada
+qu-05-006,qu-05,6,Quechua: negociación,qu,planificada
+qu-05-007,qu-05,7,Quechua: géneros académicos,qu,planificada
+qu-05-008,qu-05,8,Quechua: traducción y mediación,qu,planificada
+qu-05-009,qu-05,9,Quechua: corpus auténticos,qu,planificada
+qu-05-010,qu-05,10,Quechua: proyecto de especialidad,qu,planificada
+qu-05-011,qu-05,11,Quechua: edición y revisión,qu,planificada
+qu-05-012,qu-05,12,Quechua: evaluación auténtica,qu,planificada
+qu-06-001,qu-06,1,Quechua: matices semánticos,qu,planificada
+qu-06-002,qu-06,2,Quechua: estilos y registros,qu,planificada
+qu-06-003,qu-06,3,Quechua: retórica,qu,planificada
+qu-06-004,qu-06,4,Quechua: literatura y cultura,qu,planificada
+qu-06-005,qu-06,5,Quechua: análisis crítico,qu,planificada
+qu-06-006,qu-06,6,Quechua: dominios especializados,qu,planificada
+qu-06-007,qu-06,7,Quechua: interpretación y traducción avanzada,qu,planificada
+qu-06-008,qu-06,8,Quechua: investigación y corpus,qu,planificada
+qu-06-009,qu-06,9,Quechua: portafolio de dominio,qu,planificada
+qu-06-010,qu-06,10,Quechua: plan de mantenimiento,qu,planificada
+rap-01-001,rap-01,1,Rapa Nui: sistema de escritura o señas,rap,planificada
+rap-01-002,rap-01,2,Rapa Nui: sonidos o parámetros gestuales,rap,planificada
+rap-01-003,rap-01,3,Rapa Nui: saludos y presentación,rap,planificada
+rap-01-004,rap-01,4,"Rapa Nui: números, fechas y tiempo",rap,planificada
+rap-01-005,rap-01,5,Rapa Nui: objetos cotidianos,rap,planificada
+rap-01-006,rap-01,6,Rapa Nui: preguntas básicas,rap,planificada
+rap-01-007,rap-01,7,Rapa Nui: negación y afirmación,rap,planificada
+rap-01-008,rap-01,8,Rapa Nui: interacciones de supervivencia,rap,planificada
+rap-02-001,rap-02,1,Rapa Nui: familia y rutinas,rap,planificada
+rap-02-002,rap-02,2,Rapa Nui: lugares y desplazamientos,rap,planificada
+rap-02-003,rap-02,3,Rapa Nui: compras y servicios,rap,planificada
+rap-02-004,rap-02,4,Rapa Nui: pasado y futuro según la lengua,rap,planificada
+rap-02-005,rap-02,5,Rapa Nui: descripciones,rap,planificada
+rap-02-006,rap-02,6,Rapa Nui: comprensión de mensajes,rap,planificada
+rap-02-007,rap-02,7,Rapa Nui: conversaciones cotidianas,rap,planificada
+rap-02-008,rap-02,8,Rapa Nui: lectura y producción breve,rap,planificada
+rap-02-009,rap-02,9,Rapa Nui: repaso integrado,rap,planificada
+rap-03-001,rap-03,1,Rapa Nui: narrar experiencias,rap,planificada
+rap-03-002,rap-03,2,Rapa Nui: opiniones y argumentos,rap,planificada
+rap-03-003,rap-03,3,Rapa Nui: medios y noticias,rap,planificada
+rap-03-004,rap-03,4,Rapa Nui: conectores,rap,planificada
+rap-03-005,rap-03,5,Rapa Nui: matices temporales y aspectuales,rap,planificada
+rap-03-006,rap-03,6,Rapa Nui: registro informal y formal,rap,planificada
+rap-03-007,rap-03,7,Rapa Nui: conversación espontánea,rap,planificada
+rap-03-008,rap-03,8,Rapa Nui: escritura funcional,rap,planificada
+rap-03-009,rap-03,9,Rapa Nui: variación regional,rap,planificada
+rap-03-010,rap-03,10,Rapa Nui: proyecto de interacción,rap,planificada
+rap-04-001,rap-04,1,Rapa Nui: discursos extensos,rap,planificada
+rap-04-002,rap-04,2,Rapa Nui: inferencia contextual,rap,planificada
+rap-04-003,rap-04,3,Rapa Nui: debate,rap,planificada
+rap-04-004,rap-04,4,Rapa Nui: textos técnicos,rap,planificada
+rap-04-005,rap-04,5,Rapa Nui: escritura argumentativa,rap,planificada
+rap-04-006,rap-04,6,Rapa Nui: colocaciones y expresiones,rap,planificada
+rap-04-007,rap-04,7,Rapa Nui: reparación comunicativa,rap,planificada
+rap-04-008,rap-04,8,Rapa Nui: mediación y síntesis,rap,planificada
+rap-04-009,rap-04,9,Rapa Nui: variación sociocultural,rap,planificada
+rap-04-010,rap-04,10,Rapa Nui: proyecto profesional,rap,planificada
+rap-04-011,rap-04,11,Rapa Nui: evaluación integrada,rap,planificada
+rap-05-001,rap-05,1,Rapa Nui: lectura especializada,rap,planificada
+rap-05-002,rap-05,2,Rapa Nui: pronunciación o producción gestual avanzada,rap,planificada
+rap-05-003,rap-05,3,Rapa Nui: subtexto y pragmática,rap,planificada
+rap-05-004,rap-05,4,Rapa Nui: presentaciones,rap,planificada
+rap-05-005,rap-05,5,Rapa Nui: redacción profesional,rap,planificada
+rap-05-006,rap-05,6,Rapa Nui: negociación,rap,planificada
+rap-05-007,rap-05,7,Rapa Nui: géneros académicos,rap,planificada
+rap-05-008,rap-05,8,Rapa Nui: traducción y mediación,rap,planificada
+rap-05-009,rap-05,9,Rapa Nui: corpus auténticos,rap,planificada
+rap-05-010,rap-05,10,Rapa Nui: proyecto de especialidad,rap,planificada
+rap-05-011,rap-05,11,Rapa Nui: edición y revisión,rap,planificada
+rap-05-012,rap-05,12,Rapa Nui: evaluación auténtica,rap,planificada
+rap-06-001,rap-06,1,Rapa Nui: matices semánticos,rap,planificada
+rap-06-002,rap-06,2,Rapa Nui: estilos y registros,rap,planificada
+rap-06-003,rap-06,3,Rapa Nui: retórica,rap,planificada
+rap-06-004,rap-06,4,Rapa Nui: literatura y cultura,rap,planificada
+rap-06-005,rap-06,5,Rapa Nui: análisis crítico,rap,planificada
+rap-06-006,rap-06,6,Rapa Nui: dominios especializados,rap,planificada
+rap-06-007,rap-06,7,Rapa Nui: interpretación y traducción avanzada,rap,planificada
+rap-06-008,rap-06,8,Rapa Nui: investigación y corpus,rap,planificada
+rap-06-009,rap-06,9,Rapa Nui: portafolio de dominio,rap,planificada
+rap-06-010,rap-06,10,Rapa Nui: plan de mantenimiento,rap,planificada
+csg-01-001,csg-01,1,Lengua de Señas Chilena: sistema de escritura o señas,csg,planificada
+csg-01-002,csg-01,2,Lengua de Señas Chilena: sonidos o parámetros gestuales,csg,planificada
+csg-01-003,csg-01,3,Lengua de Señas Chilena: saludos y presentación,csg,planificada
+csg-01-004,csg-01,4,"Lengua de Señas Chilena: números, fechas y tiempo",csg,planificada
+csg-01-005,csg-01,5,Lengua de Señas Chilena: objetos cotidianos,csg,planificada
+csg-01-006,csg-01,6,Lengua de Señas Chilena: preguntas básicas,csg,planificada
+csg-01-007,csg-01,7,Lengua de Señas Chilena: negación y afirmación,csg,planificada
+csg-01-008,csg-01,8,Lengua de Señas Chilena: interacciones de supervivencia,csg,planificada
+csg-01-009,csg-01,9,Lengua de Señas Chilena: espacio signante y rasgos no manuales,csg,planificada
+csg-01-010,csg-01,10,Lengua de Señas Chilena: comprensión de video signado,csg,planificada
+csg-02-001,csg-02,1,Lengua de Señas Chilena: familia y rutinas,csg,planificada
+csg-02-002,csg-02,2,Lengua de Señas Chilena: lugares y desplazamientos,csg,planificada
+csg-02-003,csg-02,3,Lengua de Señas Chilena: compras y servicios,csg,planificada
+csg-02-004,csg-02,4,Lengua de Señas Chilena: pasado y futuro según la lengua,csg,planificada
+csg-02-005,csg-02,5,Lengua de Señas Chilena: descripciones,csg,planificada
+csg-02-006,csg-02,6,Lengua de Señas Chilena: comprensión de mensajes,csg,planificada
+csg-02-007,csg-02,7,Lengua de Señas Chilena: conversaciones cotidianas,csg,planificada
+csg-02-008,csg-02,8,Lengua de Señas Chilena: repaso integrado,csg,planificada
+csg-03-001,csg-03,1,Lengua de Señas Chilena: narrar experiencias,csg,planificada
+csg-03-002,csg-03,2,Lengua de Señas Chilena: opiniones y argumentos,csg,planificada
+csg-03-003,csg-03,3,Lengua de Señas Chilena: medios y noticias,csg,planificada
+csg-03-004,csg-03,4,Lengua de Señas Chilena: conectores,csg,planificada
+csg-03-005,csg-03,5,Lengua de Señas Chilena: matices temporales y aspectuales,csg,planificada
+csg-03-006,csg-03,6,Lengua de Señas Chilena: registro informal y formal,csg,planificada
+csg-03-007,csg-03,7,Lengua de Señas Chilena: conversación espontánea,csg,planificada
+csg-03-008,csg-03,8,Lengua de Señas Chilena: escritura funcional,csg,planificada
+csg-03-009,csg-03,9,Lengua de Señas Chilena: variación regional,csg,planificada
+csg-03-010,csg-03,10,Lengua de Señas Chilena: proyecto de interacción,csg,planificada
+csg-04-001,csg-04,1,Lengua de Señas Chilena: discursos extensos,csg,planificada
+csg-04-002,csg-04,2,Lengua de Señas Chilena: inferencia contextual,csg,planificada
+csg-04-003,csg-04,3,Lengua de Señas Chilena: debate,csg,planificada
+csg-04-004,csg-04,4,Lengua de Señas Chilena: textos técnicos,csg,planificada
+csg-04-005,csg-04,5,Lengua de Señas Chilena: escritura argumentativa,csg,planificada
+csg-04-006,csg-04,6,Lengua de Señas Chilena: colocaciones y expresiones,csg,planificada
+csg-04-007,csg-04,7,Lengua de Señas Chilena: reparación comunicativa,csg,planificada
+csg-04-008,csg-04,8,Lengua de Señas Chilena: mediación y síntesis,csg,planificada
+csg-04-009,csg-04,9,Lengua de Señas Chilena: variación sociocultural,csg,planificada
+csg-04-010,csg-04,10,Lengua de Señas Chilena: proyecto profesional,csg,planificada
+csg-04-011,csg-04,11,Lengua de Señas Chilena: evaluación integrada,csg,planificada
+csg-05-001,csg-05,1,Lengua de Señas Chilena: lectura especializada,csg,planificada
+csg-05-002,csg-05,2,Lengua de Señas Chilena: subtexto y pragmática,csg,planificada
+csg-05-003,csg-05,3,Lengua de Señas Chilena: presentaciones,csg,planificada
+csg-05-004,csg-05,4,Lengua de Señas Chilena: redacción profesional,csg,planificada
+csg-05-005,csg-05,5,Lengua de Señas Chilena: negociación,csg,planificada
+csg-05-006,csg-05,6,Lengua de Señas Chilena: géneros académicos,csg,planificada
+csg-05-007,csg-05,7,Lengua de Señas Chilena: traducción y mediación,csg,planificada
+csg-05-008,csg-05,8,Lengua de Señas Chilena: corpus auténticos,csg,planificada
+csg-05-009,csg-05,9,Lengua de Señas Chilena: proyecto de especialidad,csg,planificada
+csg-05-010,csg-05,10,Lengua de Señas Chilena: edición y revisión,csg,planificada
+csg-05-011,csg-05,11,Lengua de Señas Chilena: evaluación auténtica,csg,planificada
+csg-06-001,csg-06,1,Lengua de Señas Chilena: matices semánticos,csg,planificada
+csg-06-002,csg-06,2,Lengua de Señas Chilena: estilos y registros,csg,planificada
+csg-06-003,csg-06,3,Lengua de Señas Chilena: retórica,csg,planificada
+csg-06-004,csg-06,4,Lengua de Señas Chilena: literatura y cultura,csg,planificada
+csg-06-005,csg-06,5,Lengua de Señas Chilena: análisis crítico,csg,planificada
+csg-06-006,csg-06,6,Lengua de Señas Chilena: dominios especializados,csg,planificada
+csg-06-007,csg-06,7,Lengua de Señas Chilena: interpretación y traducción avanzada,csg,planificada
+csg-06-008,csg-06,8,Lengua de Señas Chilena: investigación y corpus,csg,planificada
+csg-06-009,csg-06,9,Lengua de Señas Chilena: portafolio de dominio,csg,planificada
+csg-06-010,csg-06,10,Lengua de Señas Chilena: plan de mantenimiento,csg,planificada
+la-01-001,la-01,1,Latín: sistema de escritura o señas,la,planificada
+la-01-002,la-01,2,Latín: sonidos o parámetros gestuales,la,planificada
+la-01-003,la-01,3,Latín: saludos y presentación,la,planificada
+la-01-004,la-01,4,"Latín: números, fechas y tiempo",la,planificada
+la-01-005,la-01,5,Latín: objetos cotidianos,la,planificada
+la-01-006,la-01,6,Latín: preguntas básicas,la,planificada
+la-01-007,la-01,7,Latín: negación y afirmación,la,planificada
+la-01-008,la-01,8,Latín: interacciones de supervivencia,la,planificada
+la-02-001,la-02,1,Latín: familia y rutinas,la,planificada
+la-02-002,la-02,2,Latín: lugares y desplazamientos,la,planificada
+la-02-003,la-02,3,Latín: compras y servicios,la,planificada
+la-02-004,la-02,4,Latín: pasado y futuro según la lengua,la,planificada
+la-02-005,la-02,5,Latín: descripciones,la,planificada
+la-02-006,la-02,6,Latín: comprensión de mensajes,la,planificada
+la-02-007,la-02,7,Latín: conversaciones cotidianas,la,planificada
+la-02-008,la-02,8,Latín: lectura y producción breve,la,planificada
+la-02-009,la-02,9,Latín: repaso integrado,la,planificada
+la-03-001,la-03,1,Latín: narrar experiencias,la,planificada
+la-03-002,la-03,2,Latín: opiniones y argumentos,la,planificada
+la-03-003,la-03,3,Latín: medios y noticias,la,planificada
+la-03-004,la-03,4,Latín: conectores,la,planificada
+la-03-005,la-03,5,Latín: matices temporales y aspectuales,la,planificada
+la-03-006,la-03,6,Latín: registro informal y formal,la,planificada
+la-03-007,la-03,7,Latín: conversación espontánea,la,planificada
+la-03-008,la-03,8,Latín: escritura funcional,la,planificada
+la-03-009,la-03,9,Latín: variación regional,la,planificada
+la-03-010,la-03,10,Latín: proyecto de interacción,la,planificada
+la-04-001,la-04,1,Latín: discursos extensos,la,planificada
+la-04-002,la-04,2,Latín: inferencia contextual,la,planificada
+la-04-003,la-04,3,Latín: debate,la,planificada
+la-04-004,la-04,4,Latín: textos técnicos,la,planificada
+la-04-005,la-04,5,Latín: escritura argumentativa,la,planificada
+la-04-006,la-04,6,Latín: colocaciones y expresiones,la,planificada
+la-04-007,la-04,7,Latín: reparación comunicativa,la,planificada
+la-04-008,la-04,8,Latín: mediación y síntesis,la,planificada
+la-04-009,la-04,9,Latín: variación sociocultural,la,planificada
+la-04-010,la-04,10,Latín: proyecto profesional,la,planificada
+la-04-011,la-04,11,Latín: evaluación integrada,la,planificada
+la-05-001,la-05,1,Latín: lectura especializada,la,planificada
+la-05-002,la-05,2,Latín: pronunciación o producción gestual avanzada,la,planificada
+la-05-003,la-05,3,Latín: subtexto y pragmática,la,planificada
+la-05-004,la-05,4,Latín: presentaciones,la,planificada
+la-05-005,la-05,5,Latín: redacción profesional,la,planificada
+la-05-006,la-05,6,Latín: negociación,la,planificada
+la-05-007,la-05,7,Latín: géneros académicos,la,planificada
+la-05-008,la-05,8,Latín: traducción y mediación,la,planificada
+la-05-009,la-05,9,Latín: corpus auténticos,la,planificada
+la-05-010,la-05,10,Latín: proyecto de especialidad,la,planificada
+la-05-011,la-05,11,Latín: edición y revisión,la,planificada
+la-05-012,la-05,12,Latín: evaluación auténtica,la,planificada
+la-05-013,la-05,13,Latín: lectura filológica y edición crítica,la,planificada
+la-06-001,la-06,1,Latín: matices semánticos,la,planificada
+la-06-002,la-06,2,Latín: estilos y registros,la,planificada
+la-06-003,la-06,3,Latín: retórica,la,planificada
+la-06-004,la-06,4,Latín: literatura y cultura,la,planificada
+la-06-005,la-06,5,Latín: análisis crítico,la,planificada
+la-06-006,la-06,6,Latín: dominios especializados,la,planificada
+la-06-007,la-06,7,Latín: interpretación y traducción avanzada,la,planificada
+la-06-008,la-06,8,Latín: investigación y corpus,la,planificada
+la-06-009,la-06,9,Latín: portafolio de dominio,la,planificada
+la-06-010,la-06,10,Latín: plan de mantenimiento,la,planificada
+la-06-011,la-06,11,Latín: lectura filológica y edición crítica,la,planificada

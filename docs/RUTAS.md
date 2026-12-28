@@ -1,0 +1,11 @@
+# Rutas profesionales y personales
+- Principiante absoluto: fundamentos → itinerario escogido inicio y básico → conversación.
+- Inglés TI: en-01 a en-06, vocabulario, documentación, reuniones, entrevistas y presentaciones.
+- Políglota: adquisición → fonética y tipología → lengua principal + segunda → comparación → mantenimiento.
+- Lingüista: núcleo completo → corpus, métodos y proyecto de investigación.
+- Traductor e intérprete: dos itinerarios avanzados → mediación, terminología, calidad y ética.
+- Docente: adquisición, diseño curricular, evaluación, accesibilidad y práctica supervisada.
+- Investigador: escritura académica, corpus, metodología reproducible y estudio de diversidad.
+- Patrimonio: itinerarios indígenas con participación comunitaria.
+- Lengua de señas: ruta visogestual con referentes competentes.
+- Profesional internacional: negociación, redacción, reuniones y comunicación intercultural.

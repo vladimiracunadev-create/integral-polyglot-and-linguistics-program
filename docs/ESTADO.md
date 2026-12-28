@@ -1,0 +1,1 @@
+Currículo preliminar, fichas planificadas y estructura. Clases extensas, audios, referencias verificadas, ejercicios y aplicaciones completas pendientes. El inventario de idiomas y las cantidades son decisiones de esta reconstrucción, no una recuperación literal.
