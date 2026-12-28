@@ -1368,7 +1368,7 @@ about: Ampliar el programa
     for name, title in [('ESTANDAR-PEDAGOGICO', 'Estándar pedagógico'), ('GLOSARIO', 'Glosario'), ('FUENTES', 'Fuentes candidatas'), ('ESTADO', 'Estado actual')]:
         f = f'docs/{name}.md'
         txt = subprocess.run(['git', 'show', f'HEAD:{f}'], cwd=R, capture_output=True, text=True, check=True).stdout  # contenido original, sin tocar
-        txt = re.sub(r'<!-- cabecera:inicio -->.*?<!-- cabecera:fin -->\n*', '', txt, flags=re.S)
+        txt = re.sub(r'<!-- cabecera:inicio -->.*?<!-- cabecera:fin -->\n*(!\[[^\]]*\]\([^)]*\)\n+)*', '', txt, flags=re.S)
         txt = re.sub(r'\n*---\n\n<sub>Material educativo en preparación.*?</sub>\n*$', '', txt, flags=re.S)
         txt = re.sub(r'\n*<!-- extra:inicio -->.*?<!-- extra:fin -->\n*', '', txt, flags=re.S)
         txt = re.sub(r'^# .*\n+', '', txt, count=1) if txt.startswith('# ') else txt
