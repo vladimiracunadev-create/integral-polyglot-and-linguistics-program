@@ -39,6 +39,10 @@
 | 5 · Avanzado | [arn-05](arn-05/README.md) | 12 | planificada |
 | 6 · Dominio | [arn-06](arn-06/README.md) | 10 | planificada |
 
+## Referencias oficiales localizadas
+
+- [Programa de Estudio Lengua y Cultura de los Pueblos Originarios Ancestrales: Mapuche, 6° básico](https://www.curriculumnacional.cl/sites/default/files/adjuntos/recursos/2025-04/Programa%20MAPUCHE_6%C2%BAB%C3%A1sico.pdf) — Ministerio de Educación de Chile (localizada 2026-12-28; no leída por completo)
+
 > [!WARNING]
 > Los títulos de las clases de este itinerario siguen una **plantilla común** (p. ej. «sistema de escritura o señas»). Deben adaptarse a la realidad de la lengua en la fase de investigación, antes de desarrollar cualquier clase. Ver [Aprobación](../../docs/APROBACION.md).
 

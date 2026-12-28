@@ -21,6 +21,7 @@
 | Certificaciones | El programa **no certifica** ni garantiza resultados en exámenes |
 | Traducción e interpretación | La competencia lingüística avanzada **no equivale** a acreditación para contextos regulados (jurídicos, sanitarios u oficiales) |
 | Dificultades del lenguaje | Dislexia o trastornos del lenguaje requieren evaluación profesional; el programa no diagnostica |
+| Desarrollo del lenguaje infantil | Ningún material del programa **reemplaza** el control de salud, la evaluación fonoaudiológica o la de audición. Ante una duda sobre el lenguaje de un niño o una niña, **consultar a un profesional** sin esperar; el programa no fija hitos ni plazos propios |
 | Tecnología del habla | Las puntuaciones de reconocimiento de voz son orientativas, **no medidas infalibles** de dominio |
 | IA | Puede equivocarse o inventar; el tutor IA es opcional y no sustituye a hablantes ni docentes |
 | Datos personales | Grabaciones y progreso son privados por defecto; nada se envía sin consentimiento |

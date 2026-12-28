@@ -28,6 +28,8 @@
 | D-009 | 2026-12-28 | Aprobado el programa: lista de 33 lenguas, estructura de 208 bloques, cantidades de clases (con adaptación de títulos), estándar pedagógico y 10 rutas como borrador | Propietario | Aplicada |
 | D-010 | 2026-12-28 | Lote piloto: `core-01` e itinerario de Inglés (`en`); lenguas comunitarias y de señas excluidas hasta contar con participación comunitaria | Propietario | Aplicada |
 | D-011 | 2026-12-28 | Del alcance ampliado se aprueba solo el registro de nombres en el atlas; los bloques nuevos se deciden tras el piloto | Propietario | Aplicada |
+| D-012 | 2026-12-28 | La auditoría detecta que falta el desarrollo del lenguaje infantil; se proponen `inf-01` a `inf-07` y `vida-01` (sin crear) | Asistente, por indicación del propietario | **Pendiente de aprobación** |
+| D-013 | 2026-12-28 | Registro de 20 fuentes curriculares y científicas (localizadas, no verificadas) y bloque propuesto `inf-08` | Asistente, por indicación del propietario | Aplicada; bloques pendientes de aprobación |
 | D-008 | 2026-12-28 | Documentación y navegación generadas desde `catalog/` con `scripts/build_docs.py` | Asistente | Aplicada |
 
 ---

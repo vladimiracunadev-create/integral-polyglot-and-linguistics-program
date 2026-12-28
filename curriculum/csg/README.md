@@ -40,6 +40,10 @@
 | 5 · Avanzado | [csg-05](csg-05/README.md) | 11 | planificada |
 | 6 · Dominio | [csg-06](csg-06/README.md) | 10 | planificada |
 
+## Referencias oficiales localizadas
+
+- [Ley 21.303 (lengua de señas; reglamento de enseñanza)](https://www.bcn.cl/leychile/navegar?idLey=21303) — Biblioteca del Congreso Nacional de Chile (localizada 2026-12-28; no leída por completo)
+
 > [!WARNING]
 > Los títulos de las clases de este itinerario siguen una **plantilla común** (p. ej. «sistema de escritura o señas»). Deben adaptarse a la realidad de la lengua en la fase de investigación, antes de desarrollar cualquier clase. Ver [Aprobación](../../docs/APROBACION.md).
 

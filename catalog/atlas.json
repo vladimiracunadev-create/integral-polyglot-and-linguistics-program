@@ -11,7 +11,11 @@
   "code": "es",
   "group": null,
   "registro": "itinerario planificado",
-  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas.",
+  "fuentes_localizadas": [
+   "S-004",
+   "S-005"
+  ]
  },
  {
   "name": "Portugués",
@@ -193,7 +197,10 @@
   "code": "arn",
   "group": null,
   "registro": "itinerario planificado",
-  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas.",
+  "fuentes_localizadas": [
+   "S-007"
+  ]
  },
  {
   "name": "Aimara",
@@ -214,14 +221,20 @@
   "code": "rap",
   "group": null,
   "registro": "itinerario planificado",
-  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas.",
+  "fuentes_localizadas": [
+   "S-008"
+  ]
  },
  {
   "name": "Lengua de Señas Chilena",
   "code": "csg",
   "group": null,
   "registro": "itinerario planificado",
-  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas.",
+  "fuentes_localizadas": [
+   "S-009"
+  ]
  },
  {
   "name": "Latín",

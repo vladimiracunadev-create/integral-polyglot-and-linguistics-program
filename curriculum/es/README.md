@@ -39,6 +39,11 @@
 | 5 · Avanzado | [es-05](es-05/README.md) | 12 | planificada |
 | 6 · Dominio | [es-06](es-06/README.md) | 10 | planificada |
 
+## Referencias oficiales localizadas
+
+- [Bases Curriculares 1° a 6° básico, Decreto 439/2012 (Lenguaje y Comunicación)](https://www.curriculumnacional.cl/sites/default/files/adjuntos/recursos/2025-03/DTO-439_2012%20BBCC%20basica%20etapa%201.pdf) — Ministerio de Educación de Chile (localizada 2026-12-28; no leída por completo)
+- [Programa de Estudio Lenguaje y Comunicación, 1° básico (2.ª ed. 2018)](https://www.curriculumnacional.cl/614/articles-18871_programa.pdf) — Ministerio de Educación de Chile (localizada 2026-12-28; no leída por completo)
+
 > [!WARNING]
 > Los títulos de las clases de este itinerario siguen una **plantilla común** (p. ej. «sistema de escritura o señas»). Deben adaptarse a la realidad de la lengua en la fase de investigación, antes de desarrollar cualquier clase. Ver [Aprobación](../../docs/APROBACION.md).
 

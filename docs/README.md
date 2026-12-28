@@ -29,7 +29,8 @@
 | [Herramientas](HERRAMIENTAS.md) | Qué existe y qué no |
 | [Aprobación](APROBACION.md) · [Decisiones](DECISIONES.md) · [Gobernanza](GOBERNANZA.md) | Decisiones y responsables |
 | [Atlas](ATLAS.md) · [Roles](ROLES.md) · [Certificaciones](CERTIFICACIONES.md) · [Rutas](RUTAS.md) | Lenguas, roles, certificaciones y recorridos |
-| [Propuesta de bloques](PROPUESTA-BLOQUES.md) · [Arquitectura](ARQUITECTURA.md) | Qué falta crear y cómo está armado el repositorio |
+| [Registro de fuentes](REGISTRO-DE-FUENTES.md) · [Análisis curricular](ANALISIS-CURRICULAR.md) | 20 fuentes localizadas y qué enseñan los currículos sobre lenguaje |
+| [Auditoría de contenido](AUDITORIA-DE-CONTENIDO.md) · [Propuesta de bloques](PROPUESTA-BLOQUES.md) · [Arquitectura](ARQUITECTURA.md) | Qué falta (empezando por el lenguaje infantil) y cómo está armado el repositorio |
 | [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) | Inclusión, consentimiento y límites |
 | [Validación](VALIDACION.md) | Qué se comprueba y cómo |
 | [Fuentes](FUENTES.md) · [Glosario](GLOSARIO.md) · [Preguntas frecuentes](PREGUNTAS-FRECUENTES.md) | Referencias y dudas |

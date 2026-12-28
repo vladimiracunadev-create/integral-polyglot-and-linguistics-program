@@ -34,7 +34,12 @@ roles = json.loads((r/'catalog/roles.json').read_text()); certs = json.loads((r/
 assert len({x['rol'] for x in roles}) == len(roles) == 32, 'roles'
 assert len({x['nombre'] for x in certs}) == len(certs), 'certificaciones duplicadas'
 assert all(x['fuente_oficial'] or x['estado'] == 'por verificar con fuente oficial' for x in certs), 'certificación con datos sin fuente'
-for f in ['docs/ROLES.md', 'docs/ALCANCE.md', 'docs/GOBERNANZA.md', 'docs/GUIA-DEL-ESTUDIANTE.md', 'docs/GUIA-DEL-FORMADOR.md', 'docs/METODOLOGIA.md', 'docs/COMPETENCIAS.md', 'docs/ESTANDARES-DE-EVIDENCIA.md', 'docs/MATRIZ-DE-COBERTURA.md', 'docs/PROGRAMA.md', 'docs/SEGURIDAD-Y-LIMITES.md', 'docs/VALIDACION.md', 'INSTALL.md', 'SUPPORT.md', 'SECURITY.md', 'CODE_OF_CONDUCT.md', 'CITATION.cff', 'DATA_LICENSES.md', 'ASSET_LICENSES.md', 'THIRD_PARTY_NOTICES.md', 'TRADEMARKS.md', 'LICENSING_AUDIT.md', 'assets/docs/alcance.svg', 'docs/CERTIFICACIONES.md', 'docs/PROPUESTA-BLOQUES.md', 'docs/ARQUITECTURA.md', 'STATUS.md', 'PROMPT-MAESTRO.md', 'docs/ATLAS.md', 'docs/ALCANCE-AMPLIADO.md', 'docs/DECISIONES.md']: assert (r/f).is_file(), f
+for f in ['docs/ROLES.md', 'docs/AUDITORIA-DE-CONTENIDO.md', 'docs/ALCANCE.md', 'docs/GOBERNANZA.md', 'docs/GUIA-DEL-ESTUDIANTE.md', 'docs/GUIA-DEL-FORMADOR.md', 'docs/METODOLOGIA.md', 'docs/COMPETENCIAS.md', 'docs/ESTANDARES-DE-EVIDENCIA.md', 'docs/MATRIZ-DE-COBERTURA.md', 'docs/PROGRAMA.md', 'docs/SEGURIDAD-Y-LIMITES.md', 'docs/VALIDACION.md', 'INSTALL.md', 'SUPPORT.md', 'SECURITY.md', 'CODE_OF_CONDUCT.md', 'CITATION.cff', 'DATA_LICENSES.md', 'ASSET_LICENSES.md', 'THIRD_PARTY_NOTICES.md', 'TRADEMARKS.md', 'LICENSING_AUDIT.md', 'assets/docs/alcance.svg', 'docs/CERTIFICACIONES.md', 'docs/PROPUESTA-BLOQUES.md', 'docs/ARQUITECTURA.md', 'STATUS.md', 'PROMPT-MAESTRO.md', 'docs/ATLAS.md', 'docs/ALCANCE-AMPLIADO.md', 'docs/DECISIONES.md']: assert (r/f).is_file(), f
+fuentes = json.loads((r/'catalog/fuentes.json').read_text()); fid = {x['id'] for x in fuentes}
+assert len(fid) == len(fuentes), 'fuentes duplicadas'
+assert all(x['url'].startswith('https://') and x['fecha_de_consulta'] and x['estado'].startswith('localizada') for x in fuentes), 'fuente sin URL, fecha o con estado no permitido'
+assert all(i in fid for a in atlas for i in a.get('fuentes_localizadas', [])), 'atlas cita una fuente inexistente'
+for f in ['docs/REGISTRO-DE-FUENTES.md', 'docs/ANALISIS-CURRICULAR.md']: assert (r/f).is_file(), f
 # SVG y enlaces relativos
 for s in ['portada', 'estructura', 'flujo-clase', 'estados', 'niveles']: assert (r/f'assets/{s}.svg').is_file(), s
 broken = []

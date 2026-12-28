@@ -53,6 +53,10 @@ El prompt maestro lista **32 roles**. Hoy 12 se relacionan con una de las [10 ru
 | 31 | Desarrollador de aplicaciones educativas | — | sin ruta definida |
 | 32 | Profesional TI orientado al mercado internacional | Inglés para TI | definida en rutas (propuesta) |
 
+## Roles sugeridos por la auditoría (no están en el prompt)
+
+La [auditoría de contenido](AUDITORIA-DE-CONTENIDO.md) sugiere sumar, para la parte de infancia: **educador o educadora de párvulos**, **docente de lenguaje y comunicación**, **madre, padre o cuidador** y **persona que deriva y acompaña** (porque el programa no diagnostica). Se registran aquí y no en `catalog/roles.json` hasta ser aprobados.
+
 ## Campos que cada rol debe completar
 
 Descripción · objetivo · perfil · competencias · prerrequisitos · bloques obligatorios · clases obligatorias · clases complementarias · proyectos · evaluaciones · certificaciones pertinentes · salidas profesionales · duración estimada · evidencias de aprendizaje.

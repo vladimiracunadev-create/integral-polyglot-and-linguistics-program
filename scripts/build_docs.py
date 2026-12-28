@@ -10,6 +10,8 @@ rows = json.loads((R/'catalog/curriculum.json').read_text())
 langs = json.loads((R/'catalog/languages.json').read_text())
 roles = json.loads((R/'catalog/roles.json').read_text())
 certs = json.loads((R/'catalog/certificaciones.json').read_text())
+fuentes = json.loads((R/'catalog/fuentes.json').read_text())
+FID = {x['id']: x for x in fuentes}
 atlas = json.loads((R/'catalog/atlas.json').read_text())
 ATLAS_ONLY = [a for a in atlas if a['registro'] == 'solo atlas']
 N_ATLAS = len(ATLAS_ONLY)
@@ -288,7 +290,9 @@ Diez rutas (principiante, inglés para TI, políglota, lingüista, traducción e
 | Saber qué es real y qué es plan | [🚦 Estados](docs/ESTADOS.md) · [📍 Estado actual](docs/ESTADO.md) · [🛠️ Herramientas](docs/HERRAMIENTAS.md) |
 | Aprobar el programa | [✅ Aprobación](docs/APROBACION.md) · [🔎 Alcance ampliado](docs/ALCANCE-AMPLIADO.md) · [🗺️ Hoja de ruta](ROADMAP.md) · [📊 STATUS](STATUS.md) · [🧾 Decisiones](docs/DECISIONES.md) |
 | Ver las lenguas, roles y certificaciones | [🌐 Atlas](docs/ATLAS.md) · [👥 Roles](docs/ROLES.md) · [🎓 Certificaciones](docs/CERTIFICACIONES.md) |
-| Entender el repositorio | [🏗️ Arquitectura](docs/ARQUITECTURA.md) · [🧱 Propuesta de bloques](docs/PROPUESTA-BLOQUES.md) |
+| Fuentes y currículos | [📎 Registro de fuentes](docs/REGISTRO-DE-FUENTES.md) · [🏫 Análisis curricular](docs/ANALISIS-CURRICULAR.md) |
+| Ver qué falta | [🔍 Auditoría de contenido](docs/AUDITORIA-DE-CONTENIDO.md) · [🧱 Propuesta de bloques](docs/PROPUESTA-BLOQUES.md) |
+| Entender el repositorio | [🏗️ Arquitectura](docs/ARQUITECTURA.md) |
 | Adaptar por edad y accesibilidad | [♿ Accesibilidad y edades](docs/ACCESIBILIDAD-Y-EDADES.md) |
 | Ética, consentimiento y comunidades | [🤝 Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
 | Estudiar o enseñar | [🎒 Guía del estudiante](docs/GUIA-DEL-ESTUDIANTE.md) · [🧑‍🏫 Guía del formador](docs/GUIA-DEL-FORMADOR.md) · [🎯 Competencias](docs/COMPETENCIAS.md) · [🧪 Metodología](docs/METODOLOGIA.md) |
@@ -357,6 +361,9 @@ def itinerary_pages():
         s += f"| Dato | Valor |\n|---|---|\n| Código | `{l['code']}` |\n| Familia | {l['family']} |\n| Escritura | {l['script']} |\n| Referencia de niveles | {l['reference']} |\n| Estado de la propuesta | {l['status']} |\n| Clases planificadas | {sum(b['count'] for b in bl)} |\n\n> [!NOTE]\n> {cav.replace(chr(10)+chr(10), chr(10)+'> ')}\n\n"
         s += "## Los seis bloques\n\n| Nivel | Bloque | Clases | Estado |\n|---|---|---:|---|\n"
         for i, b in enumerate(bl): s += f"| {i+1} · {LEVELS[i]} | [{b['id']}]({b['id']}/README.md) | {b['count']} | planificada |\n"
+        _at = next((a for a in atlas if a['code'] == l['code']), {})
+        if _at.get('fuentes_localizadas'):
+            s += "\n## Referencias oficiales localizadas\n\n" + "\n".join(f"- [{FID[i]['titulo']}]({FID[i]['url']}) — {FID[i]['institucion']} (localizada {FID[i]['fecha_de_consulta']}; no leída por completo)" for i in _at['fuentes_localizadas']) + "\n"
         s += "\n> [!WARNING]\n> Los títulos de las clases de este itinerario siguen una **plantilla común** (p. ej. «sistema de escritura o señas»). Deben adaptarse a la realidad de la lengua en la fase de investigación, antes de desarrollar cualquier clase. Ver [Aprobación](../../docs/APROBACION.md).\n"
         s += footer(f)
         write(f, s)
@@ -768,6 +775,7 @@ Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es
 
     # --- Alcance ampliado
     AL = [
+     ('5, 13', 'Desarrollo del lenguaje infantil, alfabetización inicial, bilingüismo infantil y trastornos del lenguaje', 'Pendiente', 'Solo existe `core-01-009` (aprendizaje en infancia, adultez y vejez) y fichas generales de adquisición y bilingüismo. **No hay ninguna sobre desarrollo del lenguaje del niño**. Ver [Auditoría de contenido](AUDITORIA-DE-CONTENIDO.md) y [Análisis curricular](ANALISIS-CURRICULAR.md); propuesto como `inf-01` a `inf-08`.'),
      ('6-7', 'Catálogo de idiomas y atlas', 'Parcial', f'{N_LANGS} itinerarios + {ATXT} solo en el atlas, con nombre y grupo ([Atlas](ATLAS.md)). Faltan los campos del §7, mapas, árboles y líneas de tiempo.'),
      ('8', 'Niveles pre-A1 a C2 y especialización posterior', 'Parcial', '6 bloques por lengua con nombres propuestos; no hay bloque explícito pre-A1 ni de «especialización posterior» por idioma. La correspondencia con el MCER está por validar.'),
      ('9', 'Contenidos por idioma (pronunciación, gramática, léxico, comunicación, cultura)', 'Parcial', 'Los títulos por idioma siguen una plantilla genérica; hay que adaptarlos lengua por lengua.'),
@@ -839,6 +847,8 @@ Los bloques nuevos están propuestos en [Propuesta de bloques](PROPUESTA-BLOQUES
 | D-009 | 2026-12-28 | Aprobado el programa: lista de 33 lenguas, estructura de 208 bloques, cantidades de clases (con adaptación de títulos), estándar pedagógico y 10 rutas como borrador | Propietario | Aplicada |
 | D-010 | 2026-12-28 | Lote piloto: `core-01` e itinerario de Inglés (`en`); lenguas comunitarias y de señas excluidas hasta contar con participación comunitaria | Propietario | Aplicada |
 | D-011 | 2026-12-28 | Del alcance ampliado se aprueba solo el registro de nombres en el atlas; los bloques nuevos se deciden tras el piloto | Propietario | Aplicada |
+| D-012 | 2026-12-28 | La auditoría detecta que falta el desarrollo del lenguaje infantil; se proponen `inf-01` a `inf-07` y `vida-01` (sin crear) | Asistente, por indicación del propietario | **Pendiente de aprobación** |
+| D-013 | 2026-12-28 | Registro de 20 fuentes curriculares y científicas (localizadas, no verificadas) y bloque propuesto `inf-08` | Asistente, por indicación del propietario | Aplicada; bloques pendientes de aprobación |
 | D-008 | 2026-12-28 | Documentación y navegación generadas desde `catalog/` con `scripts/build_docs.py` | Asistente | Aplicada |
 """)
 
@@ -852,6 +862,10 @@ El prompt maestro lista **{len(roles)} roles**. Hoy {n_def} se relacionan con un
 | # | Rol | Ruta actual | Estado |
 |---:|---|---|---|
 {rr}
+
+## Roles sugeridos por la auditoría (no están en el prompt)
+
+La [auditoría de contenido](AUDITORIA-DE-CONTENIDO.md) sugiere sumar, para la parte de infancia: **educador o educadora de párvulos**, **docente de lenguaje y comunicación**, **madre, padre o cuidador** y **persona que deriva y acompaña** (porque el programa no diagnostica). Se registran aquí y no en `catalog/roles.json` hasta ser aprobados.
 
 ## Campos que cada rol debe completar
 
@@ -897,6 +911,15 @@ Institución responsable · objetivo · idioma · niveles · estructura · compe
      ('ia-01', 'Inteligencia artificial y lenguaje', '§20', 'PLN, tokenización, embeddings, modelos, ASR, TTS, RAG, evaluación, sesgos, alucinaciones, privacidad, preservación digital'),
      ('inv-01', 'Investigación lingüística: del pregrado al posdoctorado formativo', '§28', 'Método, diseño, corpus, anotación, estadística, reproducibilidad, escritura, revisión por pares, ciencia abierta, ética. Sin presentarse como título acreditado'),
      ('pres-01', 'Documentación y preservación de lenguas', '§29', 'Diversidad, revitalización, archivos, diccionarios comunitarios, derechos lingüísticos, con autoridad y consentimiento comunitario'),
+     ('inf-01', 'Desarrollo del lenguaje en la infancia', '§5, §13', 'Comunicación prelingüística, gestos, primeras palabras, léxico y gramática tempranos, conversación, lenguaje y desarrollo cognitivo, social y emocional, juego, variación individual y cultural. Alineado con el núcleo Lenguaje Verbal de las bases de educación parvularia ([S-001](REGISTRO-DE-FUENTES.md)). Prioridad alta'),
+     ('inf-02', 'Entorno lingüístico, familia y crianza', '§5, §13', 'Interacción adulto-niño, lectura compartida y narración, cuidadores y jardines infantiles, pantallas, desigualdad de acceso, lenguas de cuidado en comunidades. Prioridad alta'),
+     ('inf-03', 'Alfabetización inicial y lectoescritura', '§5, §13', 'Concepto de lo impreso, conciencia fonológica, principio alfabético, lectura y escritura emergentes, transición a la escuela, dificultades de lectura y apoyos. Alineado con las bases y el programa de 1° básico ([S-004](REGISTRO-DE-FUENTES.md), [S-005](REGISTRO-DE-FUENTES.md)). Prioridad alta'),
+     ('inf-04', 'Bilingüismo infantil y lenguas de herencia', '§5, §12', 'Crianza bilingüe, migración, escuela intercultural, hablantes de herencia, programas oficiales de lengua y cultura de pueblos originarios ([S-007](REGISTRO-DE-FUENTES.md), [S-008](REGISTRO-DE-FUENTES.md)), mitos frente a evidencia. Prioridad alta'),
+     ('inf-05', 'Dificultades y trastornos del lenguaje en la infancia', '§13', 'Señales de alerta, diferencia entre variación y trastorno, trastorno del desarrollo del lenguaje (DLD) según el consenso CATALISE ([S-011](REGISTRO-DE-FUENTES.md)), habla y fluidez, audición, relación con otros diagnósticos, **cuándo y a quién derivar**. No diagnostica. Prioridad alta'),
+     ('inf-06', 'Sordera infantil y lengua de señas: acceso temprano al lenguaje', '§6, §13', 'Adquisición de la lengua de señas, riesgos de privación lingüística, familias oyentes, decisiones informadas, comunidad sorda, marco legal chileno ([S-009](REGISTRO-DE-FUENTES.md)); con participación de personas sordas y contrastando posturas ([S-017](REGISTRO-DE-FUENTES.md) a [S-019](REGISTRO-DE-FUENTES.md)). Prioridad alta'),
+     ('inf-07', 'Enseñar lenguas a niños y adolescentes', '§5, §14', 'Metodología por edad (preescolar, básica, media), juego, canciones, AICLE/CLIL, evaluación sin patologizar. Prioridad alta'),
+     ('inf-08', 'Lenguaje y comunicación en la escuela (lengua materna)', '§5', 'Comunicación oral, lectura y escritura escolares; relación con los currículos oficiales de educación parvularia y básica; puente con la alfabetización inicial. Prioridad alta'),
+     ('vida-01', 'Lenguaje, envejecimiento y recuperación', '§5, §13', 'Mantenimiento de idiomas en la vejez, afasia y deterioro del lenguaje, rehabilitación, apoyos y accesibilidad'),
      ('lex-01', 'Corpus, datos y recursos lingüísticos', '§22', 'Tipos de corpus, procedencia, licencias, consentimiento y calidad'),
     ]
     pb = '\n'.join(f"| `{a}` | {b} | {c} | {d} |" for a, b, c, d in PB)
@@ -1165,6 +1188,7 @@ Las lenguas adicionales se pueden estudiar en paralelo ([Rutas](RUTAS.md)). El d
 | Certificaciones | El programa **no certifica** ni garantiza resultados en exámenes |
 | Traducción e interpretación | La competencia lingüística avanzada **no equivale** a acreditación para contextos regulados (jurídicos, sanitarios u oficiales) |
 | Dificultades del lenguaje | Dislexia o trastornos del lenguaje requieren evaluación profesional; el programa no diagnostica |
+| Desarrollo del lenguaje infantil | Ningún material del programa **reemplaza** el control de salud, la evaluación fonoaudiológica o la de audición. Ante una duda sobre el lenguaje de un niño o una niña, **consultar a un profesional** sin esperar; el programa no fija hitos ni plazos propios |
 | Tecnología del habla | Las puntuaciones de reconocimiento de voz son orientativas, **no medidas infalibles** de dominio |
 | IA | Puede equivocarse o inventar; el tutor IA es opcional y no sustituye a hablantes ni docentes |
 | Datos personales | Grabaciones y progreso son privados por defecto; nada se envía sin consentimiento |
@@ -1214,7 +1238,8 @@ Extensión real de clases y guías, prerrequisitos circulares, glosarios, licenc
 | [Herramientas](HERRAMIENTAS.md) | Qué existe y qué no |
 | [Aprobación](APROBACION.md) · [Decisiones](DECISIONES.md) · [Gobernanza](GOBERNANZA.md) | Decisiones y responsables |
 | [Atlas](ATLAS.md) · [Roles](ROLES.md) · [Certificaciones](CERTIFICACIONES.md) · [Rutas](RUTAS.md) | Lenguas, roles, certificaciones y recorridos |
-| [Propuesta de bloques](PROPUESTA-BLOQUES.md) · [Arquitectura](ARQUITECTURA.md) | Qué falta crear y cómo está armado el repositorio |
+| [Registro de fuentes](REGISTRO-DE-FUENTES.md) · [Análisis curricular](ANALISIS-CURRICULAR.md) | 20 fuentes localizadas y qué enseñan los currículos sobre lenguaje |
+| [Auditoría de contenido](AUDITORIA-DE-CONTENIDO.md) · [Propuesta de bloques](PROPUESTA-BLOQUES.md) · [Arquitectura](ARQUITECTURA.md) | Qué falta (empezando por el lenguaje infantil) y cómo está armado el repositorio |
 | [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) | Inclusión, consentimiento y límites |
 | [Validación](VALIDACION.md) | Qué se comprueba y cómo |
 | [Fuentes](FUENTES.md) · [Glosario](GLOSARIO.md) · [Preguntas frecuentes](PREGUNTAS-FRECUENTES.md) | Referencias y dudas |
@@ -1370,6 +1395,151 @@ about: Ampliar el programa
 
 **¿Requiere revisión de hablantes o comunidad?**
 """)
+
+    doc('docs/AUDITORIA-DE-CONTENIDO.md', 'Auditoría de contenido faltante', f"""
+Revisión del catálogo para detectar temas que **deberían estar y no están**. El primer hallazgo es el más importante.
+
+## Hallazgo prioritario: el lenguaje en el desarrollo infantil
+
+El lenguaje es central en el desarrollo de una niña o un niño: se relaciona con el pensamiento, el aprendizaje escolar, la vida social y emocional y el acceso a la cultura. El catálogo **casi no lo trata**.
+
+| Qué existe hoy | Qué falta |
+|---|---|
+| [`core-01-001`](../curriculum/core/core-01/001.md) Adquisición de L1 y L2 | Cómo se desarrolla el lenguaje en la infancia, etapa por etapa |
+| [`core-01-009`](../curriculum/core/core-01/009.md) Aprendizaje en infancia, adultez y vejez | Una sola ficha para toda la vida; nada específico de la niñez |
+| [`core-07-006`](../curriculum/core/core-07/006.md) Bilingüismo | Bilingüismo y lenguas de herencia en la infancia, crianza bilingüe |
+| [`core-08-006`](../curriculum/core/core-08/006.md) Psicolingüística y [`core-08-007`](../curriculum/core/core-08/007.md) Neurolingüística | Aplicaciones al desarrollo temprano |
+| Principio de «actividades por edad» en el [estándar](ESTANDAR-PEDAGOGICO.md) | No hay fichas de enseñanza de lenguas a niños, ni de alfabetización inicial |
+
+Una búsqueda por palabras clave sobre los títulos del núcleo común no encontró ninguna ficha sobre bebés, niñez, lectoescritura, conciencia fonológica, dislexia, trastornos del lenguaje, sordera infantil, crianza, juego ni pantallas.
+
+### Qué se propone (sin crear; esperan tu aprobación)
+
+| ID | Bloque | Prioridad |
+|---|---|---|
+| `inf-01` | Desarrollo del lenguaje en la infancia | Alta |
+| `inf-02` | Entorno lingüístico, familia y crianza | Alta |
+| `inf-03` | Alfabetización inicial y lectoescritura | Alta |
+| `inf-04` | Bilingüismo infantil y lenguas de herencia | Alta |
+| `inf-05` | Dificultades y trastornos del lenguaje en la infancia (detección y derivación) | Alta |
+| `inf-06` | Sordera infantil y lengua de señas: acceso temprano al lenguaje | Alta |
+| `inf-07` | Enseñar lenguas a niños y adolescentes | Alta |
+| `inf-08` | Lenguaje y comunicación en la escuela (lengua materna) | Alta |
+| `vida-01` | Lenguaje, envejecimiento y recuperación | Media |
+
+El detalle está en [Propuesta de bloques](PROPUESTA-BLOQUES.md). La cantidad de clases de cada bloque se fijará según su complejidad, no por simetría.
+
+### Reglas propias de este tema
+
+- **No se inventan hitos, edades ni plazos.** Las pautas de desarrollo se tomarán de fuentes oficiales vigentes y verificadas, con fecha, y se citarán.
+- **No diagnostica ni reemplaza** control de salud, evaluación fonoaudiológica o de audición ([Seguridad y límites](SEGURIDAD-Y-LIMITES.md)).
+- **Variación no es trastorno:** se distinguen diversidad lingüística, bilingüismo y dialecto de las dificultades que requieren apoyo; no se patologiza.
+- **Sordera y lengua de señas:** se desarrollan con personas sordas y la comunidad ([Ética y comunidades](ETICA-Y-COMUNIDADES.md)); se explican los riesgos de privar de lenguaje a un niño o niña sin imponer una única decisión familiar.
+- Cuidado de la lengua y la cultura de cada comunidad: no se presentan pautas de crianza de una cultura como universales.
+- Material para familias en lenguaje claro y accesible.
+
+### Qué aportó la investigación (2026-12-28)
+
+Se buscaron currículos oficiales, programas escolares y literatura sobre desarrollo del lenguaje. Se **localizaron {len(fuentes)} fuentes**, registradas con enlace y fecha en el [Registro de fuentes](REGISTRO-DE-FUENTES.md), y se analizaron en el [Análisis curricular](ANALISIS-CURRICULAR.md). Importante: son documentos **localizados**, no leídos por completo ni verificados.
+
+Hallazgos que cambian el programa:
+
+1. **El lenguaje ya es un eje oficial del currículo chileno desde la sala cuna** (núcleo Lenguaje Verbal) y en básica se organiza en comunicación oral, lectura y escritura. Eso valida `inf-01`, `inf-03` y obliga a crear `inf-08`.
+2. **No se halló una pauta oficial chilena de hitos del lenguaje** en la búsqueda. Habrá que revisar la norma técnica del Ministerio de Salud y el catálogo de prestaciones vigente antes de escribir `inf-01`. Los hitos de ASHA son para inglés estadounidense y no sirven para diagnosticar.
+3. **Existen programas oficiales de lengua y cultura de pueblos originarios** (se localizaron Mapuche y Rapa Nui): los itinerarios `arn` y `rap` deben alinearse con ellos y con las comunidades.
+4. **No se halló un programa oficial de lengua de señas chilena** para educación básica; sí un marco legal. El itinerario `csg` debe elaborarse con la comunidad sorda.
+5. **Hay un debate real sobre sordera y lenguaje**; las fuentes de organizaciones de personas sordas son posiciones y deben contrastarse con otras perspectivas.
+6. **El currículo de Lengua de 1° a 6° básico está en actualización**; antes de citarlo hay que confirmar la versión vigente.
+
+### Integración con el programa de psicología
+
+El [programa de psicología](https://github.com/vladimiracunadev-create/integral-psychology-program) ya tiene módulos que conviene enlazar en lugar de duplicar: [Desarrollo infantil](https://github.com/vladimiracunadev-create/integral-psychology-program/tree/main/curriculum/modulos/05-02-desarrollo-infantil), [Psicolingüística](https://github.com/vladimiracunadev-create/integral-psychology-program/tree/main/curriculum/modulos/04-07-psicolinguistica), [Evaluación infantojuvenil](https://github.com/vladimiracunadev-create/integral-psychology-program/tree/main/curriculum/modulos/07-05-evaluacion-infantojuvenil) y [Psicopatología infantil y adolescente](https://github.com/vladimiracunadev-create/integral-psychology-program/tree/main/curriculum/modulos/08-03-psicopatologia-infantil-y-adolescente). Los enlaces se comprobarán cuando se desarrollen los bloques.
+
+## Otros vacíos relevantes
+
+| Tema | Por qué importa | Estado |
+|---|---|---|
+| Lenguaje en la vejez, afasia y deterioro | Público de personas mayores; mantenimiento de idiomas | Propuesto: `vida-01` |
+| Alfabetización de personas adultas | Acceso a la lectura y la escritura a cualquier edad | Sin propuesta; por evaluar |
+| Lengua materna en la escuela (español como L1) | Hoy `es` es un itinerario de lengua, sin enfoque escolar | Propuesto: `inf-08` |
+| Madres, padres y cuidadores como público | Principal entorno lingüístico de la infancia | Incluido en `inf-02` |
+| Lingüística clínica y forense | Aplicaciones profesionales | Propuesto: `core-12` |
+| Metodologías de enseñanza comparadas | Base del trabajo docente | Propuesto: `core-11` |
+| Traducción e interpretación como bloques completos | Salida profesional | Propuesto: `trad-01` a `trad-03` |
+
+El panorama completo contra el prompt maestro está en [Alcance ampliado](ALCANCE-AMPLIADO.md).
+
+## Qué hace falta decidir
+
+1. Aprobar los bloques `inf-01` a `inf-08` y `vida-01`.
+2. Decidir si el desarrollo infantil entra **en el piloto** o corre en paralelo.
+3. Identificar quién revisará este contenido: fonoaudiología, educación inicial, personas sordas y familias.
+""")
+
+
+    fr = '\n'.join(f"| {x['id']} | [{x['titulo']}]({x['url']}) | {x['institucion']} | {x['tipo']} | {', '.join('`'+b+'`' for b in x['bloques_relacionados'])} |" for x in fuentes)
+    fd = '\n\n'.join(f"**{x['id']} · {x['titulo']}**\n\n- Enlace: <{x['url']}>\n- Consultada: {x['fecha_de_consulta']}\n- Lo que indica la búsqueda: {x['lo_que_dice_la_busqueda']}" for x in fuentes)
+    doc('docs/REGISTRO-DE-FUENTES.md', 'Registro de fuentes localizadas', f"""
+Fuentes halladas el **2026-12-28** para orientar el lenguaje infantil, la escuela y las lenguas comunitarias. Datos en [`catalog/fuentes.json`](../catalog/fuentes.json).
+
+> [!WARNING]
+> **Localizada no significa verificada.** Cada fuente apareció en resultados de búsqueda; **ninguna fue leída por completo**. Lo que se escribe sobre su contenido es lo que decían los resultados y debe confirmarse con el documento antes de citarlo como respaldo. Hoy hay 0 fuentes verificadas. Ver [Estándares de evidencia](ESTANDARES-DE-EVIDENCIA.md).
+
+| ID | Fuente | Institución | Tipo | Bloques |
+|---|---|---|---|---|
+{fr}
+
+## Detalle
+
+{fd}
+
+## Qué falta
+
+- **Leer** cada documento y pasar la fuente a «verificada» con su edición exacta.
+- Una **pauta oficial chilena de hitos del lenguaje**: no apareció; revisar el Ministerio de Salud y su catálogo de prestaciones vigente.
+- **Programas de aimara y quechua** del sector de lengua indígena y un **programa oficial de lengua de señas chilena**: no se localizaron.
+- Fuentes de **fonoaudiología chilena**, **educación inicial** y **personas sordas de Chile**, y literatura contraria o complementaria sobre sordera y lenguaje.
+- Verificar el estado vigente de la **actualización curricular** de Lengua.
+""")
+
+    doc('docs/ANALISIS-CURRICULAR.md', 'Análisis curricular: qué enseña la escuela sobre el lenguaje', f"""
+Qué dicen, según las fuentes localizadas ([registro](REGISTRO-DE-FUENTES.md)), los marcos oficiales sobre el lenguaje, y qué cambia en este programa. Todo lo que sigue está **por confirmar leyendo los documentos**.
+
+## Chile
+
+| Etapa | Cómo organiza el lenguaje | Fuente | Efecto en el programa |
+|---|---|---|---|
+| Educación parvularia (sala cuna, nivel medio y transición) | Ámbito **Comunicación Integral**, núcleo **Lenguaje Verbal**; para sala cuna se mencionan balbuceos, vocalizaciones y gestos para expresar emociones y necesidades | S-001, S-003 | `inf-01` y `inf-02` parten de los niveles de esta etapa |
+| Educación básica, 1° a 6° | Lenguaje y Comunicación con tres ejes: **Lectura, Escritura y Comunicación oral** | S-004 | `inf-08` y `inf-03` |
+| 1° básico | Objetivos de **conciencia fonológica**, concepto de lo impreso y principio alfabético, trabajados de forma articulada; evaluación formativa | S-005 | `inf-03`: contenidos y progresión |
+| Lengua y cultura de pueblos originarios | Programas por pueblo y nivel (se localizaron Mapuche y Rapa Nui); ejes que incluyen lengua, tradición oral y literacidad | S-007, S-008 | Itinerarios `arn` y `rap`; `inf-04` |
+| Estudiantes sordos | Marco legal que reconoce la LSCh como lengua; no se halló programa oficial de enseñanza | S-009 | `csg` y `inf-06`, con la comunidad sorda |
+| Actualización curricular | Propuesta 1° básico a 2° medio en el CNED; estado por verificar | S-006 | No se cita como vigente hasta confirmar |
+
+## Internacional
+
+| Marco | Qué muestra | Fuente |
+|---|---|---|
+| Reino Unido, EYFS | Comunicación y lenguaje es una de las tres **áreas primarias** del aprendizaje temprano | S-020 |
+| ASHA (EE. UU.) | Listas de hitos por rangos de edad, para inglés estadounidense; no diagnostican | S-010 |
+| CATALISE | Consenso de expertos sobre el término y los criterios del trastorno del desarrollo del lenguaje | S-011, S-012 |
+
+## Lo que se aprende de la comparación
+
+1. **El lenguaje se trata como base de todo aprendizaje** desde la primera infancia, no como una materia escolar más. Justifica que el programa incluya bloques de infancia con prioridad alta.
+2. **Hay una progresión reconocible:** comunicación temprana, lenguaje oral, conciencia fonológica, lectura y escritura. Los bloques `inf-01`, `inf-03` y `inf-08` la siguen, sin fijar edades propias.
+3. **Los hitos de otros países y lenguas no son transferibles sin más:** ASHA lo advierte para lenguas distintas del inglés estadounidense. El programa no publicará hitos hasta contar con una fuente chilena o específica verificada.
+4. **Lenguas originarias y de señas tienen un tratamiento propio** que exige comunidad y marco legal, no solo contenido.
+5. **El currículo está cambiando:** hay que fechar y versionar cada cita.
+
+## Qué se ajustó en el repositorio
+
+- Bloques propuestos `inf-01` a `inf-08` con alineación a estas fuentes ([Propuesta de bloques](PROPUESTA-BLOQUES.md)).
+- Fuentes de referencia curricular anotadas en el atlas para `es`, `arn`, `rap` y `csg` ([Atlas](ATLAS.md)).
+- Roles sugeridos para el público de la infancia ([Roles](ROLES.md)).
+- Nuevas decisiones pendientes en [Auditoría de contenido](AUDITORIA-DE-CONTENIDO.md).
+""")
+
     # documentos preexistentes: se conserva el contenido, se añade cabecera
     for name, title in [('ESTANDAR-PEDAGOGICO', 'Estándar pedagógico'), ('GLOSARIO', 'Glosario'), ('FUENTES', 'Fuentes candidatas'), ('ESTADO', 'Estado actual')]:
         f = f'docs/{name}.md'
@@ -1444,6 +1614,7 @@ Versión {VERSION} · 2026-12-28 · generado desde `catalog/`. [Estados](docs/ES
 
 ## Próximas tareas
 
+0. Decidir los bloques de lenguaje infantil `inf-01` a `inf-08` ([Auditoría](docs/AUDITORIA-DE-CONTENIDO.md)).
 1. Investigar el inglés y proponer sus títulos nuevos para revisión ([Aprobación](docs/APROBACION.md)).
 2. Definir el equipo de revisión del piloto.
 3. Cargar datos verificados del atlas para `en` (Glottolog, WALS, UNESCO).

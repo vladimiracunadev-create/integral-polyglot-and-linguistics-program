@@ -20,6 +20,7 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 
 | Sección | Qué pide | Estado | Observación |
 |---|---|---|---|
+| §5, 13 | Desarrollo del lenguaje infantil, alfabetización inicial, bilingüismo infantil y trastornos del lenguaje | **Pendiente** | Solo existe `core-01-009` (aprendizaje en infancia, adultez y vejez) y fichas generales de adquisición y bilingüismo. **No hay ninguna sobre desarrollo del lenguaje del niño**. Ver [Auditoría de contenido](AUDITORIA-DE-CONTENIDO.md) y [Análisis curricular](ANALISIS-CURRICULAR.md); propuesto como `inf-01` a `inf-08`. |
 | §6-7 | Catálogo de idiomas y atlas | **Parcial** | 33 itinerarios + 85 lenguas (+ 6 grupos por especificar) solo en el atlas, con nombre y grupo ([Atlas](ATLAS.md)). Faltan los campos del §7, mapas, árboles y líneas de tiempo. |
 | §8 | Niveles pre-A1 a C2 y especialización posterior | **Parcial** | 6 bloques por lengua con nombres propuestos; no hay bloque explícito pre-A1 ni de «especialización posterior» por idioma. La correspondencia con el MCER está por validar. |
 | §9 | Contenidos por idioma (pronunciación, gramática, léxico, comunicación, cultura) | **Parcial** | Los títulos por idioma siguen una plantilla genérica; hay que adaptarlos lengua por lengua. |
@@ -61,7 +62,7 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 | Cubierto | 5 |
 | Actualizado en este lote | 2 |
 | Parcial | 20 |
-| Pendiente | 6 |
+| Pendiente | 7 |
 | Divergencia por decidir | 0 |
 
 ## Cómo se incorporará lo que falta
