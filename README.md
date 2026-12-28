@@ -10,3 +10,8 @@ Aprendizaje de lenguas humanas desde cero hasta dominio e investigación, no pro
 - [Fuentes a verificar](docs/FUENTES.md)
 - Visor offline: abrir index.html.
 - Validar: python3 scripts/validate.py
+
+- Visor en línea: https://vladimiracunadev-create.github.io/integral-polyglot-and-linguistics-program/
+
+## Licencia
+Contenido bajo [CC BY-SA 4.0](LICENSE). Los materiales de terceros, textos de comunidades y audios futuros conservan sus propias licencias, consentimiento y autoridad comunitaria; la licencia del repositorio no los sustituye.
