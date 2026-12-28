@@ -29,6 +29,8 @@ El atlas distingue tres registros, como exige el [prompt maestro](../PROMPT-MAES
 
 Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es ampliable y no tiene máximo.
 
+**Fuentes base previstas** (aún sin consultar): [Glottolog, WALS y Universal Dependencies](FUENTES.md), además de UNESCO para vitalidad. Se cargarán solo con licencia y atribución verificadas.
+
 ## Lenguas registradas solo en el atlas
 
 | Lengua | Grupo del prompt maestro | Tipo | Registro |

@@ -32,7 +32,7 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 | §17 | Idiomas aplicados a 38 profesiones | **Pendiente** | Solo existe `core-10` (10 fichas). |
 | §18 | Ruta integral de inglés para tecnología | **Parcial** | Ruta propuesta en [Rutas](RUTAS.md) con `en-01` a `en-06`; faltan clases específicas (Git, PR, code review, DevOps, papers…). |
 | §19 | Certificaciones lingüísticas (24) | **Parcial** | Lista de 24 en [Certificaciones](CERTIFICACIONES.md), sin datos verificados. |
-| §20 | IA y lenguaje | **Parcial** | Fichas `core-08-010`, `core-08-013` y `core-09`. Faltan tokenización, embeddings, RAG, sesgos, entre otras. |
+| §20 | IA y lenguaje | **Parcial** | Fichas `core-08-010`, `core-08-013` y `core-09`. Faltan tokenización, embeddings, RAG, sesgos, entre otras. Stanza, spaCy y su curso están como [herramientas candidatas](FUENTES.md). |
 | §21 | Herramientas y aplicaciones | **Parcial** | Solo el visor del catálogo (búsqueda, filtros, atlas, roles y certificaciones). Ver [Herramientas](HERRAMIENTAS.md). |
 | §22 | Datos, corpus y recursos | **Pendiente** | No existe arquitectura de corpus ni registro de procedencia y licencias. |
 | §23 | Estándar de clase de 40 elementos | **Actualizado** | La [estructura de clase](ESTRUCTURA-DE-CLASE.md) ya recoge los 40 elementos del prompt. |
@@ -47,7 +47,7 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 | §32 | Estados y registro de avance | **Cubierto** | 12 estados definidos ([Estados](ESTADOS.md)) y panel en [STATUS](../STATUS.md). |
 | §33 | Recursos visuales pedagógicos | **Parcial** | Hay 5 SVG de documentación; ninguno pedagógico de lengua. |
 | §34 | Formatos | **Parcial** | Existen Markdown, HTML, JSON, CSV y SVG. Faltan PDF, audio, notebooks y versión imprimible. |
-| §35 | Fuentes científicas | **Pendiente** | Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras. |
+| §35 | Fuentes científicas | **Pendiente** | Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras. Glottolog, WALS, UD, Stanza y spaCy figuran como [candidatas](FUENTES.md), sin consultar. |
 | §36 | Integración con otros programas | **Pendiente** | Sin referencias a otros programas; se enlazará solo tras verificarlos. |
 | §37 | Validaciones (23 comprobaciones) | **Parcial** | Hay 16 pruebas unitarias en `tests/` y el validador comprueba IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad. |
 | §38 | Licencias | **Divergencia** | El repositorio usa CC BY-SA 4.0 para todo, elegida provisionalmente. El prompt propone MIT para código y licencia educativa para contenido, por decisión del propietario. Ver [Aprobación](APROBACION.md). |

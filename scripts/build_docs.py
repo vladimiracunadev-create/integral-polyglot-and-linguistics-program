@@ -756,7 +756,7 @@ El atlas distingue tres registros, como exige el [prompt maestro](../PROMPT-MAES
 > [!WARNING]
 > El atlas contiene hoy **solo nombres y grupos**. Autodenominación, identificadores, familia, hablantes, vitalidad, escritura, recursos y mapas **no están cargados** y no se inventarán: cada dato exige fuente verificada (Glottolog, WALS, UNESCO, etc.). Los asteriscos del prompt («otras variedades», «otras lenguas originarias») se registran como *grupos por especificar*, no como lenguas.
 
-Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es ampliable y no tiene máximo.
+Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es ampliable y no tiene máximo.\n\n**Fuentes base previstas** (aún sin consultar): [Glottolog, WALS y Universal Dependencies](FUENTES.md), además de UNESCO para vitalidad. Se cargarán solo con licencia y atribución verificadas.
 
 ## Lenguas registradas solo en el atlas
 
@@ -777,7 +777,7 @@ Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es
      ('17', 'Idiomas aplicados a 38 profesiones', 'Pendiente', 'Solo existe `core-10` (10 fichas).'),
      ('18', 'Ruta integral de inglés para tecnología', 'Parcial', 'Ruta propuesta en [Rutas](RUTAS.md) con `en-01` a `en-06`; faltan clases específicas (Git, PR, code review, DevOps, papers…).'),
      ('19', 'Certificaciones lingüísticas (24)', 'Parcial', 'Lista de 24 en [Certificaciones](CERTIFICACIONES.md), sin datos verificados.'),
-     ('20', 'IA y lenguaje', 'Parcial', 'Fichas `core-08-010`, `core-08-013` y `core-09`. Faltan tokenización, embeddings, RAG, sesgos, entre otras.'),
+     ('20', 'IA y lenguaje', 'Parcial', 'Fichas `core-08-010`, `core-08-013` y `core-09`. Faltan tokenización, embeddings, RAG, sesgos, entre otras. Stanza, spaCy y su curso están como [herramientas candidatas](FUENTES.md).'),
      ('21', 'Herramientas y aplicaciones', 'Parcial', 'Solo el visor del catálogo (búsqueda, filtros, atlas, roles y certificaciones). Ver [Herramientas](HERRAMIENTAS.md).'),
      ('22', 'Datos, corpus y recursos', 'Pendiente', 'No existe arquitectura de corpus ni registro de procedencia y licencias.'),
      ('23', 'Estándar de clase de 40 elementos', 'Actualizado', 'La [estructura de clase](ESTRUCTURA-DE-CLASE.md) ya recoge los 40 elementos del prompt.'),
@@ -792,7 +792,7 @@ Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es
      ('32', 'Estados y registro de avance', 'Cubierto', '12 estados definidos ([Estados](ESTADOS.md)) y panel en [STATUS](../STATUS.md).'),
      ('33', 'Recursos visuales pedagógicos', 'Parcial', 'Hay 5 SVG de documentación; ninguno pedagógico de lengua.'),
      ('34', 'Formatos', 'Parcial', 'Existen Markdown, HTML, JSON, CSV y SVG. Faltan PDF, audio, notebooks y versión imprimible.'),
-     ('35', 'Fuentes científicas', 'Pendiente', 'Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras.'),
+     ('35', 'Fuentes científicas', 'Pendiente', 'Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras. Glottolog, WALS, UD, Stanza y spaCy figuran como [candidatas](FUENTES.md), sin consultar.'),
      ('36', 'Integración con otros programas', 'Pendiente', 'Sin referencias a otros programas; se enlazará solo tras verificarlos.'),
      ('37', 'Validaciones (23 comprobaciones)', 'Parcial', 'Hay 16 pruebas unitarias en `tests/` y el validador comprueba IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad.'),
      ('38', 'Licencias', 'Divergencia', 'El repositorio usa CC BY-SA 4.0 para todo, elegida provisionalmente. El prompt propone MIT para código y licencia educativa para contenido, por decisión del propietario. Ver [Aprobación](APROBACION.md).'),
@@ -1373,7 +1373,32 @@ about: Ampliar el programa
         txt = re.sub(r'\n*<!-- extra:inicio -->.*?<!-- extra:fin -->\n*', '', txt, flags=re.S)
         txt = re.sub(r'^# .*\n+', '', txt, count=1) if txt.startswith('# ') else txt
         extra = ''
-        if name == 'ESTADO':
+        if name == 'FUENTES':
+            extra = """
+
+<!-- extra:inicio -->
+## Datos y herramientas de lingüística científica y computacional (candidatas)
+
+Se **registran como candidatas**; **ninguna fue consultada, descargada ni instalada**, y la descripción de cada una es la recibida, sin verificar. Antes de usar o redistribuir cualquier dato, modelo o código hay que comprobar su licencia, edición y atribución.
+
+| Recurso | Tipo | Alcance según su descripción | Uso previsto en el programa |
+|---|---|---|---|
+| [Glottolog](https://github.com/glottolog/glottolog) | Datos | Catálogo científico mundial de lenguas y familias | Base natural del [atlas](ATLAS.md): clasificación e identificadores (§7) |
+| [WALS](https://github.com/cldf-datasets/wals) | Datos | Atlas mundial de estructuras lingüísticas | Tipología y atlas; apoyo a `core-03-009` Tipología lingüística |
+| [Universal Dependencies](https://github.com/UniversalDependencies/docs) | Datos y documentación | Análisis gramatical comparativo entre idiomas | Gramática comparada, corpus anotados (`core-08-005`) y ejercicios de análisis |
+| [Stanza](https://github.com/stanfordnlp/stanza) | Herramienta | Análisis morfológico, sintáctico y procesamiento multilingüe | Bloque propuesto `ia-01`: laboratorios de PLN multilingüe |
+| [spaCy](https://github.com/explosion/spaCy) | Herramienta | Procesamiento avanzado del lenguaje natural | Bloque propuesto `ia-01` y lingüística computacional |
+| [spaCy Course](https://github.com/explosion/spacy-course) | Material educativo | Curso de procesamiento del lenguaje natural | Referencia pedagógica; **no se copia su contenido**, se enlaza |
+
+### Reglas de uso
+
+- **Datos** (Glottolog, WALS, UD): se cargarán al atlas solo con licencia verificada, atribución y fecha de consulta; mientras tanto el atlas contiene solo nombres.
+- **Herramientas** (Stanza, spaCy): son opcionales, locales y de código abierto en principio; el programa **no depende de un proveedor comercial** y, si se agregan dependencias, se gestionan con `uv`.
+- Las herramientas no son fuentes de contenido: no sustituyen la revisión de hablantes y lingüistas.
+- Cobertura por lengua: los modelos y corpus no existen para todas las lenguas del programa (especialmente indígenas y de señas); eso se documentará lengua por lengua sin suponerlo.
+<!-- extra:fin -->
+"""
+        elif name == 'ESTADO':
             extra = f"\n\n<!-- extra:inicio -->\n| Indicador | Valor |\n|---|---:|\n| Itinerarios de lengua | {N_LANGS} |\n| Bloques | {N_BLOCKS} |\n| Clases planificadas | {n(N_ROWS)} |\n| Borrador | 0 |\n| Revisadas | 0 |\n| Publicadas | 0 |\n\nVersión {VERSION}. Más en [Estados](ESTADOS.md) y [Aprobación](APROBACION.md).\n<!-- extra:fin -->\n"
         sl = slugify(f); banner(sl, title, 'Documento del programa'); write(f, header(f, title, f'assets/docs/{sl}.svg') + txt.strip('\n') + extra + footer(f))
 
