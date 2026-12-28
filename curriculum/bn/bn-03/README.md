@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Bengalí: escritura funcional](008.md)
 - [009 — Bengalí: variación regional](009.md)
 - [010 — Bengalí: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ bn-02](../bn-02/README.md) · [🌐 Itinerario](../README.md) · [bn-04 ▶](../bn-04/README.md)
+<!-- nav:fin -->

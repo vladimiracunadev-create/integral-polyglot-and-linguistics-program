@@ -12,3 +12,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [006 — Polaco: preguntas básicas](006.md)
 - [007 — Polaco: negación y afirmación](007.md)
 - [008 — Polaco: interacciones de supervivencia](008.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [pl-02 ▶](../pl-02/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Neerlandés: investigación y corpus](008.md)
 - [009 — Neerlandés: portafolio de dominio](009.md)
 - [010 — Neerlandés: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ nl-05](../nl-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

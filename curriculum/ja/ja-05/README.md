@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Japonés: proyecto de especialidad](010.md)
 - [011 — Japonés: edición y revisión](011.md)
 - [012 — Japonés: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ ja-04](../ja-04/README.md) · [🌐 Itinerario](../README.md) · [ja-06 ▶](../ja-06/README.md)
+<!-- nav:fin -->

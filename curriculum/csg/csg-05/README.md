@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Lengua de Señas Chilena: proyecto de especialidad](009.md)
 - [010 — Lengua de Señas Chilena: edición y revisión](010.md)
 - [011 — Lengua de Señas Chilena: evaluación auténtica](011.md)
+
+<!-- nav:inicio -->
+[◀ csg-04](../csg-04/README.md) · [🌐 Itinerario](../README.md) · [csg-06 ▶](../csg-06/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Rapa Nui: investigación y corpus](008.md)
 - [009 — Rapa Nui: portafolio de dominio](009.md)
 - [010 — Rapa Nui: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ rap-05](../rap-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Latín: portafolio de dominio](009.md)
 - [010 — Latín: plan de mantenimiento](010.md)
 - [011 — Latín: lectura filológica y edición crítica](011.md)
+
+<!-- nav:inicio -->
+[◀ la-05](../la-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

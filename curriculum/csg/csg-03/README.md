@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Lengua de Señas Chilena: escritura funcional](008.md)
 - [009 — Lengua de Señas Chilena: variación regional](009.md)
 - [010 — Lengua de Señas Chilena: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ csg-02](../csg-02/README.md) · [🌐 Itinerario](../README.md) · [csg-04 ▶](../csg-04/README.md)
+<!-- nav:fin -->

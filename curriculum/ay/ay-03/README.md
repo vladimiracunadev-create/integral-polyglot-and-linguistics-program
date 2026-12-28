@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Aimara: escritura funcional](008.md)
 - [009 — Aimara: variación regional](009.md)
 - [010 — Aimara: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ ay-02](../ay-02/README.md) · [🌐 Itinerario](../README.md) · [ay-04 ▶](../ay-04/README.md)
+<!-- nav:fin -->

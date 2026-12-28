@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Alemán: conversaciones cotidianas](007.md)
 - [008 — Alemán: lectura y producción breve](008.md)
 - [009 — Alemán: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ de-01](../de-01/README.md) · [🌐 Itinerario](../README.md) · [de-03 ▶](../de-03/README.md)
+<!-- nav:fin -->

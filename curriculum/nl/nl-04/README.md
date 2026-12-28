@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Neerlandés: variación sociocultural](009.md)
 - [010 — Neerlandés: proyecto profesional](010.md)
 - [011 — Neerlandés: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ nl-03](../nl-03/README.md) · [🌐 Itinerario](../README.md) · [nl-05 ▶](../nl-05/README.md)
+<!-- nav:fin -->

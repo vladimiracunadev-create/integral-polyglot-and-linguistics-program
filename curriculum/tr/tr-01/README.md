@@ -12,3 +12,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [006 — Turco: preguntas básicas](006.md)
 - [007 — Turco: negación y afirmación](007.md)
 - [008 — Turco: interacciones de supervivencia](008.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [tr-02 ▶](../tr-02/README.md)
+<!-- nav:fin -->

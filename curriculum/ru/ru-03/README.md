@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Ruso: escritura funcional](008.md)
 - [009 — Ruso: variación regional](009.md)
 - [010 — Ruso: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ ru-02](../ru-02/README.md) · [🌐 Itinerario](../README.md) · [ru-04 ▶](../ru-04/README.md)
+<!-- nav:fin -->

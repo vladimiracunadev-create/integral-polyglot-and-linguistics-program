@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Aimara: conversaciones cotidianas](007.md)
 - [008 — Aimara: lectura y producción breve](008.md)
 - [009 — Aimara: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ ay-01](../ay-01/README.md) · [🌐 Itinerario](../README.md) · [ay-03 ▶](../ay-03/README.md)
+<!-- nav:fin -->

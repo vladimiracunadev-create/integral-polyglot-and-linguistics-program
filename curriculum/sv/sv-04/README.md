@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Sueco: variación sociocultural](009.md)
 - [010 — Sueco: proyecto profesional](010.md)
 - [011 — Sueco: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ sv-03](../sv-03/README.md) · [🌐 Itinerario](../README.md) · [sv-05 ▶](../sv-05/README.md)
+<!-- nav:fin -->

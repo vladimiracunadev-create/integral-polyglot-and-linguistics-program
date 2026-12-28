@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Latín: variación sociocultural](009.md)
 - [010 — Latín: proyecto profesional](010.md)
 - [011 — Latín: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ la-03](../la-03/README.md) · [🌐 Itinerario](../README.md) · [la-05 ▶](../la-05/README.md)
+<!-- nav:fin -->

@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Francés: conversaciones cotidianas](007.md)
 - [008 — Francés: lectura y producción breve](008.md)
 - [009 — Francés: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ fr-01](../fr-01/README.md) · [🌐 Itinerario](../README.md) · [fr-03 ▶](../fr-03/README.md)
+<!-- nav:fin -->

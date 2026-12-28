@@ -12,3 +12,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [006 — Portugués: preguntas básicas](006.md)
 - [007 — Portugués: negación y afirmación](007.md)
 - [008 — Portugués: interacciones de supervivencia](008.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [pt-02 ▶](../pt-02/README.md)
+<!-- nav:fin -->

@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Rumano: proyecto de especialidad](010.md)
 - [011 — Rumano: edición y revisión](011.md)
 - [012 — Rumano: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ ro-04](../ro-04/README.md) · [🌐 Itinerario](../README.md) · [ro-06 ▶](../ro-06/README.md)
+<!-- nav:fin -->

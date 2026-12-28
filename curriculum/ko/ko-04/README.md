@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Coreano: variación sociocultural](009.md)
 - [010 — Coreano: proyecto profesional](010.md)
 - [011 — Coreano: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ ko-03](../ko-03/README.md) · [🌐 Itinerario](../README.md) · [ko-05 ▶](../ko-05/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Catalán: investigación y corpus](008.md)
 - [009 — Catalán: portafolio de dominio](009.md)
 - [010 — Catalán: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ ca-05](../ca-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

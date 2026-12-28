@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Indonesio: conversaciones cotidianas](007.md)
 - [008 — Indonesio: lectura y producción breve](008.md)
 - [009 — Indonesio: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ id-01](../id-01/README.md) · [🌐 Itinerario](../README.md) · [id-03 ▶](../id-03/README.md)
+<!-- nav:fin -->

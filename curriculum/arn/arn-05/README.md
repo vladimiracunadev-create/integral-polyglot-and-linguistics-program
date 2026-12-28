@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Mapudungun: proyecto de especialidad](010.md)
 - [011 — Mapudungun: edición y revisión](011.md)
 - [012 — Mapudungun: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ arn-04](../arn-04/README.md) · [🌐 Itinerario](../README.md) · [arn-06 ▶](../arn-06/README.md)
+<!-- nav:fin -->

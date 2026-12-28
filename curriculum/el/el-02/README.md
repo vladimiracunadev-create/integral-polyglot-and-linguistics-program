@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Griego moderno: conversaciones cotidianas](007.md)
 - [008 — Griego moderno: lectura y producción breve](008.md)
 - [009 — Griego moderno: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ el-01](../el-01/README.md) · [🌐 Itinerario](../README.md) · [el-03 ▶](../el-03/README.md)
+<!-- nav:fin -->

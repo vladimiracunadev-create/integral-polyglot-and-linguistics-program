@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Suajili: conversaciones cotidianas](007.md)
 - [008 — Suajili: lectura y producción breve](008.md)
 - [009 — Suajili: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ sw-01](../sw-01/README.md) · [🌐 Itinerario](../README.md) · [sw-03 ▶](../sw-03/README.md)
+<!-- nav:fin -->

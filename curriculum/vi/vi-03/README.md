@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Vietnamita: escritura funcional](008.md)
 - [009 — Vietnamita: variación regional](009.md)
 - [010 — Vietnamita: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ vi-02](../vi-02/README.md) · [🌐 Itinerario](../README.md) · [vi-04 ▶](../vi-04/README.md)
+<!-- nav:fin -->

@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Rapa Nui: variación sociocultural](009.md)
 - [010 — Rapa Nui: proyecto profesional](010.md)
 - [011 — Rapa Nui: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ rap-03](../rap-03/README.md) · [🌐 Itinerario](../README.md) · [rap-05 ▶](../rap-05/README.md)
+<!-- nav:fin -->

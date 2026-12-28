@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Coreano: investigación y corpus](008.md)
 - [009 — Coreano: portafolio de dominio](009.md)
 - [010 — Coreano: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ ko-05](../ko-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

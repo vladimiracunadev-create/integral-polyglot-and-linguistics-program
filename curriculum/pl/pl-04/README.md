@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Polaco: variación sociocultural](009.md)
 - [010 — Polaco: proyecto profesional](010.md)
 - [011 — Polaco: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ pl-03](../pl-03/README.md) · [🌐 Itinerario](../README.md) · [pl-05 ▶](../pl-05/README.md)
+<!-- nav:fin -->

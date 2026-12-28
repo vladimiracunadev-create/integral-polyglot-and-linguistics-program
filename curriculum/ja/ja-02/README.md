@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Japonés: conversaciones cotidianas](007.md)
 - [008 — Japonés: lectura y producción breve](008.md)
 - [009 — Japonés: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ ja-01](../ja-01/README.md) · [🌐 Itinerario](../README.md) · [ja-03 ▶](../ja-03/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Sueco: escritura funcional](008.md)
 - [009 — Sueco: variación regional](009.md)
 - [010 — Sueco: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ sv-02](../sv-02/README.md) · [🌐 Itinerario](../README.md) · [sv-04 ▶](../sv-04/README.md)
+<!-- nav:fin -->

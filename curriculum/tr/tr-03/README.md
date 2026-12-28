@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Turco: escritura funcional](008.md)
 - [009 — Turco: variación regional](009.md)
 - [010 — Turco: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ tr-02](../tr-02/README.md) · [🌐 Itinerario](../README.md) · [tr-04 ▶](../tr-04/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Viajes](008.md)
 - [009 — Traducción especializada](009.md)
 - [010 — Mantenimiento multilingüe](010.md)
+
+<!-- nav:inicio -->
+[◀ core-09](../core-09/README.md) · [📋 Índice](../../INDEX.md) · último bloque ▶
+<!-- nav:fin -->

@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Neerlandés: proyecto de especialidad](010.md)
 - [011 — Neerlandés: edición y revisión](011.md)
 - [012 — Neerlandés: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ nl-04](../nl-04/README.md) · [🌐 Itinerario](../README.md) · [nl-06 ▶](../nl-06/README.md)
+<!-- nav:fin -->

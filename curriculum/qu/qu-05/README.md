@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Quechua: proyecto de especialidad](010.md)
 - [011 — Quechua: edición y revisión](011.md)
 - [012 — Quechua: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ qu-04](../qu-04/README.md) · [🌐 Itinerario](../README.md) · [qu-06 ▶](../qu-06/README.md)
+<!-- nav:fin -->

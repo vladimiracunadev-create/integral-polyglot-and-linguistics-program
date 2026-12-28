@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Árabe estándar moderno: investigación y corpus](008.md)
 - [009 — Árabe estándar moderno: portafolio de dominio](009.md)
 - [010 — Árabe estándar moderno: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ ar-05](../ar-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

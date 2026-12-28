@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Catalán: proyecto de especialidad](010.md)
 - [011 — Catalán: edición y revisión](011.md)
 - [012 — Catalán: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ ca-04](../ca-04/README.md) · [🌐 Itinerario](../README.md) · [ca-06 ▶](../ca-06/README.md)
+<!-- nav:fin -->

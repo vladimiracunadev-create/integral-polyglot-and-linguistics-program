@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Hindi: interacciones de supervivencia](008.md)
 - [009 — Hindi: reconocimiento de grafemas y escritura guiada](009.md)
 - [010 — Hindi: entrada de texto y lectura progresiva](010.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [hi-02 ▶](../hi-02/README.md)
+<!-- nav:fin -->

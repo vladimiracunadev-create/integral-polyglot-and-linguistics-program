@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Neerlandés: conversaciones cotidianas](007.md)
 - [008 — Neerlandés: lectura y producción breve](008.md)
 - [009 — Neerlandés: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ nl-01](../nl-01/README.md) · [🌐 Itinerario](../README.md) · [nl-03 ▶](../nl-03/README.md)
+<!-- nav:fin -->

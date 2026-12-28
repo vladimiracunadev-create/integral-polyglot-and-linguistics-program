@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Alemán: escritura funcional](008.md)
 - [009 — Alemán: variación regional](009.md)
 - [010 — Alemán: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ de-02](../de-02/README.md) · [🌐 Itinerario](../README.md) · [de-04 ▶](../de-04/README.md)
+<!-- nav:fin -->

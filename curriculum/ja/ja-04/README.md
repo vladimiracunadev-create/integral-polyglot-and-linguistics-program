@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Japonés: variación sociocultural](009.md)
 - [010 — Japonés: proyecto profesional](010.md)
 - [011 — Japonés: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ ja-03](../ja-03/README.md) · [🌐 Itinerario](../README.md) · [ja-05 ▶](../ja-05/README.md)
+<!-- nav:fin -->

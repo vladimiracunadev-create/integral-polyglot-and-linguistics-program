@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Turco: proyecto de especialidad](010.md)
 - [011 — Turco: edición y revisión](011.md)
 - [012 — Turco: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ tr-04](../tr-04/README.md) · [🌐 Itinerario](../README.md) · [tr-06 ▶](../tr-06/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Mapudungun: escritura funcional](008.md)
 - [009 — Mapudungun: variación regional](009.md)
 - [010 — Mapudungun: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ arn-02](../arn-02/README.md) · [🌐 Itinerario](../README.md) · [arn-04 ▶](../arn-04/README.md)
+<!-- nav:fin -->

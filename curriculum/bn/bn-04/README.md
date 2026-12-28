@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Bengalí: variación sociocultural](009.md)
 - [010 — Bengalí: proyecto profesional](010.md)
 - [011 — Bengalí: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ bn-03](../bn-03/README.md) · [🌐 Itinerario](../README.md) · [bn-05 ▶](../bn-05/README.md)
+<!-- nav:fin -->

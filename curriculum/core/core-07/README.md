@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Política lingüística](008.md)
 - [009 — Variación social](009.md)
 - [010 — Documentación ética](010.md)
+
+<!-- nav:inicio -->
+[◀ core-06](../core-06/README.md) · [📋 Índice](../../INDEX.md) · [core-08 ▶](../core-08/README.md)
+<!-- nav:fin -->

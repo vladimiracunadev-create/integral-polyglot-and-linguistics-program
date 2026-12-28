@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Persa: variación sociocultural](009.md)
 - [010 — Persa: proyecto profesional](010.md)
 - [011 — Persa: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ fa-03](../fa-03/README.md) · [🌐 Itinerario](../README.md) · [fa-05 ▶](../fa-05/README.md)
+<!-- nav:fin -->

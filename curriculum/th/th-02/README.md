@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Tailandés: conversaciones cotidianas](007.md)
 - [008 — Tailandés: lectura y producción breve](008.md)
 - [009 — Tailandés: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ th-01](../th-01/README.md) · [🌐 Itinerario](../README.md) · [th-03 ▶](../th-03/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Suajili: escritura funcional](008.md)
 - [009 — Suajili: variación regional](009.md)
 - [010 — Suajili: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ sw-02](../sw-02/README.md) · [🌐 Itinerario](../README.md) · [sw-04 ▶](../sw-04/README.md)
+<!-- nav:fin -->

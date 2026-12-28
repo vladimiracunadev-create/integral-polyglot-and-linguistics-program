@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Ucraniano: proyecto de especialidad](010.md)
 - [011 — Ucraniano: edición y revisión](011.md)
 - [012 — Ucraniano: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ uk-04](../uk-04/README.md) · [🌐 Itinerario](../README.md) · [uk-06 ▶](../uk-06/README.md)
+<!-- nav:fin -->

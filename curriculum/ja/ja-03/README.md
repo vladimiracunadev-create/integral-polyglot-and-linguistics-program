@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Japonés: escritura funcional](008.md)
 - [009 — Japonés: variación regional](009.md)
 - [010 — Japonés: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ ja-02](../ja-02/README.md) · [🌐 Itinerario](../README.md) · [ja-04 ▶](../ja-04/README.md)
+<!-- nav:fin -->

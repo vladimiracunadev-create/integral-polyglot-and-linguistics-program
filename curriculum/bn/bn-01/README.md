@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Bengalí: interacciones de supervivencia](008.md)
 - [009 — Bengalí: reconocimiento de grafemas y escritura guiada](009.md)
 - [010 — Bengalí: entrada de texto y lectura progresiva](010.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [bn-02 ▶](../bn-02/README.md)
+<!-- nav:fin -->

@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Hindi: proyecto de especialidad](010.md)
 - [011 — Hindi: edición y revisión](011.md)
 - [012 — Hindi: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ hi-04](../hi-04/README.md) · [🌐 Itinerario](../README.md) · [hi-06 ▶](../hi-06/README.md)
+<!-- nav:fin -->

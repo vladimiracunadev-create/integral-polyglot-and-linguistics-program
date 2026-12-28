@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Sueco: proyecto de especialidad](010.md)
 - [011 — Sueco: edición y revisión](011.md)
 - [012 — Sueco: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ sv-04](../sv-04/README.md) · [🌐 Itinerario](../README.md) · [sv-06 ▶](../sv-06/README.md)
+<!-- nav:fin -->

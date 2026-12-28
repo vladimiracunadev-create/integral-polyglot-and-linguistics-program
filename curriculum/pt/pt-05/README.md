@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Portugués: proyecto de especialidad](010.md)
 - [011 — Portugués: edición y revisión](011.md)
 - [012 — Portugués: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ pt-04](../pt-04/README.md) · [🌐 Itinerario](../README.md) · [pt-06 ▶](../pt-06/README.md)
+<!-- nav:fin -->

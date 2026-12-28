@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Ucraniano: variación sociocultural](009.md)
 - [010 — Ucraniano: proyecto profesional](010.md)
 - [011 — Ucraniano: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ uk-03](../uk-03/README.md) · [🌐 Itinerario](../README.md) · [uk-05 ▶](../uk-05/README.md)
+<!-- nav:fin -->

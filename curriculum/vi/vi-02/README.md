@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Vietnamita: conversaciones cotidianas](007.md)
 - [008 — Vietnamita: lectura y producción breve](008.md)
 - [009 — Vietnamita: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ vi-01](../vi-01/README.md) · [🌐 Itinerario](../README.md) · [vi-03 ▶](../vi-03/README.md)
+<!-- nav:fin -->

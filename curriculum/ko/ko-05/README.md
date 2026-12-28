@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Coreano: proyecto de especialidad](010.md)
 - [011 — Coreano: edición y revisión](011.md)
 - [012 — Coreano: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ ko-04](../ko-04/README.md) · [🌐 Itinerario](../README.md) · [ko-06 ▶](../ko-06/README.md)
+<!-- nav:fin -->

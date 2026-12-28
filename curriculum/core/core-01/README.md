@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Autonomía y diagnóstico](007.md)
 - [008 — Estrategias poliglotas](008.md)
 - [009 — Aprendizaje en infancia, adultez y vejez](009.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [📋 Índice](../../INDEX.md) · [core-02 ▶](../core-02/README.md)
+<!-- nav:fin -->

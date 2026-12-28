@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Francés: proyecto de especialidad](010.md)
 - [011 — Francés: edición y revisión](011.md)
 - [012 — Francés: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ fr-04](../fr-04/README.md) · [🌐 Itinerario](../README.md) · [fr-06 ▶](../fr-06/README.md)
+<!-- nav:fin -->

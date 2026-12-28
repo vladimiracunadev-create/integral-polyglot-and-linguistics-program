@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Vietnamita: investigación y corpus](008.md)
 - [009 — Vietnamita: portafolio de dominio](009.md)
 - [010 — Vietnamita: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ vi-05](../vi-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

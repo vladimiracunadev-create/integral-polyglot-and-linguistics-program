@@ -12,3 +12,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [006 — Lengua de Señas Chilena: comprensión de mensajes](006.md)
 - [007 — Lengua de Señas Chilena: conversaciones cotidianas](007.md)
 - [008 — Lengua de Señas Chilena: repaso integrado](008.md)
+
+<!-- nav:inicio -->
+[◀ csg-01](../csg-01/README.md) · [🌐 Itinerario](../README.md) · [csg-03 ▶](../csg-03/README.md)
+<!-- nav:fin -->

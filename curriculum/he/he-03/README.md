@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Hebreo moderno: escritura funcional](008.md)
 - [009 — Hebreo moderno: variación regional](009.md)
 - [010 — Hebreo moderno: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ he-02](../he-02/README.md) · [🌐 Itinerario](../README.md) · [he-04 ▶](../he-04/README.md)
+<!-- nav:fin -->

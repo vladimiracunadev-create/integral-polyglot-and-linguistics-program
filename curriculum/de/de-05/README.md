@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Alemán: proyecto de especialidad](010.md)
 - [011 — Alemán: edición y revisión](011.md)
 - [012 — Alemán: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ de-04](../de-04/README.md) · [🌐 Itinerario](../README.md) · [de-06 ▶](../de-06/README.md)
+<!-- nav:fin -->

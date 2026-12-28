@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Turco: variación sociocultural](009.md)
 - [010 — Turco: proyecto profesional](010.md)
 - [011 — Turco: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ tr-03](../tr-03/README.md) · [🌐 Itinerario](../README.md) · [tr-05 ▶](../tr-05/README.md)
+<!-- nav:fin -->

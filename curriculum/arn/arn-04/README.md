@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Mapudungun: variación sociocultural](009.md)
 - [010 — Mapudungun: proyecto profesional](010.md)
 - [011 — Mapudungun: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ arn-03](../arn-03/README.md) · [🌐 Itinerario](../README.md) · [arn-05 ▶](../arn-05/README.md)
+<!-- nav:fin -->

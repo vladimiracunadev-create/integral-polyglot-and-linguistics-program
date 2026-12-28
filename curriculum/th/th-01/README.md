@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Tailandés: interacciones de supervivencia](008.md)
 - [009 — Tailandés: reconocimiento de grafemas y escritura guiada](009.md)
 - [010 — Tailandés: entrada de texto y lectura progresiva](010.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [th-02 ▶](../th-02/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Bengalí: investigación y corpus](008.md)
 - [009 — Bengalí: portafolio de dominio](009.md)
 - [010 — Bengalí: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ bn-05](../bn-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

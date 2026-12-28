@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Mandarín: escritura funcional](008.md)
 - [009 — Mandarín: variación regional](009.md)
 - [010 — Mandarín: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ zh-02](../zh-02/README.md) · [🌐 Itinerario](../README.md) · [zh-04 ▶](../zh-04/README.md)
+<!-- nav:fin -->

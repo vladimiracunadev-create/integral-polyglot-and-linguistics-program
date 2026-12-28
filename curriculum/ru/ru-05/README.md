@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Ruso: proyecto de especialidad](010.md)
 - [011 — Ruso: edición y revisión](011.md)
 - [012 — Ruso: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ ru-04](../ru-04/README.md) · [🌐 Itinerario](../README.md) · [ru-06 ▶](../ru-06/README.md)
+<!-- nav:fin -->

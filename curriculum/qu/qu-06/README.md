@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Quechua: investigación y corpus](008.md)
 - [009 — Quechua: portafolio de dominio](009.md)
 - [010 — Quechua: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ qu-05](../qu-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

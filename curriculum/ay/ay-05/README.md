@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Aimara: proyecto de especialidad](010.md)
 - [011 — Aimara: edición y revisión](011.md)
 - [012 — Aimara: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ ay-04](../ay-04/README.md) · [🌐 Itinerario](../README.md) · [ay-06 ▶](../ay-06/README.md)
+<!-- nav:fin -->

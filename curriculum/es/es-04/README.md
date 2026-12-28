@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Español: variación sociocultural](009.md)
 - [010 — Español: proyecto profesional](010.md)
 - [011 — Español: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ es-03](../es-03/README.md) · [🌐 Itinerario](../README.md) · [es-05 ▶](../es-05/README.md)
+<!-- nav:fin -->

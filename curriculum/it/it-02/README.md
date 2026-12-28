@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Italiano: conversaciones cotidianas](007.md)
 - [008 — Italiano: lectura y producción breve](008.md)
 - [009 — Italiano: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ it-01](../it-01/README.md) · [🌐 Itinerario](../README.md) · [it-03 ▶](../it-03/README.md)
+<!-- nav:fin -->

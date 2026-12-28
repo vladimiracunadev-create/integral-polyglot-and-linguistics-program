@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Ucraniano: escritura funcional](008.md)
 - [009 — Ucraniano: variación regional](009.md)
 - [010 — Ucraniano: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ uk-02](../uk-02/README.md) · [🌐 Itinerario](../README.md) · [uk-04 ▶](../uk-04/README.md)
+<!-- nav:fin -->

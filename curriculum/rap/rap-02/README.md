@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Rapa Nui: conversaciones cotidianas](007.md)
 - [008 — Rapa Nui: lectura y producción breve](008.md)
 - [009 — Rapa Nui: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ rap-01](../rap-01/README.md) · [🌐 Itinerario](../README.md) · [rap-03 ▶](../rap-03/README.md)
+<!-- nav:fin -->

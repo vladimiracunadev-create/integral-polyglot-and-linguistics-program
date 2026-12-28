@@ -12,3 +12,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [006 — Español: preguntas básicas](006.md)
 - [007 — Español: negación y afirmación](007.md)
 - [008 — Español: interacciones de supervivencia](008.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [es-02 ▶](../es-02/README.md)
+<!-- nav:fin -->

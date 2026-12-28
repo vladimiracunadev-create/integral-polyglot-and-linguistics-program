@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Rapa Nui: proyecto de especialidad](010.md)
 - [011 — Rapa Nui: edición y revisión](011.md)
 - [012 — Rapa Nui: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ rap-04](../rap-04/README.md) · [🌐 Itinerario](../README.md) · [rap-06 ▶](../rap-06/README.md)
+<!-- nav:fin -->

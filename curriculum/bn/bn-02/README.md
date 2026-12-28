@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Bengalí: conversaciones cotidianas](007.md)
 - [008 — Bengalí: lectura y producción breve](008.md)
 - [009 — Bengalí: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ bn-01](../bn-01/README.md) · [🌐 Itinerario](../README.md) · [bn-03 ▶](../bn-03/README.md)
+<!-- nav:fin -->

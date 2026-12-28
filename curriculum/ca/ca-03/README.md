@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Catalán: escritura funcional](008.md)
 - [009 — Catalán: variación regional](009.md)
 - [010 — Catalán: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ ca-02](../ca-02/README.md) · [🌐 Itinerario](../README.md) · [ca-04 ▶](../ca-04/README.md)
+<!-- nav:fin -->

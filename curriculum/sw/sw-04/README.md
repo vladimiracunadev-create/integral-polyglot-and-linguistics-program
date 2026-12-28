@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Suajili: variación sociocultural](009.md)
 - [010 — Suajili: proyecto profesional](010.md)
 - [011 — Suajili: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ sw-03](../sw-03/README.md) · [🌐 Itinerario](../README.md) · [sw-05 ▶](../sw-05/README.md)
+<!-- nav:fin -->

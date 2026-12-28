@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Griego moderno: proyecto de especialidad](010.md)
 - [011 — Griego moderno: edición y revisión](011.md)
 - [012 — Griego moderno: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ el-04](../el-04/README.md) · [🌐 Itinerario](../README.md) · [el-06 ▶](../el-06/README.md)
+<!-- nav:fin -->

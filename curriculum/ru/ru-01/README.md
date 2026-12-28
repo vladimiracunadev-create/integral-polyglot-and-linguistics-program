@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Ruso: interacciones de supervivencia](008.md)
 - [009 — Ruso: reconocimiento de grafemas y escritura guiada](009.md)
 - [010 — Ruso: entrada de texto y lectura progresiva](010.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [ru-02 ▶](../ru-02/README.md)
+<!-- nav:fin -->

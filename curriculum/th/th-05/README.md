@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Tailandés: proyecto de especialidad](010.md)
 - [011 — Tailandés: edición y revisión](011.md)
 - [012 — Tailandés: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ th-04](../th-04/README.md) · [🌐 Itinerario](../README.md) · [th-06 ▶](../th-06/README.md)
+<!-- nav:fin -->

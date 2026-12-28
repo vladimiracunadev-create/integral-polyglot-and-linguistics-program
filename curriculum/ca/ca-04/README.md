@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Catalán: variación sociocultural](009.md)
 - [010 — Catalán: proyecto profesional](010.md)
 - [011 — Catalán: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ ca-03](../ca-03/README.md) · [🌐 Itinerario](../README.md) · [ca-05 ▶](../ca-05/README.md)
+<!-- nav:fin -->

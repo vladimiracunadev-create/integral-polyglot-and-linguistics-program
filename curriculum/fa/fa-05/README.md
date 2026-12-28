@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Persa: proyecto de especialidad](010.md)
 - [011 — Persa: edición y revisión](011.md)
 - [012 — Persa: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ fa-04](../fa-04/README.md) · [🌐 Itinerario](../README.md) · [fa-06 ▶](../fa-06/README.md)
+<!-- nav:fin -->

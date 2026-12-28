@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Árabe estándar moderno: interacciones de supervivencia](008.md)
 - [009 — Árabe estándar moderno: reconocimiento de grafemas y escritura guiada](009.md)
 - [010 — Árabe estándar moderno: entrada de texto y lectura progresiva](010.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [ar-02 ▶](../ar-02/README.md)
+<!-- nav:fin -->

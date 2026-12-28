@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Árabe estándar moderno: proyecto de especialidad](010.md)
 - [011 — Árabe estándar moderno: edición y revisión](011.md)
 - [012 — Árabe estándar moderno: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ ar-04](../ar-04/README.md) · [🌐 Itinerario](../README.md) · [ar-06 ▶](../ar-06/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Persa: escritura funcional](008.md)
 - [009 — Persa: variación regional](009.md)
 - [010 — Persa: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ fa-02](../fa-02/README.md) · [🌐 Itinerario](../README.md) · [fa-04 ▶](../fa-04/README.md)
+<!-- nav:fin -->

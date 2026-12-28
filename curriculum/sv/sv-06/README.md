@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Sueco: investigación y corpus](008.md)
 - [009 — Sueco: portafolio de dominio](009.md)
 - [010 — Sueco: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ sv-05](../sv-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

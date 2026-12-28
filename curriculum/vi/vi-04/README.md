@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Vietnamita: variación sociocultural](009.md)
 - [010 — Vietnamita: proyecto profesional](010.md)
 - [011 — Vietnamita: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ vi-03](../vi-03/README.md) · [🌐 Itinerario](../README.md) · [vi-05 ▶](../vi-05/README.md)
+<!-- nav:fin -->

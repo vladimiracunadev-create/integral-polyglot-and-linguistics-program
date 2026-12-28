@@ -17,3 +17,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [011 — Latín: edición y revisión](011.md)
 - [012 — Latín: evaluación auténtica](012.md)
 - [013 — Latín: lectura filológica y edición crítica](013.md)
+
+<!-- nav:inicio -->
+[◀ la-04](../la-04/README.md) · [🌐 Itinerario](../README.md) · [la-06 ▶](../la-06/README.md)
+<!-- nav:fin -->

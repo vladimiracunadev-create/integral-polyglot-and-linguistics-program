@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Indonesio: variación sociocultural](009.md)
 - [010 — Indonesio: proyecto profesional](010.md)
 - [011 — Indonesio: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ id-03](../id-03/README.md) · [🌐 Itinerario](../README.md) · [id-05 ▶](../id-05/README.md)
+<!-- nav:fin -->

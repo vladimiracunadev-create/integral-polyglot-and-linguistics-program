@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Japonés: investigación y corpus](008.md)
 - [009 — Japonés: portafolio de dominio](009.md)
 - [010 — Japonés: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ ja-05](../ja-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

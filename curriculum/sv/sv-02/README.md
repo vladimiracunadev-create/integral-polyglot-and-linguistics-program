@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Sueco: conversaciones cotidianas](007.md)
 - [008 — Sueco: lectura y producción breve](008.md)
 - [009 — Sueco: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ sv-01](../sv-01/README.md) · [🌐 Itinerario](../README.md) · [sv-03 ▶](../sv-03/README.md)
+<!-- nav:fin -->

@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Aimara: variación sociocultural](009.md)
 - [010 — Aimara: proyecto profesional](010.md)
 - [011 — Aimara: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ ay-03](../ay-03/README.md) · [🌐 Itinerario](../README.md) · [ay-05 ▶](../ay-05/README.md)
+<!-- nav:fin -->

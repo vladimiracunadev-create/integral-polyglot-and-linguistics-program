@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Indonesio: escritura funcional](008.md)
 - [009 — Indonesio: variación regional](009.md)
 - [010 — Indonesio: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ id-02](../id-02/README.md) · [🌐 Itinerario](../README.md) · [id-04 ▶](../id-04/README.md)
+<!-- nav:fin -->

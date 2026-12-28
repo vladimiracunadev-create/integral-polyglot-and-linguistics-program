@@ -12,3 +12,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [006 — Sueco: preguntas básicas](006.md)
 - [007 — Sueco: negación y afirmación](007.md)
 - [008 — Sueco: interacciones de supervivencia](008.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [sv-02 ▶](../sv-02/README.md)
+<!-- nav:fin -->

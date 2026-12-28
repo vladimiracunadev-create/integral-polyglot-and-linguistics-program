@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Hindi: escritura funcional](008.md)
 - [009 — Hindi: variación regional](009.md)
 - [010 — Hindi: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ hi-02](../hi-02/README.md) · [🌐 Itinerario](../README.md) · [hi-04 ▶](../hi-04/README.md)
+<!-- nav:fin -->

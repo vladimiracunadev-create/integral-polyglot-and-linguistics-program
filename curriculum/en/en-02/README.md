@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Inglés: conversaciones cotidianas](007.md)
 - [008 — Inglés: lectura y producción breve](008.md)
 - [009 — Inglés: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ en-01](../en-01/README.md) · [🌐 Itinerario](../README.md) · [en-03 ▶](../en-03/README.md)
+<!-- nav:fin -->

@@ -12,3 +12,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [006 — Suajili: preguntas básicas](006.md)
 - [007 — Suajili: negación y afirmación](007.md)
 - [008 — Suajili: interacciones de supervivencia](008.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [sw-02 ▶](../sw-02/README.md)
+<!-- nav:fin -->

@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Catalán: conversaciones cotidianas](007.md)
 - [008 — Catalán: lectura y producción breve](008.md)
 - [009 — Catalán: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ ca-01](../ca-01/README.md) · [🌐 Itinerario](../README.md) · [ca-03 ▶](../ca-03/README.md)
+<!-- nav:fin -->

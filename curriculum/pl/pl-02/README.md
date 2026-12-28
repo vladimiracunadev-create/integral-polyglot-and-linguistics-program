@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Polaco: conversaciones cotidianas](007.md)
 - [008 — Polaco: lectura y producción breve](008.md)
 - [009 — Polaco: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ pl-01](../pl-01/README.md) · [🌐 Itinerario](../README.md) · [pl-03 ▶](../pl-03/README.md)
+<!-- nav:fin -->

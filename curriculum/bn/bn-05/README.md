@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Bengalí: proyecto de especialidad](010.md)
 - [011 — Bengalí: edición y revisión](011.md)
 - [012 — Bengalí: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ bn-04](../bn-04/README.md) · [🌐 Itinerario](../README.md) · [bn-06 ▶](../bn-06/README.md)
+<!-- nav:fin -->

@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Francés: variación sociocultural](009.md)
 - [010 — Francés: proyecto profesional](010.md)
 - [011 — Francés: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ fr-03](../fr-03/README.md) · [🌐 Itinerario](../README.md) · [fr-05 ▶](../fr-05/README.md)
+<!-- nav:fin -->

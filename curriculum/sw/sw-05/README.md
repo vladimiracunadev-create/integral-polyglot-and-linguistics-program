@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Suajili: proyecto de especialidad](010.md)
 - [011 — Suajili: edición y revisión](011.md)
 - [012 — Suajili: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ sw-04](../sw-04/README.md) · [🌐 Itinerario](../README.md) · [sw-06 ▶](../sw-06/README.md)
+<!-- nav:fin -->

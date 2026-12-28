@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Griego moderno: variación sociocultural](009.md)
 - [010 — Griego moderno: proyecto profesional](010.md)
 - [011 — Griego moderno: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ el-03](../el-03/README.md) · [🌐 Itinerario](../README.md) · [el-05 ▶](../el-05/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Evaluación de traducción automática](008.md)
 - [009 — Recursos offline](009.md)
 - [010 — Privacidad, consentimiento y licencias](010.md)
+
+<!-- nav:inicio -->
+[◀ core-08](../core-08/README.md) · [📋 Índice](../../INDEX.md) · [core-10 ▶](../core-10/README.md)
+<!-- nav:fin -->

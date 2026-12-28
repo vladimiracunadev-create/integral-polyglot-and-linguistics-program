@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Portugués: conversaciones cotidianas](007.md)
 - [008 — Portugués: lectura y producción breve](008.md)
 - [009 — Portugués: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ pt-01](../pt-01/README.md) · [🌐 Itinerario](../README.md) · [pt-03 ▶](../pt-03/README.md)
+<!-- nav:fin -->

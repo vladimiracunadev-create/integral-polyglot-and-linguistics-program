@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Portugués: variación sociocultural](009.md)
 - [010 — Portugués: proyecto profesional](010.md)
 - [011 — Portugués: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ pt-03](../pt-03/README.md) · [🌐 Itinerario](../README.md) · [pt-05 ▶](../pt-05/README.md)
+<!-- nav:fin -->

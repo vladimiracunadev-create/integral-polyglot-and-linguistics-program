@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Coreano: escritura funcional](008.md)
 - [009 — Coreano: variación regional](009.md)
 - [010 — Coreano: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ ko-02](../ko-02/README.md) · [🌐 Itinerario](../README.md) · [ko-04 ▶](../ko-04/README.md)
+<!-- nav:fin -->

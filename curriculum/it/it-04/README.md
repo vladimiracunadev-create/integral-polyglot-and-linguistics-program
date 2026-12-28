@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Italiano: variación sociocultural](009.md)
 - [010 — Italiano: proyecto profesional](010.md)
 - [011 — Italiano: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ it-03](../it-03/README.md) · [🌐 Itinerario](../README.md) · [it-05 ▶](../it-05/README.md)
+<!-- nav:fin -->

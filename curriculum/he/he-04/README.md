@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Hebreo moderno: variación sociocultural](009.md)
 - [010 — Hebreo moderno: proyecto profesional](010.md)
 - [011 — Hebreo moderno: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ he-03](../he-03/README.md) · [🌐 Itinerario](../README.md) · [he-05 ▶](../he-05/README.md)
+<!-- nav:fin -->

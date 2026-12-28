@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Mandarín: interacciones de supervivencia](008.md)
 - [009 — Mandarín: reconocimiento de grafemas y escritura guiada](009.md)
 - [010 — Mandarín: entrada de texto y lectura progresiva](010.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [zh-02 ▶](../zh-02/README.md)
+<!-- nav:fin -->

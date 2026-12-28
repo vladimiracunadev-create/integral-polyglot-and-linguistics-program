@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Persa: conversaciones cotidianas](007.md)
 - [008 — Persa: lectura y producción breve](008.md)
 - [009 — Persa: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ fa-01](../fa-01/README.md) · [🌐 Itinerario](../README.md) · [fa-03 ▶](../fa-03/README.md)
+<!-- nav:fin -->

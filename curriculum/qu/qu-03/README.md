@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Quechua: escritura funcional](008.md)
 - [009 — Quechua: variación regional](009.md)
 - [010 — Quechua: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ qu-02](../qu-02/README.md) · [🌐 Itinerario](../README.md) · [qu-04 ▶](../qu-04/README.md)
+<!-- nav:fin -->

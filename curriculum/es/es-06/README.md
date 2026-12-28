@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Español: investigación y corpus](008.md)
 - [009 — Español: portafolio de dominio](009.md)
 - [010 — Español: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ es-05](../es-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

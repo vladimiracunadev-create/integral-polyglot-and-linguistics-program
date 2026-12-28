@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Alemán: variación sociocultural](009.md)
 - [010 — Alemán: proyecto profesional](010.md)
 - [011 — Alemán: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ de-03](../de-03/README.md) · [🌐 Itinerario](../README.md) · [de-05 ▶](../de-05/README.md)
+<!-- nav:fin -->

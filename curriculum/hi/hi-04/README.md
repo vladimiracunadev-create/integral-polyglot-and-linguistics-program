@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Hindi: variación sociocultural](009.md)
 - [010 — Hindi: proyecto profesional](010.md)
 - [011 — Hindi: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ hi-03](../hi-03/README.md) · [🌐 Itinerario](../README.md) · [hi-05 ▶](../hi-05/README.md)
+<!-- nav:fin -->

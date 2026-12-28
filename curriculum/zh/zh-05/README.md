@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Mandarín: proyecto de especialidad](010.md)
 - [011 — Mandarín: edición y revisión](011.md)
 - [012 — Mandarín: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ zh-04](../zh-04/README.md) · [🌐 Itinerario](../README.md) · [zh-06 ▶](../zh-06/README.md)
+<!-- nav:fin -->

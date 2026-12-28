@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Polaco: escritura funcional](008.md)
 - [009 — Polaco: variación regional](009.md)
 - [010 — Polaco: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ pl-02](../pl-02/README.md) · [🌐 Itinerario](../README.md) · [pl-04 ▶](../pl-04/README.md)
+<!-- nav:fin -->

@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Japonés: interacciones de supervivencia](008.md)
 - [009 — Japonés: reconocimiento de grafemas y escritura guiada](009.md)
 - [010 — Japonés: entrada de texto y lectura progresiva](010.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [ja-02 ▶](../ja-02/README.md)
+<!-- nav:fin -->

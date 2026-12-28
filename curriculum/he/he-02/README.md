@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Hebreo moderno: conversaciones cotidianas](007.md)
 - [008 — Hebreo moderno: lectura y producción breve](008.md)
 - [009 — Hebreo moderno: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ he-01](../he-01/README.md) · [🌐 Itinerario](../README.md) · [he-03 ▶](../he-03/README.md)
+<!-- nav:fin -->

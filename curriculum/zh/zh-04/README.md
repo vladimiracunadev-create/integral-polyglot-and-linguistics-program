@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Mandarín: variación sociocultural](009.md)
 - [010 — Mandarín: proyecto profesional](010.md)
 - [011 — Mandarín: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ zh-03](../zh-03/README.md) · [🌐 Itinerario](../README.md) · [zh-05 ▶](../zh-05/README.md)
+<!-- nav:fin -->

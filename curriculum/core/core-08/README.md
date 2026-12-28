@@ -18,3 +18,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [012 — Accesibilidad comunicativa](012.md)
 - [013 — Ética de IA lingüística](013.md)
 - [014 — Investigación reproducible](014.md)
+
+<!-- nav:inicio -->
+[◀ core-07](../core-07/README.md) · [📋 Índice](../../INDEX.md) · [core-09 ▶](../core-09/README.md)
+<!-- nav:fin -->

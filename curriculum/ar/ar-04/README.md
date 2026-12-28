@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Árabe estándar moderno: variación sociocultural](009.md)
 - [010 — Árabe estándar moderno: proyecto profesional](010.md)
 - [011 — Árabe estándar moderno: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ ar-03](../ar-03/README.md) · [🌐 Itinerario](../README.md) · [ar-05 ▶](../ar-05/README.md)
+<!-- nav:fin -->

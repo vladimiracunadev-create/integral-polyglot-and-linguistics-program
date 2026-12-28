@@ -15,3 +15,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [009 — Quechua: variación sociocultural](009.md)
 - [010 — Quechua: proyecto profesional](010.md)
 - [011 — Quechua: evaluación integrada](011.md)
+
+<!-- nav:inicio -->
+[◀ qu-03](../qu-03/README.md) · [🌐 Itinerario](../README.md) · [qu-05 ▶](../qu-05/README.md)
+<!-- nav:fin -->

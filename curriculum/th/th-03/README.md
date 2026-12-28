@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Tailandés: escritura funcional](008.md)
 - [009 — Tailandés: variación regional](009.md)
 - [010 — Tailandés: proyecto de interacción](010.md)
+
+<!-- nav:inicio -->
+[◀ th-02](../th-02/README.md) · [🌐 Itinerario](../README.md) · [th-04 ▶](../th-04/README.md)
+<!-- nav:fin -->

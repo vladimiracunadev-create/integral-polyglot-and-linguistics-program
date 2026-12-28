@@ -13,3 +13,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [007 — Quechua: conversaciones cotidianas](007.md)
 - [008 — Quechua: lectura y producción breve](008.md)
 - [009 — Quechua: repaso integrado](009.md)
+
+<!-- nav:inicio -->
+[◀ qu-01](../qu-01/README.md) · [🌐 Itinerario](../README.md) · [qu-03 ▶](../qu-03/README.md)
+<!-- nav:fin -->

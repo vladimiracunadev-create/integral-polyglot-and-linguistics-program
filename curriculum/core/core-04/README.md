@@ -12,3 +12,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [006 — Idiomas y expresiones](006.md)
 - [007 — Diccionarios y corpus](007.md)
 - [008 — Terminología especializada](008.md)
+
+<!-- nav:inicio -->
+[◀ core-03](../core-03/README.md) · [📋 Índice](../../INDEX.md) · [core-05 ▶](../core-05/README.md)
+<!-- nav:fin -->

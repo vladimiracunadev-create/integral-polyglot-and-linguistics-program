@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Lengua de Señas Chilena: interacciones de supervivencia](008.md)
 - [009 — Lengua de Señas Chilena: espacio signante y rasgos no manuales](009.md)
 - [010 — Lengua de Señas Chilena: comprensión de video signado](010.md)
+
+<!-- nav:inicio -->
+◀ primer bloque · [🌐 Itinerario](../README.md) · [csg-02 ▶](../csg-02/README.md)
+<!-- nav:fin -->

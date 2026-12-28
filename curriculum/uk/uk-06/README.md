@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Ucraniano: investigación y corpus](008.md)
 - [009 — Ucraniano: portafolio de dominio](009.md)
 - [010 — Ucraniano: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ uk-05](../uk-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->

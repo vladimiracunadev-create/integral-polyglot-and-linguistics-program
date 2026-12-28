@@ -16,3 +16,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [010 — Vietnamita: proyecto de especialidad](010.md)
 - [011 — Vietnamita: edición y revisión](011.md)
 - [012 — Vietnamita: evaluación auténtica](012.md)
+
+<!-- nav:inicio -->
+[◀ vi-04](../vi-04/README.md) · [🌐 Itinerario](../README.md) · [vi-06 ▶](../vi-06/README.md)
+<!-- nav:fin -->

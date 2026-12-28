@@ -14,3 +14,7 @@ Estado: planificación preliminar; adaptar a la lengua y validar con fuentes.
 - [008 — Rumano: investigación y corpus](008.md)
 - [009 — Rumano: portafolio de dominio](009.md)
 - [010 — Rumano: plan de mantenimiento](010.md)
+
+<!-- nav:inicio -->
+[◀ ro-05](../ro-05/README.md) · [🌐 Itinerario](../README.md) · último bloque ▶
+<!-- nav:fin -->
