@@ -139,7 +139,7 @@ def badges(frm):
      f"[![versión](https://img.shields.io/badge/versión-{VERSION}-e67e22?style=flat-square)]({p('CHANGELOG.md')})",
      f"[![clases](https://img.shields.io/badge/clases%20planificadas-{N_ROWS}-1d4ed8?style=flat-square)]({p('curriculum/INDEX.md')})",
      f"[![desarrolladas](https://img.shields.io/badge/desarrolladas-0-b91c1c?style=flat-square)]({p('docs/ESTADOS.md')})",
-     f"[![contenido](https://img.shields.io/badge/contenido-CC%20BY--SA%204.0-3fb950?style=flat-square)]({p('LICENSE')})"])
+     f"[![contenido](https://img.shields.io/badge/contenido-CC%20BY--SA%204.0-3fb950?style=flat-square)]({p('LICENSE-CONTENT.md')}) [![código](https://img.shields.io/badge/código-MIT-0f766e?style=flat-square)]({p('LICENSE')})"])
 def navbar(frm):
     p = lambda x: rel(frm, x)
     return (f"[🏠 Inicio]({p('README.md')}) · [👋 Empieza aquí]({p('docs/EMPIEZA-AQUI.md')}) · [⚙️ Cómo funciona]({p('docs/COMO-FUNCIONA.md')}) · [📋 Clases]({p('curriculum/INDEX.md')}) · "
@@ -150,7 +150,7 @@ def header(frm, title, img=None):
     return s
 def footer(frm):
     return (f"\n---\n\n<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. "
-            f"[Seguridad y límites]({rel(frm,'docs/SEGURIDAD-Y-LIMITES.md')}) · [Política de fuentes]({rel(frm,'docs/FUENTES.md')}) · [Estados]({rel(frm,'docs/ESTADOS.md')}) · [Ética y comunidades]({rel(frm,'docs/ETICA-Y-COMUNIDADES.md')}) · [Licencia]({rel(frm,'LICENSE')})</sub>\n")
+            f"[Seguridad y límites]({rel(frm,'docs/SEGURIDAD-Y-LIMITES.md')}) · [Política de fuentes]({rel(frm,'docs/FUENTES.md')}) · [Estados]({rel(frm,'docs/ESTADOS.md')}) · [Ética y comunidades]({rel(frm,'docs/ETICA-Y-COMUNIDADES.md')}) · [Licencias]({rel(frm,'LICENSING_AUDIT.md')})</sub>\n")
 def banner(slug, title, sub):
     b = f"<rect x='0' y='0' width='10' height='140' rx='4' fill='#38bdf8'/>" + t(40, 62, title, 30, weight=700, anchor='start') + t(40, 96, sub, 16, '#bae6fd', anchor='start')
     b += t(40, 124, f'Programa Integral de Poliglotismo y Lingüística · v{VERSION}', 13, '#94a3b8', anchor='start')
@@ -311,7 +311,7 @@ Las cifras de esta página salen del catálogo; no se editan a mano.
 
 ## 📄 Licencia
 
-Contenido bajo [CC BY-SA 4.0](LICENSE) (provisional; ver [Auditoría de licencias](LICENSING_AUDIT.md)). Materiales de terceros, textos de comunidades y audios futuros conservan su licencia, consentimiento y autoridad comunitaria. [Datos](DATA_LICENSES.md) · [Recursos gráficos](ASSET_LICENSES.md) · [Terceros](THIRD_PARTY_NOTICES.md) · [Marcas](TRADEMARKS.md)
+**Código** (`scripts/`, `tests/`, visor) bajo [MIT](LICENSE). **Contenido** (catálogo, currículo, documentación y diagramas) bajo [CC BY-SA 4.0](LICENSE-CONTENT.md). Ver la [auditoría de licencias](LICENSING_AUDIT.md). Materiales de terceros, textos de comunidades y audios futuros conservan su licencia, consentimiento y autoridad comunitaria. [Datos](DATA_LICENSES.md) · [Recursos gráficos](ASSET_LICENSES.md) · [Terceros](THIRD_PARTY_NOTICES.md) · [Marcas](TRADEMARKS.md)
 
 ---
 
@@ -641,7 +641,7 @@ Esta tabla declara **qué existe y qué no**. Ninguna herramienta marcada ❌ es
 | 3 | Cantidad de clases por bloque | {n(N_ROWS)} fichas ({N_CORE_ROWS} núcleo, {n(N_LANG_ROWS)} lenguas) | Pendiente |
 | 4 | Estándar pedagógico | 5.000 palabras por clase y guía, ≥ 5 ejercicios resueltos, audio con transcripción | Pendiente |
 | 5 | Rutas | [10 rutas](RUTAS.md) | Pendiente |
-| 6 | Licencias | Hoy CC BY-SA 4.0 para todo (provisional). El prompt propone MIT para código y licencia educativa para contenido | Pendiente |
+| 6 | Licencias | MIT para el código y CC BY-SA 4.0 para el contenido ([decisión D-002](DECISIONES.md)) | ✅ Decidida por el propietario |
 | 7 | Ampliación del alcance | [{N_ATLAS_LANG} lenguas solo en atlas](ATLAS.md), los 32 roles del prompt y bloques faltantes ([cotejo](ALCANCE-AMPLIADO.md)) | Pendiente |
 | 8 | Lote piloto | Propuesta: `core-01` (9 clases) y un itinerario completo a decidir | Pendiente |
 
@@ -795,7 +795,7 @@ Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es
      ('35', 'Fuentes científicas', 'Pendiente', 'Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras. Glottolog, WALS, UD, Stanza y spaCy figuran como [candidatas](FUENTES.md), sin consultar.'),
      ('36', 'Integración con otros programas', 'Pendiente', 'Sin referencias a otros programas; se enlazará solo tras verificarlos.'),
      ('37', 'Validaciones (23 comprobaciones)', 'Parcial', 'Hay 16 pruebas unitarias en `tests/` y el validador comprueba IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad.'),
-     ('38', 'Licencias', 'Divergencia', 'El repositorio usa CC BY-SA 4.0 para todo, elegida provisionalmente. El prompt propone MIT para código y licencia educativa para contenido, por decisión del propietario. Ver [Aprobación](APROBACION.md).'),
+     ('38', 'Licencias', 'Cubierto', 'MIT para el código y CC BY-SA 4.0 para el contenido, según decisión del propietario ([Decisiones](DECISIONES.md), [auditoría](../LICENSING_AUDIT.md)). Los recursos de terceros conservan su licencia.'),
      ('39', 'Metodología de implementación', 'Divergencia', 'El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**; esa instrucción prevalece.'),
      ('40', 'Versionado y registros', 'Cubierto', 'Existen `VERSION`, [CHANGELOG](../CHANGELOG.md), [ROADMAP](../ROADMAP.md), [STATUS](../STATUS.md) y [DECISIONES](DECISIONES.md).'),
     ]
@@ -827,7 +827,7 @@ Los bloques nuevos están propuestos en [Propuesta de bloques](PROPUESTA-BLOQUES
 | ID | Fecha | Decisión | Origen | Estado |
 |---|---|---|---|---|
 | D-001 | 2026-12-28 | Repositorio público en GitHub, con `main` validado por CI | Propietario | Aplicada |
-| D-002 | 2026-12-28 | Licencia CC BY-SA 4.0 para todo el repositorio | Asistente (provisional) | **Por confirmar** |
+| D-002 | 2026-12-28 | Licencias: **MIT** para el código y **CC BY-SA 4.0** para el contenido (sustituye a la CC BY-SA provisional para todo) | Propietario | Aplicada |
 | D-003 | 2026-12-28 | Publicación del visor con GitHub Pages | Propietario | Aplicada |
 | D-004 | 2026-12-28 | No desarrollar clases hasta aprobar el programa | Propietario | Vigente |
 | D-005 | 2026-12-28 | El prompt maestro ampliado reemplaza al resumido; el anterior queda en `docs/historico/` | Propietario | Aplicada |
@@ -925,7 +925,7 @@ Lenguas adicionales: [Atlas](ATLAS.md). Roles y certificaciones: [Roles](ROLES.m
 | `tests/` | Pruebas unitarias del catálogo | No |
 | `index.html` | Visor offline | Sí |
 | `.github/workflows/` | CI: regenerar, comprobar sincronía, validar y probar | No |
-| Raíz | README, STATUS, ROADMAP, CHANGELOG, CONTRIBUTING, PROMPT-MAESTRO, LICENSE, VERSION | Parcial |
+| Raíz | README, STATUS, ROADMAP, CHANGELOG, CONTRIBUTING, PROMPT-MAESTRO, LICENSE (MIT), LICENSE-CONTENT.md (CC BY-SA 4.0), VERSION | Parcial |
 
 ## Flujo de datos
 
@@ -1294,7 +1294,7 @@ repository-code: "https://github.com/{REPO}"
     doc('DATA_LICENSES.md', 'Licencias de datos', f"""
 | Datos | Origen | Licencia | Estado |
 |---|---|---|---|
-| `catalog/` (bloques, clases, lenguas, atlas, roles, certificaciones) | Elaboración propia | [CC BY-SA 4.0](LICENSE) | Provisional ([decisión D-002](docs/DECISIONES.md)) |
+| `catalog/` (bloques, clases, lenguas, atlas, roles, certificaciones) | Elaboración propia | [CC BY-SA 4.0](LICENSE-CONTENT.md) | Decidida ([D-002](docs/DECISIONES.md)) |
 | Nombres de lenguas del atlas | Los registra el prompt maestro; son nombres, sin datos de terceros | CC BY-SA 4.0 | Solo nombres |
 | Corpus, diccionarios, listas de frecuencia, audio | **No incluidos** | — | — |
 
@@ -1305,7 +1305,7 @@ Registrar procedencia, licencia, autoría, idioma, variedad, fecha, revisión, r
     doc('ASSET_LICENSES.md', 'Licencias de recursos gráficos', """
 | Recurso | Origen | Licencia |
 |---|---|---|
-| SVG de `assets/` y `assets/docs/` | Generados por `scripts/build_docs.py` | [CC BY-SA 4.0](LICENSE) |
+| SVG de `assets/` y `assets/docs/` | Generados por `scripts/build_docs.py` | [CC BY-SA 4.0](LICENSE-CONTENT.md) |
 | Emojis | Los dibuja el sistema de quien lee | No se distribuyen |
 | Insignias | Servidas por shields.io y GitHub | Condiciones de esos servicios |
 | Audio, video, fuentes, fotografías | **No incluidos** | — |
@@ -1323,12 +1323,12 @@ Los nombres de exámenes, certificaciones, marcos, instituciones y productos que
     doc('LICENSING_AUDIT.md', 'Auditoría de licencias', """
 | Componente | Licencia vigente | Observación |
 |---|---|---|
-| Contenido y catálogo | CC BY-SA 4.0 | Elegida provisionalmente por el asistente, no por el propietario |
-| Código (`scripts/`, `tests/`, visor) | CC BY-SA 4.0 | El prompt maestro propone MIT para código; **decisión pendiente** |
+| Contenido, catálogo, documentación y diagramas | [CC BY-SA 4.0](LICENSE-CONTENT.md) | Decisión del propietario (D-002) |
+| Código (`scripts/`, `tests/`, `index.html`, flujos de CI) | [MIT](LICENSE) | Decisión del propietario (D-002); el visor incluye el catálogo, que sigue siendo CC BY-SA |
 | Recursos de terceros | — | No hay |
 | Datos de comunidades | — | No hay; requieren consentimiento y licencia comunitaria |
 
-Ver [Aprobación](docs/APROBACION.md), [Decisiones](docs/DECISIONES.md) y [Datos](DATA_LICENSES.md). **No se cambia ninguna licencia sin decisión del propietario.**
+Ver [Aprobación](docs/APROBACION.md), [Decisiones](docs/DECISIONES.md) y [Datos](DATA_LICENSES.md). **No se cambia ninguna licencia sin decisión del propietario.** Autoría: Vladimir Acuña.
 """)
     # plantillas de GitHub
     write('.github/PULL_REQUEST_TEMPLATE.md', """## Qué cambia
@@ -1434,7 +1434,6 @@ Versión {VERSION} · 2026-12-28 · generado desde `catalog/`. [Estados](docs/ES
 
 - Títulos de clase de los {N_LANGS} itinerarios con plantilla genérica.
 - Alcance previo no recuperado; [cotejo con el prompt vigente](docs/ALCANCE-AMPLIADO.md).
-- Licencia provisional.
 - Sin revisión de hablantes ni de comunidades.
 
 ## Próximas tareas
@@ -1480,7 +1479,7 @@ python3 scripts/validate.py     # debe terminar en verde
 - Documentación: README, cómo funciona, estructura de clase, estados, herramientas, aprobación, rutas con bloques concretos, accesibilidad, ética y preguntas frecuentes.
 - Navegación anterior/siguiente en fichas y bloques; página por itinerario.
 - Diagramas SVG generados desde el catálogo.
-- Licencia CC BY-SA 4.0 (provisional).
+- Licencias: MIT para el código y CC BY-SA 4.0 para el contenido.
 - Prompt maestro ampliado, atlas (solo nombres), 12 estados, STATUS y registro de decisiones.
 - Catálogos de 32 roles y 24 certificaciones (sin datos verificados) y propuesta de bloques nuevos (sin crear).
 - Visor offline con búsqueda sin tildes, filtros por itinerario y nivel, atlas, roles y certificaciones.
@@ -1541,7 +1540,7 @@ footer{max-width:1150px;margin:10px auto 40px;padding:0 18px;color:var(--mut);fo
 <nav role="tablist" aria-label="Secciones"></nav>
 <div id="panel"></div>
 </main>
-<footer>Versión __VERSION__ · Generado desde <code>catalog/</code> con <code>scripts/build_docs.py</code> · No requiere conexión · Contenido CC BY-SA 4.0</footer>
+<footer>Versión __VERSION__ · Generado desde <code>catalog/</code> con <code>scripts/build_docs.py</code> · No requiere conexión · Código MIT · Contenido CC BY-SA 4.0</footer>
 <script>
 const D=__DATA__;
 const REPO="__REPOURL__/blob/main/";

@@ -10,7 +10,7 @@
 No trata de lenguajes de programación.
 
 [![Validación](https://github.com/vladimiracunadev-create/integral-polyglot-and-linguistics-program/actions/workflows/validate.yml/badge.svg)](https://github.com/vladimiracunadev-create/integral-polyglot-and-linguistics-program/actions/workflows/validate.yml)
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases%20planificadas-2105-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-0-b91c1c?style=flat-square)](docs/ESTADOS.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--SA%204.0-3fb950?style=flat-square)](LICENSE)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases%20planificadas-2105-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-0-b91c1c?style=flat-square)](docs/ESTADOS.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md) [![código](https://img.shields.io/badge/código-MIT-0f766e?style=flat-square)](LICENSE)
 
 [🏠 Inicio](README.md) · [👋 Empieza aquí](docs/EMPIEZA-AQUI.md) · [⚙️ Cómo funciona](docs/COMO-FUNCIONA.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Docs](docs/README.md) · [📚 Glosario](docs/GLOSARIO.md) · [❓ FAQ](docs/PREGUNTAS-FRECUENTES.md)
 
@@ -171,7 +171,7 @@ Las cifras de esta página salen del catálogo; no se editan a mano.
 
 ## 📄 Licencia
 
-Contenido bajo [CC BY-SA 4.0](LICENSE) (provisional; ver [Auditoría de licencias](LICENSING_AUDIT.md)). Materiales de terceros, textos de comunidades y audios futuros conservan su licencia, consentimiento y autoridad comunitaria. [Datos](DATA_LICENSES.md) · [Recursos gráficos](ASSET_LICENSES.md) · [Terceros](THIRD_PARTY_NOTICES.md) · [Marcas](TRADEMARKS.md)
+**Código** (`scripts/`, `tests/`, visor) bajo [MIT](LICENSE). **Contenido** (catálogo, currículo, documentación y diagramas) bajo [CC BY-SA 4.0](LICENSE-CONTENT.md). Ver la [auditoría de licencias](LICENSING_AUDIT.md). Materiales de terceros, textos de comunidades y audios futuros conservan su licencia, consentimiento y autoridad comunitaria. [Datos](DATA_LICENSES.md) · [Recursos gráficos](ASSET_LICENSES.md) · [Terceros](THIRD_PARTY_NOTICES.md) · [Marcas](TRADEMARKS.md)
 
 ---
 

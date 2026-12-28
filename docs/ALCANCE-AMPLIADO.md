@@ -5,7 +5,7 @@
 
 **Programa Integral de Poliglotismo y Lingüística · 33 itinerarios · 208 bloques · 2.105 clases planificadas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases%20planificadas-2105-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-0-b91c1c?style=flat-square)](ESTADOS.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--SA%204.0-3fb950?style=flat-square)](../LICENSE)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases%20planificadas-2105-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-0-b91c1c?style=flat-square)](ESTADOS.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md) [![código](https://img.shields.io/badge/código-MIT-0f766e?style=flat-square)](../LICENSE)
 
 [🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [⚙️ Cómo funciona](COMO-FUNCIONA.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](RUTAS.md) · [📖 Docs](README.md) · [📚 Glosario](GLOSARIO.md) · [❓ FAQ](PREGUNTAS-FRECUENTES.md)
 
@@ -50,7 +50,7 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 | §35 | Fuentes científicas | **Pendiente** | Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras. Glottolog, WALS, UD, Stanza y spaCy figuran como [candidatas](FUENTES.md), sin consultar. |
 | §36 | Integración con otros programas | **Pendiente** | Sin referencias a otros programas; se enlazará solo tras verificarlos. |
 | §37 | Validaciones (23 comprobaciones) | **Parcial** | Hay 16 pruebas unitarias en `tests/` y el validador comprueba IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad. |
-| §38 | Licencias | **Divergencia** | El repositorio usa CC BY-SA 4.0 para todo, elegida provisionalmente. El prompt propone MIT para código y licencia educativa para contenido, por decisión del propietario. Ver [Aprobación](APROBACION.md). |
+| §38 | Licencias | **Cubierto** | MIT para el código y CC BY-SA 4.0 para el contenido, según decisión del propietario ([Decisiones](DECISIONES.md), [auditoría](../LICENSING_AUDIT.md)). Los recursos de terceros conservan su licencia. |
 | §39 | Metodología de implementación | **Divergencia** | El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**; esa instrucción prevalece. |
 | §40 | Versionado y registros | **Cubierto** | Existen `VERSION`, [CHANGELOG](../CHANGELOG.md), [ROADMAP](../ROADMAP.md), [STATUS](../STATUS.md) y [DECISIONES](DECISIONES.md). |
 
@@ -58,11 +58,11 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 
 | Estado | Secciones |
 |---|---:|
-| Cubierto | 3 |
+| Cubierto | 4 |
 | Actualizado en este lote | 2 |
 | Parcial | 20 |
 | Pendiente | 6 |
-| Divergencia por decidir | 2 |
+| Divergencia por decidir | 1 |
 
 ## Cómo se incorporará lo que falta
 
@@ -70,4 +70,4 @@ Los bloques nuevos están propuestos en [Propuesta de bloques](PROPUESTA-BLOQUES
 
 ---
 
-<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencias](../LICENSING_AUDIT.md)</sub>

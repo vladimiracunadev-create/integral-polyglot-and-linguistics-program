@@ -29,7 +29,6 @@ Versión 0.1.0 · 2026-12-28 · generado desde `catalog/`. [Estados](docs/ESTADO
 
 - Títulos de clase de los 33 itinerarios con plantilla genérica.
 - Alcance previo no recuperado; [cotejo con el prompt vigente](docs/ALCANCE-AMPLIADO.md).
-- Licencia provisional.
 - Sin revisión de hablantes ni de comunidades.
 
 ## Próximas tareas
