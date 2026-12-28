@@ -51,18 +51,18 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 | §36 | Integración con otros programas | **Pendiente** | Sin referencias a otros programas; se enlazará solo tras verificarlos. |
 | §37 | Validaciones (23 comprobaciones) | **Parcial** | Hay 16 pruebas unitarias en `tests/` y el validador comprueba IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad. |
 | §38 | Licencias | **Cubierto** | MIT para el código y CC BY-SA 4.0 para el contenido, según decisión del propietario ([Decisiones](DECISIONES.md), [auditoría](../LICENSING_AUDIT.md)). Los recursos de terceros conservan su licencia. |
-| §39 | Metodología de implementación | **Divergencia** | El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**; esa instrucción prevalece. |
+| §39 | Metodología de implementación | **Cubierto** | El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**. El programa ya fue aprobado (2026-12-28); la redacción comenzará con el piloto cuando se aprueben sus títulos. |
 | §40 | Versionado y registros | **Cubierto** | Existen `VERSION`, [CHANGELOG](../CHANGELOG.md), [ROADMAP](../ROADMAP.md), [STATUS](../STATUS.md) y [DECISIONES](DECISIONES.md). |
 
 ## Resumen
 
 | Estado | Secciones |
 |---|---:|
-| Cubierto | 4 |
+| Cubierto | 5 |
 | Actualizado en este lote | 2 |
 | Parcial | 20 |
 | Pendiente | 6 |
-| Divergencia por decidir | 1 |
+| Divergencia por decidir | 0 |
 
 ## Cómo se incorporará lo que falta
 

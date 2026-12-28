@@ -21,10 +21,13 @@
 | D-001 | 2026-12-28 | Repositorio público en GitHub, con `main` validado por CI | Propietario | Aplicada |
 | D-002 | 2026-12-28 | Licencias: **MIT** para el código y **CC BY-SA 4.0** para el contenido (sustituye a la CC BY-SA provisional para todo) | Propietario | Aplicada |
 | D-003 | 2026-12-28 | Publicación del visor con GitHub Pages | Propietario | Aplicada |
-| D-004 | 2026-12-28 | No desarrollar clases hasta aprobar el programa | Propietario | Vigente |
+| D-004 | 2026-12-28 | No desarrollar clases hasta aprobar el programa | Propietario | Programa aprobado (D-009); aún no se redacta ninguna clase hasta aprobar los títulos del piloto |
 | D-005 | 2026-12-28 | El prompt maestro ampliado reemplaza al resumido; el anterior queda en `docs/historico/` | Propietario | Aplicada |
 | D-006 | 2026-12-28 | Doce estados de clase, según el prompt maestro | Prompt maestro | Aplicada |
 | D-007 | 2026-12-28 | Atlas con tres registros: desarrollado, planificado y solo atlas | Prompt maestro | Aplicada (solo nombres) |
+| D-009 | 2026-12-28 | Aprobado el programa: lista de 33 lenguas, estructura de 208 bloques, cantidades de clases (con adaptación de títulos), estándar pedagógico y 10 rutas como borrador | Propietario | Aplicada |
+| D-010 | 2026-12-28 | Lote piloto: `core-01` e itinerario de Inglés (`en`); lenguas comunitarias y de señas excluidas hasta contar con participación comunitaria | Propietario | Aplicada |
+| D-011 | 2026-12-28 | Del alcance ampliado se aprueba solo el registro de nombres en el atlas; los bloques nuevos se deciden tras el piloto | Propietario | Aplicada |
 | D-008 | 2026-12-28 | Documentación y navegación generadas desde `catalog/` con `scripts/build_docs.py` | Asistente | Aplicada |
 
 ---

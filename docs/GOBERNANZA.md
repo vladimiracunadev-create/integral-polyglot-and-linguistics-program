@@ -31,7 +31,7 @@ Los cambios de estructura (mover, dividir o unir bloques y clases) requieren **m
 
 ## Compuerta de aprobación
 
-Mientras el programa no sea aprobado ([Aprobación](APROBACION.md)), no se desarrolla ninguna clase. Las decisiones se registran en [Decisiones](DECISIONES.md).
+El programa fue aprobado el 2026-12-28 ([Aprobación](APROBACION.md)). Aun así, **no se redacta ninguna clase** hasta que el propietario apruebe los títulos del piloto. Las decisiones se registran en [Decisiones](DECISIONES.md).
 
 ## Versiones
 

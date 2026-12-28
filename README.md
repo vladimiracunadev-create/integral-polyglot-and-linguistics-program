@@ -24,7 +24,7 @@ No trata de lenguajes de programación.
 > **Estado honesto de la versión 0.1.0:** el programa está **diseñado y catalogado, no desarrollado**. Existen el catálogo, las 2.105 fichas, la navegación, el visor y el validador. **No existe ninguna clase redactada**, ni audio, ni herramienta de estudio. Una ficha no es una clase terminada. Ver [Estados](docs/ESTADOS.md).
 
 > [!NOTE]
-> **Compuerta de aprobación:** no se desarrollará ninguna clase hasta que el programa sea revisado y aprobado. Qué se revisa y qué falta decidir: [Aprobación](docs/APROBACION.md). El [prompt maestro](PROMPT-MAESTRO.md) vigente es más amplio que el catálogo: ver el [cotejo](docs/ALCANCE-AMPLIADO.md).
+> **Programa aprobado el 2026-12-28.** Piloto: `core-01` y el itinerario de Inglés. **Aún no se redacta ninguna clase:** primero se investiga el inglés y se aprueban sus títulos. Detalle: [Aprobación](docs/APROBACION.md). El [prompt maestro](PROMPT-MAESTRO.md) vigente es más amplio que el catálogo: ver el [cotejo](docs/ALCANCE-AMPLIADO.md).
 
 ## 🎯 Qué es
 

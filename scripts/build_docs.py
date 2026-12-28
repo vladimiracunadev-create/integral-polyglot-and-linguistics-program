@@ -209,7 +209,7 @@ No trata de lenguajes de programación.
 > **Estado honesto de la versión {VERSION}:** el programa está **diseñado y catalogado, no desarrollado**. Existen el catálogo, las {n(N_ROWS)} fichas, la navegación, el visor y el validador. **No existe ninguna clase redactada**, ni audio, ni herramienta de estudio. Una ficha no es una clase terminada. Ver [Estados](docs/ESTADOS.md).
 
 > [!NOTE]
-> **Compuerta de aprobación:** no se desarrollará ninguna clase hasta que el programa sea revisado y aprobado. Qué se revisa y qué falta decidir: [Aprobación](docs/APROBACION.md). El [prompt maestro](PROMPT-MAESTRO.md) vigente es más amplio que el catálogo: ver el [cotejo](docs/ALCANCE-AMPLIADO.md).
+> **Programa aprobado el 2026-12-28.** Piloto: `core-01` y el itinerario de Inglés. **Aún no se redacta ninguna clase:** primero se investiga el inglés y se aprueban sus títulos. Detalle: [Aprobación](docs/APROBACION.md). El [prompt maestro](PROMPT-MAESTRO.md) vigente es más amplio que el catálogo: ver el [cotejo](docs/ALCANCE-AMPLIADO.md).
 
 ## 🎯 Qué es
 
@@ -630,20 +630,20 @@ Esta tabla declara **qué existe y qué no**. Ninguna herramienta marcada ❌ es
 """)
 
     doc('docs/APROBACION.md', 'Aprobación del programa', f"""
-**Compuerta:** no se desarrolla ninguna clase hasta que este programa sea aprobado.
+**Estado: aprobado el 2026-12-28 por el propietario, con las condiciones de esta página.** Aprobar no escribe clases: el siguiente paso es investigar la lengua del piloto y adaptar sus títulos; las clases se redactan después, con revisión.
 
 ## Qué se pide aprobar
 
 | # | Decisión | Propuesta actual | ¿Aprobada? |
 |---|---|---|---|
-| 1 | Lista de {N_LANGS} lenguas | [`languages.json`](../catalog/languages.json) | Pendiente |
-| 2 | Estructura: núcleo común + 6 bloques por lengua | {len(core)} + {N_LANGS}×6 = {N_BLOCKS} bloques | Pendiente |
-| 3 | Cantidad de clases por bloque | {n(N_ROWS)} fichas ({N_CORE_ROWS} núcleo, {n(N_LANG_ROWS)} lenguas) | Pendiente |
-| 4 | Estándar pedagógico | 5.000 palabras por clase y guía, ≥ 5 ejercicios resueltos, audio con transcripción | Pendiente |
-| 5 | Rutas | [10 rutas](RUTAS.md) | Pendiente |
+| 1 | Lista de {N_LANGS} lenguas | [`languages.json`](../catalog/languages.json) | ✅ Aprobada como lista inicial, ampliable |
+| 2 | Estructura: núcleo común + 6 bloques por lengua | {len(core)} + {N_LANGS}×6 = {N_BLOCKS} bloques | ✅ Aprobada |
+| 3 | Cantidad de clases por bloque | {n(N_ROWS)} fichas ({N_CORE_ROWS} núcleo, {n(N_LANG_ROWS)} lenguas) | ✅ Aprobada, con la condición de adaptar los títulos de cada lengua en su investigación, sin cambiar IDs |
+| 4 | Estándar pedagógico | 5.000 palabras por clase y guía, ≥ 5 ejercicios resueltos, audio con transcripción | ✅ Aprobado |
+| 5 | Rutas | [10 rutas](RUTAS.md) | ✅ Aprobadas como borrador; los demás roles se completan después |
 | 6 | Licencias | MIT para el código y CC BY-SA 4.0 para el contenido ([decisión D-002](DECISIONES.md)) | ✅ Decidida por el propietario |
-| 7 | Ampliación del alcance | [{N_ATLAS_LANG} lenguas solo en atlas](ATLAS.md), los 32 roles del prompt y bloques faltantes ([cotejo](ALCANCE-AMPLIADO.md)) | Pendiente |
-| 8 | Lote piloto | Propuesta: `core-01` (9 clases) y un itinerario completo a decidir | Pendiente |
+| 7 | Ampliación del alcance | [{N_ATLAS_LANG} lenguas solo en atlas](ATLAS.md), los 32 roles del prompt y bloques faltantes ([cotejo](ALCANCE-AMPLIADO.md)) | ✅ Aprobado solo el **registro de nombres**; los [bloques nuevos](PROPUESTA-BLOQUES.md) se deciden tras el piloto |
+| 8 | Lote piloto | `core-01` (9 clases) e itinerario de Inglés (`en`, 6 bloques) | ✅ Aprobado. Las lenguas indígenas y la lengua de señas no pueden ser piloto sin participación comunitaria previa |
 
 ## Dimensión del esfuerzo
 
@@ -658,12 +658,15 @@ A 5.000 palabras por clase, {n(N_ROWS)} clases suman unas **{n(N_ROWS*5000)} pal
 - **Revisión externa:** ninguna lengua fue revisada por hablantes. Las lenguas indígenas y la lengua de señas requieren participación comunitaria desde el inicio.
 - **Lenguas añadidas o faltantes:** se añadirán cuando la evidencia lo justifique, con aprobación.
 
-## Qué ocurre al aprobar
+## Qué viene ahora
 
-1. Se congela la lista de lenguas y la estructura.
-2. Se define el lote piloto y su equipo de revisión.
-3. Se investiga la lengua del piloto y se adaptan sus títulos.
-4. Se redacta, revisa, valida y publica el piloto; solo entonces se escala.
+1. ✅ Lista de lenguas y estructura congeladas.
+2. ✅ Lote piloto definido: `core-01` y `en`.
+3. ⏳ Investigar el inglés (variedades, registros, fuentes) y **proponer** sus títulos nuevos para revisión, sin tocar el catálogo hasta que se aprueben.
+4. ⏳ Definir el equipo de revisión del piloto (hablantes, lingüistas, docentes).
+5. ⏳ Redactar, revisar, validar y publicar el piloto; solo entonces se escala a otras lenguas.
+
+Hasta el paso 3 aprobado **no se redacta ninguna clase**.
 """)
 
     doc('docs/ACCESIBILIDAD-Y-EDADES.md', 'Accesibilidad y edades', """
@@ -796,7 +799,7 @@ Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es
      ('36', 'Integración con otros programas', 'Pendiente', 'Sin referencias a otros programas; se enlazará solo tras verificarlos.'),
      ('37', 'Validaciones (23 comprobaciones)', 'Parcial', 'Hay 16 pruebas unitarias en `tests/` y el validador comprueba IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad.'),
      ('38', 'Licencias', 'Cubierto', 'MIT para el código y CC BY-SA 4.0 para el contenido, según decisión del propietario ([Decisiones](DECISIONES.md), [auditoría](../LICENSING_AUDIT.md)). Los recursos de terceros conservan su licencia.'),
-     ('39', 'Metodología de implementación', 'Divergencia', 'El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**; esa instrucción prevalece.'),
+     ('39', 'Metodología de implementación', 'Cubierto', 'El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**. El programa ya fue aprobado (2026-12-28); la redacción comenzará con el piloto cuando se aprueben sus títulos.'),
      ('40', 'Versionado y registros', 'Cubierto', 'Existen `VERSION`, [CHANGELOG](../CHANGELOG.md), [ROADMAP](../ROADMAP.md), [STATUS](../STATUS.md) y [DECISIONES](DECISIONES.md).'),
     ]
     al_rows = '\n'.join(f'| §{a} | {b} | **{c}** | {d} |' for a, b, c, d in AL)
@@ -829,10 +832,13 @@ Los bloques nuevos están propuestos en [Propuesta de bloques](PROPUESTA-BLOQUES
 | D-001 | 2026-12-28 | Repositorio público en GitHub, con `main` validado por CI | Propietario | Aplicada |
 | D-002 | 2026-12-28 | Licencias: **MIT** para el código y **CC BY-SA 4.0** para el contenido (sustituye a la CC BY-SA provisional para todo) | Propietario | Aplicada |
 | D-003 | 2026-12-28 | Publicación del visor con GitHub Pages | Propietario | Aplicada |
-| D-004 | 2026-12-28 | No desarrollar clases hasta aprobar el programa | Propietario | Vigente |
+| D-004 | 2026-12-28 | No desarrollar clases hasta aprobar el programa | Propietario | Programa aprobado (D-009); aún no se redacta ninguna clase hasta aprobar los títulos del piloto |
 | D-005 | 2026-12-28 | El prompt maestro ampliado reemplaza al resumido; el anterior queda en `docs/historico/` | Propietario | Aplicada |
 | D-006 | 2026-12-28 | Doce estados de clase, según el prompt maestro | Prompt maestro | Aplicada |
 | D-007 | 2026-12-28 | Atlas con tres registros: desarrollado, planificado y solo atlas | Prompt maestro | Aplicada (solo nombres) |
+| D-009 | 2026-12-28 | Aprobado el programa: lista de 33 lenguas, estructura de 208 bloques, cantidades de clases (con adaptación de títulos), estándar pedagógico y 10 rutas como borrador | Propietario | Aplicada |
+| D-010 | 2026-12-28 | Lote piloto: `core-01` e itinerario de Inglés (`en`); lenguas comunitarias y de señas excluidas hasta contar con participación comunitaria | Propietario | Aplicada |
+| D-011 | 2026-12-28 | Del alcance ampliado se aprueba solo el registro de nombres en el atlas; los bloques nuevos se deciden tras el piloto | Propietario | Aplicada |
 | D-008 | 2026-12-28 | Documentación y navegación generadas desde `catalog/` con `scripts/build_docs.py` | Asistente | Aplicada |
 """)
 
@@ -994,7 +1000,7 @@ Los cambios de estructura (mover, dividir o unir bloques y clases) requieren **m
 
 ## Compuerta de aprobación
 
-Mientras el programa no sea aprobado ([Aprobación](APROBACION.md)), no se desarrolla ninguna clase. Las decisiones se registran en [Decisiones](DECISIONES.md).
+El programa fue aprobado el 2026-12-28 ([Aprobación](APROBACION.md)). Aun así, **no se redacta ninguna clase** hasta que el propietario apruebe los títulos del piloto. Las decisiones se registran en [Decisiones](DECISIONES.md).
 
 ## Versiones
 
@@ -1438,9 +1444,10 @@ Versión {VERSION} · 2026-12-28 · generado desde `catalog/`. [Estados](docs/ES
 
 ## Próximas tareas
 
-1. Revisión y aprobación del programa ([Aprobación](docs/APROBACION.md)).
-2. Decidir licencias y lote piloto.
-3. Cargar datos verificados del atlas para el piloto.
+1. Investigar el inglés y proponer sus títulos nuevos para revisión ([Aprobación](docs/APROBACION.md)).
+2. Definir el equipo de revisión del piloto.
+3. Cargar datos verificados del atlas para `en` (Glottolog, WALS, UNESCO).
+4. Redactar el piloto solo con los títulos aprobados.
 """)
 
     write('CONTRIBUTING.md', f"""# Contribuir
@@ -1492,9 +1499,9 @@ python3 scripts/validate.py     # debe terminar en verde
 | Fase | Qué se hace | Estado |
 |---|---|---|
 | 0 | Catálogo, fichas, visor, validador, documentación | ✅ Hecha ({VERSION}) |
-| 1 | **Aprobación** del programa y de las decisiones de [Aprobación](docs/APROBACION.md) | ⏳ Pendiente |
+| 1 | **Aprobación** del programa y de las decisiones de [Aprobación](docs/APROBACION.md) | ✅ Hecha (2026-12-28) |
 | 2 | Cotejo con la propuesta previa, si se recupera, y reporte de diferencias | ⏳ Pendiente |
-| 3 | Lote piloto: investigación, adaptación de títulos, borradores | ⏳ Pendiente |
+| 3 | Lote piloto (`core-01` y `en`): investigación, propuesta de títulos, borradores | ⏳ Siguiente |
 | 4 | Revisión de hablantes y lingüistas del piloto | ⏳ Pendiente |
 | 5 | Publicación del piloto y herramientas mínimas (lector, SRS, ejercicios) | ⏳ Pendiente |
 | 6 | Escalado por lotes, con registro de pendientes | ⏳ Pendiente |

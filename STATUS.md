@@ -33,6 +33,7 @@ Versión 0.1.0 · 2026-12-28 · generado desde `catalog/`. [Estados](docs/ESTADO
 
 ## Próximas tareas
 
-1. Revisión y aprobación del programa ([Aprobación](docs/APROBACION.md)).
-2. Decidir licencias y lote piloto.
-3. Cargar datos verificados del atlas para el piloto.
+1. Investigar el inglés y proponer sus títulos nuevos para revisión ([Aprobación](docs/APROBACION.md)).
+2. Definir el equipo de revisión del piloto.
+3. Cargar datos verificados del atlas para `en` (Glottolog, WALS, UNESCO).
+4. Redactar el piloto solo con los títulos aprobados.
