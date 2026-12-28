@@ -18,20 +18,38 @@
 
 ![Estados](../assets/estados.svg)
 
-## Estados de una clase
+## Los 12 estados de una clase
 
-| Estado | Significado | Clases hoy |
+| # | Estado | Significado | Clases hoy |
+|---:|---|---|---:|
+| 1 | planificada | Ficha con título y resultado esperado; **no es una clase** | 2105 |
+| 2 | en investigación | Se reúnen y verifican fuentes y datos de la lengua | 0 |
+| 3 | en desarrollo | Se redacta el contenido | 0 |
+| 4 | borrador | Contenido completo según la estructura, sin revisión externa | 0 |
+| 5 | pendiente de revisión | Entregada a revisores; sin dictamen | 0 |
+| 6 | revisada técnicamente | Formato, enlaces, licencias, accesibilidad y validadores | 0 |
+| 7 | revisada lingüísticamente | Hablantes y lingüistas; incertidumbres declaradas | 0 |
+| 8 | revisada pedagógicamente | Docentes: progresión, ejercicios, evaluación | 0 |
+| 9 | validada | Las tres revisiones aprobadas | 0 |
+| 10 | completa | Cumple toda la estructura y el estándar de extensión | 0 |
+| 11 | publicada | Disponible en el visor y en la documentación | 0 |
+| 12 | requiere actualización | Publicada con fuentes, normas o contenido por renovar | 0 |
+
+El diagrama resume el ciclo en cuatro etapas: **planificada → borrador → revisada → publicada**. «Revisada» agrupa los tres estados de revisión (técnica, lingüística y pedagógica) y «publicada» exige además estar *validada* y *completa*.
+
+## Estados de una lengua
+
+| Registro | Significado | Lenguas hoy |
 |---|---|---:|
-| planificada | Ficha con título y resultado esperado; **no es una clase** | 2.105 |
-| borrador | Contenido escrito, sin revisión externa | 0 |
-| revisada | Revisada por hablantes y lingüistas, con incertidumbres declaradas | 0 |
-| publicada | Cumple el estándar y pasa validadores y revisión visual | 0 |
+| Itinerario desarrollado | Sus clases están desarrolladas y revisadas | 0 |
+| Itinerario planificado | Tiene bloques y fichas en el catálogo | 33 |
+| Solo atlas | Registrada sin itinerario ni datos verificados ([Atlas](ATLAS.md)) | 85 (+ 6 grupos) |
 
 ## Estados de los componentes
 
 | Componente | Estado |
 |---|---|
-| Catálogo y fichas | Existe |
+| Catálogo, fichas y atlas (solo nombres) | Existe |
 | Navegación anterior / siguiente | Existe |
 | Visor offline (filtro de catálogo) | Existe |
 | Validador y CI | Existe |
@@ -40,7 +58,7 @@
 | Fuentes verificadas | **Ninguna** consultada |
 | Revisión externa | **Pendiente** |
 
-El catálogo trae a las 2.105 fichas como `planificada`; el validador rechaza cualquier otro estado hasta que existan los criterios para otorgarlo.
+El catálogo trae las 2.105 fichas como `planificada`. Panel numérico completo: [STATUS](../STATUS.md).
 
 ---
 

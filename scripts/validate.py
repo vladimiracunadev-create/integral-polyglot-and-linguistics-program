@@ -4,7 +4,8 @@ r = Path(__file__).resolve().parents[1]
 blocks = json.loads((r/'catalog/blocks.json').read_text())
 rows = json.loads((r/'catalog/curriculum.json').read_text())
 langs = json.loads((r/'catalog/languages.json').read_text())
-ESTADOS = {'planificada', 'borrador', 'revisada', 'publicada'}
+ESTADOS = {'planificada', 'en investigación', 'en desarrollo', 'borrador', 'pendiente de revisión', 'revisada técnicamente', 'revisada lingüísticamente', 'revisada pedagógicamente', 'validada', 'completa', 'publicada', 'requiere actualización'}
+atlas = json.loads((r/'catalog/atlas.json').read_text())
 ids = [x['id'] for x in rows]; assert len(ids) == len(set(ids)), 'IDs duplicados'
 for x in rows: assert x['status'] in ESTADOS, f"estado inválido en {x['id']}"
 for b in blocks:
@@ -22,8 +23,14 @@ assert {b['track'] for b in blocks if b['track'] != 'core'} == {l['code'] for l 
 readme = (r/'README.md').read_text()
 fig = f"{len(langs)} itinerarios · {len(blocks)} bloques · {len(rows):,}".replace(',', '.')
 assert fig in readme, 'README con cifras desactualizadas: ejecutar scripts/build_docs.py'
-published = [x for x in rows if x['status'] in ('borrador', 'revisada', 'publicada')]
+published = [x for x in rows if x['status'] != 'planificada']
 assert not published or '0 desarrolladas' not in readme, 'README declara 0 desarrolladas con clases avanzadas'
+# atlas: cada itinerario del catálogo está registrado y no hay nombres repetidos
+assert {a['code'] for a in atlas if a['code']} == {l['code'] for l in langs}, 'atlas e itinerarios no coinciden'
+names = [a['name'] for a in atlas]; assert len(names) == len(set(names)), 'nombres duplicados en el atlas'
+assert all(a['registro'] in ('itinerario desarrollado', 'itinerario planificado', 'solo atlas') for a in atlas)
+assert all(a['registro'] != 'solo atlas' or a['code'] is None for a in atlas)
+for f in ['STATUS.md', 'PROMPT-MAESTRO.md', 'docs/ATLAS.md', 'docs/ALCANCE-AMPLIADO.md', 'docs/DECISIONES.md']: assert (r/f).is_file(), f
 # SVG y enlaces relativos
 for s in ['portada', 'estructura', 'flujo-clase', 'estados', 'niveles']: assert (r/f'assets/{s}.svg').is_file(), s
 broken = []

@@ -61,9 +61,12 @@ flowchart LR
     F --> G[7 Publicar y registrar]
 ```
 
-| Estado | Condición para entrar | Quién lo decide |
+El programa define [12 estados](ESTADOS.md); este resumen agrupa el ciclo en cuatro etapas.
+
+| Etapa | Condición para entrar | Quién lo decide |
 |---|---|---|
 | planificada | Existe la ficha con título y resultado esperado | Catálogo |
+| en investigación / en desarrollo | Se reúnen fuentes y se redacta | Autoría |
 | borrador | Hay contenido escrito que cumple la estructura | Autoría |
 | revisada | Hablantes y especialistas la revisaron y se declararon las incertidumbres | Revisión externa |
 | publicada | Pasa el estándar, los validadores y la revisión visual | Validadores + responsables |

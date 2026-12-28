@@ -25,8 +25,9 @@
 | 3 | Cantidad de clases por bloque | 2.105 fichas (99 núcleo, 2.006 lenguas) | Pendiente |
 | 4 | Estándar pedagógico | 5.000 palabras por clase y guía, ≥ 5 ejercicios resueltos, audio con transcripción | Pendiente |
 | 5 | Rutas | [10 rutas](RUTAS.md) | Pendiente |
-| 6 | Licencia del contenido | CC BY-SA 4.0 (elegida provisionalmente) | Pendiente |
-| 7 | Lote piloto | Propuesta: `core-01` (9 clases) y un itinerario completo a decidir | Pendiente |
+| 6 | Licencias | Hoy CC BY-SA 4.0 para todo (provisional). El prompt propone MIT para código y licencia educativa para contenido | Pendiente |
+| 7 | Ampliación del alcance | [85 lenguas solo en atlas](ATLAS.md), los 32 roles del prompt y bloques faltantes ([cotejo](ALCANCE-AMPLIADO.md)) | Pendiente |
+| 8 | Lote piloto | Propuesta: `core-01` (9 clases) y un itinerario completo a decidir | Pendiente |
 
 ## Dimensión del esfuerzo
 
@@ -34,6 +35,7 @@ A 5.000 palabras por clase, 2.105 clases suman unas **10.525.000 palabras**, y l
 
 ## Diferencias y límites conocidos (transparencia)
 
+- **Prompt maestro ampliado:** el vigente pide más de lo catalogado (85 lenguas adicionales, 12 estados, roles, certificaciones, agentes…). Ver [Alcance ampliado](ALCANCE-AMPLIADO.md).
 - **Alcance previo no recuperado:** no se encontró el texto exacto de la propuesta anterior. Lista de lenguas, cifras y estructura son una **reconstrucción**. Si dispones de la propuesta original, debe cotejarse; las diferencias se reportarán y **no se borrará ninguna clase**.
 - **Títulos con plantilla:** en los 33 itinerarios, los títulos de clase siguen una plantilla común y no reflejan aún la realidad de cada lengua (por ejemplo, «sistema de escritura o señas» aparece también en Inglés). Deben adaptarse por lengua en la investigación previa, **sin cambiar IDs**: si cambia el orden o el alcance se registra una migración.
 - **Fuentes:** la lista de [fuentes candidatas](FUENTES.md) **no fue consultada**.

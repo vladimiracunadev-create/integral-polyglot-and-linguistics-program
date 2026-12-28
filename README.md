@@ -24,7 +24,7 @@ No trata de lenguajes de programación.
 > **Estado honesto de la versión 0.1.0:** el programa está **diseñado y catalogado, no desarrollado**. Existen el catálogo, las 2.105 fichas, la navegación, el visor y el validador. **No existe ninguna clase redactada**, ni audio, ni herramienta de estudio. Una ficha no es una clase terminada. Ver [Estados](docs/ESTADOS.md).
 
 > [!NOTE]
-> **Compuerta de aprobación:** no se desarrollará ninguna clase hasta que el programa sea revisado y aprobado. Qué se revisa y qué falta decidir: [Aprobación](docs/APROBACION.md).
+> **Compuerta de aprobación:** no se desarrollará ninguna clase hasta que el programa sea revisado y aprobado. Qué se revisa y qué falta decidir: [Aprobación](docs/APROBACION.md). El [prompt maestro](PROMPT-MAESTRO.md) vigente es más amplio que el catálogo: ver el [cotejo](docs/ALCANCE-AMPLIADO.md).
 
 ## 🎯 Qué es
 
@@ -75,6 +75,7 @@ flowchart LR
 | Clases desarrolladas (5.000 palabras, audio, ejercicios) | ❌ No existen | Esperan aprobación |
 | Guías de bloque desarrolladas | ❌ No existen | Esperan aprobación |
 | Lector, diccionario, SRS, ejercicios autocorregibles, portafolio, audio segmentado, tutor IA opcional | ❌ No implementados | [Herramientas](docs/HERRAMIENTAS.md) |
+| Atlas con datos verificados | ❌ Solo nombres (85 lenguas registradas más 6 grupos) | [Atlas](docs/ATLAS.md) |
 | Fuentes verificadas | ❌ Ninguna consultada | [Fuentes candidatas](docs/FUENTES.md) |
 | Revisión por hablantes y especialistas | ❌ Pendiente | [Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
 
@@ -145,7 +146,8 @@ Diez rutas (principiante, inglés para TI, políglota, lingüista, traducción e
 | Entender cómo se arma y se procesa todo | [⚙️ Cómo funciona](docs/COMO-FUNCIONA.md) |
 | Saber qué lleva cada clase | [🧩 Estructura de una clase](docs/ESTRUCTURA-DE-CLASE.md) · [📐 Estándar pedagógico](docs/ESTANDAR-PEDAGOGICO.md) |
 | Saber qué es real y qué es plan | [🚦 Estados](docs/ESTADOS.md) · [📍 Estado actual](docs/ESTADO.md) · [🛠️ Herramientas](docs/HERRAMIENTAS.md) |
-| Aprobar el programa | [✅ Aprobación](docs/APROBACION.md) · [🗺️ Hoja de ruta](ROADMAP.md) |
+| Aprobar el programa | [✅ Aprobación](docs/APROBACION.md) · [🔎 Alcance ampliado](docs/ALCANCE-AMPLIADO.md) · [🗺️ Hoja de ruta](ROADMAP.md) · [📊 STATUS](STATUS.md) · [🧾 Decisiones](docs/DECISIONES.md) |
+| Ver las lenguas | [🌐 Atlas](docs/ATLAS.md) |
 | Adaptar por edad y accesibilidad | [♿ Accesibilidad y edades](docs/ACCESIBILIDAD-Y-EDADES.md) |
 | Ética, consentimiento y comunidades | [🤝 Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
 | Dudas | [❓ Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) · [📚 Glosario](docs/GLOSARIO.md) |

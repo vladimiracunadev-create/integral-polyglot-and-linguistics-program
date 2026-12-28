@@ -24,6 +24,10 @@
 | [Estado actual](ESTADO.md) | Resumen del avance |
 | [Herramientas](HERRAMIENTAS.md) | Qué existe y qué no |
 | [Aprobación](APROBACION.md) | Decisiones pendientes y límites conocidos |
+| [Alcance ampliado](ALCANCE-AMPLIADO.md) | Cotejo con el prompt maestro vigente |
+| [Atlas](ATLAS.md) | Lenguas planificadas y registradas solo en el atlas |
+| [Decisiones](DECISIONES.md) | Registro de decisiones |
+| [STATUS](../STATUS.md) | Panel de métricas |
 | [Rutas](RUTAS.md) | Recorridos con bloques concretos |
 | [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md) | Adaptaciones |
 | [Ética y comunidades](ETICA-Y-COMUNIDADES.md) | Consentimiento y autoridad comunitaria |

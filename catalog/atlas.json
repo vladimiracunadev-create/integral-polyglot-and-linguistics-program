@@ -1,0 +1,961 @@
+[
+ {
+  "name": "Inglés",
+  "code": "en",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Español",
+  "code": "es",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Portugués",
+  "code": "pt",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Francés",
+  "code": "fr",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Italiano",
+  "code": "it",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Alemán",
+  "code": "de",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Neerlandés",
+  "code": "nl",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Catalán",
+  "code": "ca",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Rumano",
+  "code": "ro",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Sueco",
+  "code": "sv",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Ruso",
+  "code": "ru",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Ucraniano",
+  "code": "uk",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Polaco",
+  "code": "pl",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Griego moderno",
+  "code": "el",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Turco",
+  "code": "tr",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Árabe estándar moderno",
+  "code": "ar",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Hebreo moderno",
+  "code": "he",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Persa",
+  "code": "fa",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Hindi",
+  "code": "hi",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Bengalí",
+  "code": "bn",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Mandarín",
+  "code": "zh",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Japonés",
+  "code": "ja",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Coreano",
+  "code": "ko",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Vietnamita",
+  "code": "vi",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Tailandés",
+  "code": "th",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Indonesio",
+  "code": "id",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Suajili",
+  "code": "sw",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Mapudungun",
+  "code": "arn",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Aimara",
+  "code": "ay",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Quechua",
+  "code": "qu",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Rapa Nui",
+  "code": "rap",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Lengua de Señas Chilena",
+  "code": "csg",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Latín",
+  "code": "la",
+  "group": null,
+  "registro": "itinerario planificado",
+  "nota": "Con itinerario de 6 bloques en el catálogo; sin clases desarrolladas."
+ },
+ {
+  "name": "Noruego",
+  "code": null,
+  "group": "Lenguas germánicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Danés",
+  "code": null,
+  "group": "Lenguas germánicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Islandés",
+  "code": null,
+  "group": "Lenguas germánicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Afrikáans",
+  "code": null,
+  "group": "Lenguas germánicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Yidis",
+  "code": null,
+  "group": "Lenguas germánicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Gallego",
+  "code": null,
+  "group": "Lenguas romances",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Occitano",
+  "code": null,
+  "group": "Lenguas romances",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Checo",
+  "code": null,
+  "group": "Lenguas eslavas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Eslovaco",
+  "code": null,
+  "group": "Lenguas eslavas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Búlgaro",
+  "code": null,
+  "group": "Lenguas eslavas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Serbio",
+  "code": null,
+  "group": "Lenguas eslavas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Croata",
+  "code": null,
+  "group": "Lenguas eslavas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Esloveno",
+  "code": null,
+  "group": "Lenguas eslavas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Bielorruso",
+  "code": null,
+  "group": "Lenguas eslavas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Macedonio",
+  "code": null,
+  "group": "Lenguas eslavas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Irlandés",
+  "code": null,
+  "group": "Lenguas célticas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Galés",
+  "code": null,
+  "group": "Lenguas célticas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Gaélico escocés",
+  "code": null,
+  "group": "Lenguas célticas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Bretón",
+  "code": null,
+  "group": "Lenguas célticas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Griego antiguo",
+  "code": null,
+  "group": "Lenguas helénicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Variedades regionales del árabe",
+  "code": null,
+  "group": "Lenguas semíticas",
+  "registro": "solo atlas",
+  "tipo": "grupo por especificar",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Arameo",
+  "code": null,
+  "group": "Lenguas semíticas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Amárico",
+  "code": null,
+  "group": "Lenguas semíticas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Urdu",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Punyabí",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Gujarati",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Marathi",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Nepalí",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Cingalés",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Kurdo",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Pastún",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Sánscrito",
+  "code": null,
+  "group": "Lenguas indoarias e iranias",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Azerí",
+  "code": null,
+  "group": "Lenguas túrquicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Kazajo",
+  "code": null,
+  "group": "Lenguas túrquicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Uzbeko",
+  "code": null,
+  "group": "Lenguas túrquicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Kirguís",
+  "code": null,
+  "group": "Lenguas túrquicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Turcomano",
+  "code": null,
+  "group": "Lenguas túrquicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Finlandés",
+  "code": null,
+  "group": "Lenguas urálicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Estonio",
+  "code": null,
+  "group": "Lenguas urálicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Húngaro",
+  "code": null,
+  "group": "Lenguas urálicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Tamil",
+  "code": null,
+  "group": "Lenguas dravídicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Telugu",
+  "code": null,
+  "group": "Lenguas dravídicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Kannada",
+  "code": null,
+  "group": "Lenguas dravídicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Malayalam",
+  "code": null,
+  "group": "Lenguas dravídicas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Cantonés",
+  "code": null,
+  "group": "Lenguas de Asia oriental",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Otras variedades siníticas",
+  "code": null,
+  "group": "Lenguas de Asia oriental",
+  "registro": "solo atlas",
+  "tipo": "grupo por especificar",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Mongol",
+  "code": null,
+  "group": "Lenguas de Asia oriental",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Tibetano",
+  "code": null,
+  "group": "Lenguas de Asia oriental",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Malayo",
+  "code": null,
+  "group": "Lenguas del sudeste asiático",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Filipino o tagalo",
+  "code": null,
+  "group": "Lenguas del sudeste asiático",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Birmano",
+  "code": null,
+  "group": "Lenguas del sudeste asiático",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Jemer",
+  "code": null,
+  "group": "Lenguas del sudeste asiático",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Lao",
+  "code": null,
+  "group": "Lenguas del sudeste asiático",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Zulú",
+  "code": null,
+  "group": "Lenguas africanas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Xhosa",
+  "code": null,
+  "group": "Lenguas africanas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Yoruba",
+  "code": null,
+  "group": "Lenguas africanas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Igbo",
+  "code": null,
+  "group": "Lenguas africanas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Hausa",
+  "code": null,
+  "group": "Lenguas africanas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Somalí",
+  "code": null,
+  "group": "Lenguas africanas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Wolof",
+  "code": null,
+  "group": "Lenguas africanas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Kawésqar",
+  "code": null,
+  "group": "Lenguas indígenas de Chile",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Yagán",
+  "code": null,
+  "group": "Lenguas indígenas de Chile",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Náhuatl",
+  "code": null,
+  "group": "Lenguas indígenas de América",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Guaraní",
+  "code": null,
+  "group": "Lenguas indígenas de América",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Lenguas mayas",
+  "code": null,
+  "group": "Lenguas indígenas de América",
+  "registro": "solo atlas",
+  "tipo": "grupo por especificar",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Navajo",
+  "code": null,
+  "group": "Lenguas indígenas de América",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Cherokee",
+  "code": null,
+  "group": "Lenguas indígenas de América",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Inuktitut",
+  "code": null,
+  "group": "Lenguas indígenas de América",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Cree",
+  "code": null,
+  "group": "Lenguas indígenas de América",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Otras lenguas originarias",
+  "code": null,
+  "group": "Lenguas indígenas de América",
+  "registro": "solo atlas",
+  "tipo": "grupo por especificar",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Egipcio antiguo",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Sumerio",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Acadio",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Fenicio",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Hebreo bíblico",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Gótico",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Inglés antiguo",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Nórdico antiguo",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Antiguo eslavo eclesiástico",
+  "code": null,
+  "group": "Lenguas antiguas e históricas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Esperanto",
+  "code": null,
+  "group": "Lenguas construidas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Interlingua",
+  "code": null,
+  "group": "Lenguas construidas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Ido",
+  "code": null,
+  "group": "Lenguas construidas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Toki Pona",
+  "code": null,
+  "group": "Lenguas construidas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Otras lenguas construidas relevantes",
+  "code": null,
+  "group": "Lenguas construidas",
+  "registro": "solo atlas",
+  "tipo": "grupo por especificar",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Lengua de Señas Americana",
+  "code": null,
+  "group": "Lenguas de señas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Lengua de Señas Británica",
+  "code": null,
+  "group": "Lenguas de señas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Lengua de Señas Española",
+  "code": null,
+  "group": "Lenguas de señas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Lengua de Señas Francesa",
+  "code": null,
+  "group": "Lenguas de señas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Lengua de Señas Argentina",
+  "code": null,
+  "group": "Lenguas de señas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Lengua de Señas Brasileña (Libras)",
+  "code": null,
+  "group": "Lenguas de señas",
+  "registro": "solo atlas",
+  "tipo": "lengua",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ },
+ {
+  "name": "Otras lenguas de señas nacionales y regionales",
+  "code": null,
+  "group": "Lenguas de señas",
+  "registro": "solo atlas",
+  "tipo": "grupo por especificar",
+  "nota": "Registrada por el prompt maestro; sin datos verificados ni itinerario."
+ }
+]

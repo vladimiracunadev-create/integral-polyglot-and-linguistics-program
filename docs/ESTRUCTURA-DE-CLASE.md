@@ -20,26 +20,23 @@ Esta es la plantilla que debe cumplir toda clase **desarrollada**. Se deriva del
 
 ![Ciclo](../assets/flujo-clase.svg)
 
-## Secciones obligatorias
+## Los 40 elementos (cuando correspondan a la lengua y al tema)
 
-| # | Sección | Contenido mínimo |
-|---|---|---|
-| 1 | Datos | ID, bloque, estado, versión, autoría y revisión |
-| 2 | Objetivo y prerrequisitos | Qué se logra y qué se necesita antes |
-| 3 | Definición simple y formal | Dos niveles de explicación |
-| 4 | Desarrollo | Fundamentos con ≥ 5.000 palabras sustantivas en total |
-| 5 | Ejemplos graduados | Originales, de simple a complejo |
-| 6 | Errores frecuentes y comparación | Con otras lenguas y variedades |
-| 7 | Diagramas | Hasta 3 SVG originales, solo cuando aportan |
-| 8 | Ejercicios resueltos | Al menos 5, con criterios |
-| 9 | Audio o video | Propio o autorizado, con **transcripción y velocidad**; en lenguas de señas, video visogestual |
-| 10 | Prácticas autónomas | Con rúbrica |
-| 11 | Edades y accesibilidad | Actividades adaptadas ([detalle](ACCESIBILIDAD-Y-EDADES.md)) |
-| 12 | Evaluación | Por destreza, con criterios |
-| 13 | Glosario | Simple y formal |
-| 14 | Fuentes | Trazables, con licencia y edición; nada inventado |
-| 15 | Incertidumbres | Lo que no se pudo verificar |
-| 16 | Conexiones y navegación | Anterior, siguiente, bloque, rutas |
+No se añaden secciones artificiales: cada elemento aparece **si el tema lo requiere**.
+
+| Grupo | Elementos |
+|---|---|
+| Ubicación (1–5) | 1 Identificación · 2 Título · 3 Ubicación dentro del bloque · 4 Nivel · 5 Prerrequisitos |
+| Intención (6–9) | 6 Objetivos · 7 Motivación · 8 Introducción · 9 Contexto histórico |
+| Explicación (10–14) | 10 Definiciones simples · 11 Definiciones formales · 12 Fundamentos · 13 Explicaciones progresivas · 14 Terminología especializada |
+| Ejemplos (15–19) | 15 Básicos · 16 Intermedios · 17 Avanzados · 18 De aplicación real · 19 Comparaciones |
+| Recursos (20–23) | 20 Diagramas (≥ 3 recursos visuales cuando es natural) · 21 Tablas · 22 Representaciones fonéticas · 23 Audio o video |
+| Corrección y práctica (24–30) | 24 Errores frecuentes · 25 Estrategias de corrección · 26 Actividades · 27 Ejercicios resueltos (≥ 5, paso a paso) · 28 Ejercicios propuestos · 29 Soluciones explicadas · 30 Casos de estudio |
+| Evaluación (31–32) | 31 Formativa · 32 De competencias |
+| Cierre (33–36) | 33 Glosario · 34 Conclusiones · 35 Bibliografía · 36 Fuentes verificadas |
+| Conexiones (37–40) | 37 Clases anteriores · 38 Clases posteriores · 39 Aplicaciones profesionales · 40 Recursos para profundizar |
+
+La extensión de **5.000 palabras sustantivas** cuenta solo contenido educativo: no metadatos, índices, referencias ni relleno.
 
 ## Reglas
 

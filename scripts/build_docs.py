@@ -8,6 +8,12 @@ R = Path(__file__).resolve().parents[1]
 blocks = json.loads((R/'catalog/blocks.json').read_text())
 rows = json.loads((R/'catalog/curriculum.json').read_text())
 langs = json.loads((R/'catalog/languages.json').read_text())
+atlas = json.loads((R/'catalog/atlas.json').read_text())
+ATLAS_ONLY = [a for a in atlas if a['registro'] == 'solo atlas']
+N_ATLAS = len(ATLAS_ONLY)
+N_ATLAS_GRP = sum(1 for a in ATLAS_ONLY if a['tipo'] != 'lengua')
+N_ATLAS_LANG = N_ATLAS - N_ATLAS_GRP
+ATXT = f'{N_ATLAS_LANG} lenguas (+ {N_ATLAS_GRP} grupos por especificar)'
 VERSION = (R/'VERSION').read_text().strip()
 REPO = 'vladimiracunadev-create/integral-polyglot-and-linguistics-program'
 PAGES = 'https://vladimiracunadev-create.github.io/integral-polyglot-and-linguistics-program/'
@@ -192,7 +198,7 @@ No trata de lenguajes de programación.
 > **Estado honesto de la versión {VERSION}:** el programa está **diseñado y catalogado, no desarrollado**. Existen el catálogo, las {n(N_ROWS)} fichas, la navegación, el visor y el validador. **No existe ninguna clase redactada**, ni audio, ni herramienta de estudio. Una ficha no es una clase terminada. Ver [Estados](docs/ESTADOS.md).
 
 > [!NOTE]
-> **Compuerta de aprobación:** no se desarrollará ninguna clase hasta que el programa sea revisado y aprobado. Qué se revisa y qué falta decidir: [Aprobación](docs/APROBACION.md).
+> **Compuerta de aprobación:** no se desarrollará ninguna clase hasta que el programa sea revisado y aprobado. Qué se revisa y qué falta decidir: [Aprobación](docs/APROBACION.md). El [prompt maestro](PROMPT-MAESTRO.md) vigente es más amplio que el catálogo: ver el [cotejo](docs/ALCANCE-AMPLIADO.md).
 
 ## 🎯 Qué es
 
@@ -243,6 +249,7 @@ flowchart LR
 | Clases desarrolladas (5.000 palabras, audio, ejercicios) | ❌ No existen | Esperan aprobación |
 | Guías de bloque desarrolladas | ❌ No existen | Esperan aprobación |
 | Lector, diccionario, SRS, ejercicios autocorregibles, portafolio, audio segmentado, tutor IA opcional | ❌ No implementados | [Herramientas](docs/HERRAMIENTAS.md) |
+| Atlas con datos verificados | ❌ Solo nombres ({N_ATLAS_LANG} lenguas registradas más {N_ATLAS_GRP} grupos) | [Atlas](docs/ATLAS.md) |
 | Fuentes verificadas | ❌ Ninguna consultada | [Fuentes candidatas](docs/FUENTES.md) |
 | Revisión por hablantes y especialistas | ❌ Pendiente | [Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
 
@@ -268,7 +275,8 @@ Diez rutas (principiante, inglés para TI, políglota, lingüista, traducción e
 | Entender cómo se arma y se procesa todo | [⚙️ Cómo funciona](docs/COMO-FUNCIONA.md) |
 | Saber qué lleva cada clase | [🧩 Estructura de una clase](docs/ESTRUCTURA-DE-CLASE.md) · [📐 Estándar pedagógico](docs/ESTANDAR-PEDAGOGICO.md) |
 | Saber qué es real y qué es plan | [🚦 Estados](docs/ESTADOS.md) · [📍 Estado actual](docs/ESTADO.md) · [🛠️ Herramientas](docs/HERRAMIENTAS.md) |
-| Aprobar el programa | [✅ Aprobación](docs/APROBACION.md) · [🗺️ Hoja de ruta](ROADMAP.md) |
+| Aprobar el programa | [✅ Aprobación](docs/APROBACION.md) · [🔎 Alcance ampliado](docs/ALCANCE-AMPLIADO.md) · [🗺️ Hoja de ruta](ROADMAP.md) · [📊 STATUS](STATUS.md) · [🧾 Decisiones](docs/DECISIONES.md) |
+| Ver las lenguas | [🌐 Atlas](docs/ATLAS.md) |
 | Adaptar por edad y accesibilidad | [♿ Accesibilidad y edades](docs/ACCESIBILIDAD-Y-EDADES.md) |
 | Ética, consentimiento y comunidades | [🤝 Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
 | Dudas | [❓ Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) · [📚 Glosario](docs/GLOSARIO.md) |
@@ -460,9 +468,12 @@ flowchart LR
     F --> G[7 Publicar y registrar]
 ```
 
-| Estado | Condición para entrar | Quién lo decide |
+El programa define [12 estados](ESTADOS.md); este resumen agrupa el ciclo en cuatro etapas.
+
+| Etapa | Condición para entrar | Quién lo decide |
 |---|---|---|
 | planificada | Existe la ficha con título y resultado esperado | Catálogo |
+| en investigación / en desarrollo | Se reúnen fuentes y se redacta | Autoría |
 | borrador | Hay contenido escrito que cumple la estructura | Autoría |
 | revisada | Hablantes y especialistas la revisaron y se declararon las incertidumbres | Revisión externa |
 | publicada | Pasa el estándar, los validadores y la revisión visual | Validadores + responsables |
@@ -479,26 +490,23 @@ Esta es la plantilla que debe cumplir toda clase **desarrollada**. Se deriva del
 
 ![Ciclo](../assets/flujo-clase.svg)
 
-## Secciones obligatorias
+## Los 40 elementos (cuando correspondan a la lengua y al tema)
 
-| # | Sección | Contenido mínimo |
-|---|---|---|
-| 1 | Datos | ID, bloque, estado, versión, autoría y revisión |
-| 2 | Objetivo y prerrequisitos | Qué se logra y qué se necesita antes |
-| 3 | Definición simple y formal | Dos niveles de explicación |
-| 4 | Desarrollo | Fundamentos con ≥ 5.000 palabras sustantivas en total |
-| 5 | Ejemplos graduados | Originales, de simple a complejo |
-| 6 | Errores frecuentes y comparación | Con otras lenguas y variedades |
-| 7 | Diagramas | Hasta 3 SVG originales, solo cuando aportan |
-| 8 | Ejercicios resueltos | Al menos 5, con criterios |
-| 9 | Audio o video | Propio o autorizado, con **transcripción y velocidad**; en lenguas de señas, video visogestual |
-| 10 | Prácticas autónomas | Con rúbrica |
-| 11 | Edades y accesibilidad | Actividades adaptadas ([detalle](ACCESIBILIDAD-Y-EDADES.md)) |
-| 12 | Evaluación | Por destreza, con criterios |
-| 13 | Glosario | Simple y formal |
-| 14 | Fuentes | Trazables, con licencia y edición; nada inventado |
-| 15 | Incertidumbres | Lo que no se pudo verificar |
-| 16 | Conexiones y navegación | Anterior, siguiente, bloque, rutas |
+No se añaden secciones artificiales: cada elemento aparece **si el tema lo requiere**.
+
+| Grupo | Elementos |
+|---|---|
+| Ubicación (1–5) | 1 Identificación · 2 Título · 3 Ubicación dentro del bloque · 4 Nivel · 5 Prerrequisitos |
+| Intención (6–9) | 6 Objetivos · 7 Motivación · 8 Introducción · 9 Contexto histórico |
+| Explicación (10–14) | 10 Definiciones simples · 11 Definiciones formales · 12 Fundamentos · 13 Explicaciones progresivas · 14 Terminología especializada |
+| Ejemplos (15–19) | 15 Básicos · 16 Intermedios · 17 Avanzados · 18 De aplicación real · 19 Comparaciones |
+| Recursos (20–23) | 20 Diagramas (≥ 3 recursos visuales cuando es natural) · 21 Tablas · 22 Representaciones fonéticas · 23 Audio o video |
+| Corrección y práctica (24–30) | 24 Errores frecuentes · 25 Estrategias de corrección · 26 Actividades · 27 Ejercicios resueltos (≥ 5, paso a paso) · 28 Ejercicios propuestos · 29 Soluciones explicadas · 30 Casos de estudio |
+| Evaluación (31–32) | 31 Formativa · 32 De competencias |
+| Cierre (33–36) | 33 Glosario · 34 Conclusiones · 35 Bibliografía · 36 Fuentes verificadas |
+| Conexiones (37–40) | 37 Clases anteriores · 38 Clases posteriores · 39 Aplicaciones profesionales · 40 Recursos para profundizar |
+
+La extensión de **5.000 palabras sustantivas** cuenta solo contenido educativo: no metadatos, índices, referencias ni relleno.
 
 ## Reglas
 
@@ -515,57 +523,35 @@ Esta es la plantilla que debe cumplir toda clase **desarrollada**. Se deriva del
 - [Plantilla de guía de bloque](plantillas/PLANTILLA-GUIA-BLOQUE.md)
 """, 'assets/flujo-clase.svg')
 
-    write('docs/plantillas/PLANTILLA-CLASE.md', """# [Título de la clase]
+    write('docs/plantillas/PLANTILLA-CLASE.md', "# [Título de la clase]\n\nID: `<bloque>-<NNN>` · Estado: en desarrollo · Versión: 0.0.0 · Autoría: … · Revisión: pendiente\n\n" + "\n".join(f"## {i}. {t}" for i, t in enumerate(['Identificación y ubicación (bloque, nivel)', 'Prerrequisitos y objetivos', 'Motivación e introducción', 'Contexto histórico (si corresponde)', 'Definiciones simples y formales', 'Fundamentos y explicaciones progresivas', 'Terminología especializada', 'Ejemplos básicos, intermedios, avanzados y de aplicación real', 'Comparaciones', 'Diagramas, tablas y representaciones fonéticas', 'Audio o video (fuente, licencia, transcripción, velocidad)', 'Errores frecuentes y estrategias de corrección', 'Actividades', 'Ejercicios resueltos (≥ 5, paso a paso)', 'Ejercicios propuestos y soluciones explicadas', 'Casos de estudio', 'Evaluación formativa y de competencias', 'Glosario', 'Conclusiones', 'Bibliografía y fuentes verificadas', 'Conexión con clases anteriores y posteriores', 'Aplicaciones profesionales y recursos para profundizar', 'Incertidumbres declaradas'], 1)) + "\n")
+    write('docs/plantillas/PLANTILLA-GUIA-BLOQUE.md', "# [Título del bloque]\n\nCódigo: `<bloque>` · Estado: en desarrollo · Revisión: pendiente\n\nExtensión mínima: 5.000 palabras útiles, sin repetir el contenido de las clases.\n\n" + "\n".join(f"## {i}. {t}" for i, t in enumerate(['Introducción', 'Descripción', 'Motivación', 'Objetivos', 'Competencias', 'Prerrequisitos', 'Mapa de conocimientos', 'Clases', 'Recursos educativos', 'Actividades integradoras', 'Evaluaciones', 'Proyecto práctico', 'Glosario', 'Bibliografía', 'Relaciones con otros bloques', 'Rutas profesionales asociadas'], 1)) + "\n")
 
-ID: `<bloque>-<NNN>` · Estado: borrador · Versión: 0.0.0 · Autoría: … · Revisión: pendiente
-
-## 1. Objetivo y prerrequisitos
-## 2. Definición simple y definición formal
-## 3. Desarrollo (≥ 5.000 palabras sustantivas)
-## 4. Ejemplos graduados
-## 5. Errores frecuentes y comparación interlingüística
-## 6. Diagramas (hasta 3 SVG originales, si aportan)
-## 7. Ejercicios resueltos (≥ 5, con criterios)
-## 8. Audio o video (fuente, licencia, transcripción, velocidad)
-## 9. Prácticas autónomas y rúbrica
-## 10. Actividades por edad y accesibilidad
-## 11. Evaluación por destreza
-## 12. Glosario simple y formal
-## 13. Fuentes trazables (autor, edición, URL, licencia, fecha de consulta)
-## 14. Incertidumbres y pendientes de revisión
-## 15. Navegación (anterior · bloque · siguiente)
-""")
-    write('docs/plantillas/PLANTILLA-GUIA-BLOQUE.md', """# [Título del bloque]
-
-Código: `<bloque>` · Estado: borrador · Revisión: pendiente
-
-## 1. Objetivo del bloque y a quién sirve
-## 2. Mapa de clases y progresión (sin repetir el contenido de las clases; ≥ 5.000 palabras)
-## 3. Particularidades de la lengua: escritura o señas, sonidos, variedades, registros
-## 4. Evaluación del bloque por destreza
-## 5. Materiales, audio y corpus con licencia
-## 6. Rutas en las que participa
-## 7. Fuentes e incertidumbres
-## 8. Navegación
-""")
-
+    ST12 = [('planificada', 'Ficha con título y resultado esperado; **no es una clase**', N_ROWS), ('en investigación', 'Se reúnen y verifican fuentes y datos de la lengua', 0), ('en desarrollo', 'Se redacta el contenido', 0), ('borrador', 'Contenido completo según la estructura, sin revisión externa', 0), ('pendiente de revisión', 'Entregada a revisores; sin dictamen', 0), ('revisada técnicamente', 'Formato, enlaces, licencias, accesibilidad y validadores', 0), ('revisada lingüísticamente', 'Hablantes y lingüistas; incertidumbres declaradas', 0), ('revisada pedagógicamente', 'Docentes: progresión, ejercicios, evaluación', 0), ('validada', 'Las tres revisiones aprobadas', 0), ('completa', 'Cumple toda la estructura y el estándar de extensión', 0), ('publicada', 'Disponible en el visor y en la documentación', 0), ('requiere actualización', 'Publicada con fuentes, normas o contenido por renovar', 0)]
+    tabla12 = '\n'.join(f'| {i+1} | {a} | {b} | {c} |' for i, (a, b, c) in enumerate(ST12))
     doc('docs/ESTADOS.md', 'Estados: qué es real y qué es plan', f"""
 ![Estados](../assets/estados.svg)
 
-## Estados de una clase
+## Los 12 estados de una clase
 
-| Estado | Significado | Clases hoy |
+| # | Estado | Significado | Clases hoy |
+|---:|---|---|---:|
+{tabla12}
+
+El diagrama resume el ciclo en cuatro etapas: **planificada → borrador → revisada → publicada**. «Revisada» agrupa los tres estados de revisión (técnica, lingüística y pedagógica) y «publicada» exige además estar *validada* y *completa*.
+
+## Estados de una lengua
+
+| Registro | Significado | Lenguas hoy |
 |---|---|---:|
-| planificada | Ficha con título y resultado esperado; **no es una clase** | {n(N_ROWS)} |
-| borrador | Contenido escrito, sin revisión externa | 0 |
-| revisada | Revisada por hablantes y lingüistas, con incertidumbres declaradas | 0 |
-| publicada | Cumple el estándar y pasa validadores y revisión visual | 0 |
+| Itinerario desarrollado | Sus clases están desarrolladas y revisadas | 0 |
+| Itinerario planificado | Tiene bloques y fichas en el catálogo | {N_LANGS} |
+| Solo atlas | Registrada sin itinerario ni datos verificados ([Atlas](ATLAS.md)) | {N_ATLAS_LANG} (+ {N_ATLAS_GRP} grupos) |
 
 ## Estados de los componentes
 
 | Componente | Estado |
 |---|---|
-| Catálogo y fichas | Existe |
+| Catálogo, fichas y atlas (solo nombres) | Existe |
 | Navegación anterior / siguiente | Existe |
 | Visor offline (filtro de catálogo) | Existe |
 | Validador y CI | Existe |
@@ -574,7 +560,7 @@ Código: `<bloque>` · Estado: borrador · Revisión: pendiente
 | Fuentes verificadas | **Ninguna** consultada |
 | Revisión externa | **Pendiente** |
 
-El catálogo trae a las {n(N_ROWS)} fichas como `planificada`; el validador rechaza cualquier otro estado hasta que existan los criterios para otorgarlo.
+El catálogo trae las {n(N_ROWS)} fichas como `planificada`. Panel numérico completo: [STATUS](../STATUS.md).
 """, 'assets/estados.svg')
 
     doc('docs/HERRAMIENTAS.md', 'Herramientas de estudio', """
@@ -615,8 +601,9 @@ Esta tabla declara **qué existe y qué no**. Ninguna herramienta marcada ❌ es
 | 3 | Cantidad de clases por bloque | {n(N_ROWS)} fichas ({N_CORE_ROWS} núcleo, {n(N_LANG_ROWS)} lenguas) | Pendiente |
 | 4 | Estándar pedagógico | 5.000 palabras por clase y guía, ≥ 5 ejercicios resueltos, audio con transcripción | Pendiente |
 | 5 | Rutas | [10 rutas](RUTAS.md) | Pendiente |
-| 6 | Licencia del contenido | CC BY-SA 4.0 (elegida provisionalmente) | Pendiente |
-| 7 | Lote piloto | Propuesta: `core-01` (9 clases) y un itinerario completo a decidir | Pendiente |
+| 6 | Licencias | Hoy CC BY-SA 4.0 para todo (provisional). El prompt propone MIT para código y licencia educativa para contenido | Pendiente |
+| 7 | Ampliación del alcance | [{N_ATLAS_LANG} lenguas solo en atlas](ATLAS.md), los 32 roles del prompt y bloques faltantes ([cotejo](ALCANCE-AMPLIADO.md)) | Pendiente |
+| 8 | Lote piloto | Propuesta: `core-01` (9 clases) y un itinerario completo a decidir | Pendiente |
 
 ## Dimensión del esfuerzo
 
@@ -624,6 +611,7 @@ A 5.000 palabras por clase, {n(N_ROWS)} clases suman unas **{n(N_ROWS*5000)} pal
 
 ## Diferencias y límites conocidos (transparencia)
 
+- **Prompt maestro ampliado:** el vigente pide más de lo catalogado ({N_ATLAS_LANG} lenguas adicionales, 12 estados, roles, certificaciones, agentes…). Ver [Alcance ampliado](ALCANCE-AMPLIADO.md).
 - **Alcance previo no recuperado:** no se encontró el texto exacto de la propuesta anterior. Lista de lenguas, cifras y estructura son una **reconstrucción**. Si dispones de la propuesta original, debe cotejarse; las diferencias se reportarán y **no se borrará ninguna clase**.
 - **Títulos con plantilla:** en los 33 itinerarios, los títulos de clase siguen una plantilla común y no reflejan aún la realidad de cada lengua (por ejemplo, «sistema de escritura o señas» aparece también en Inglés). Deben adaptarse por lengua en la investigación previa, **sin cambiar IDs**: si cambia el orden o el alcance se registra una migración.
 - **Fuentes:** la lista de [fuentes candidatas](FUENTES.md) **no fue consultada**.
@@ -710,6 +698,104 @@ Ninguna comunidad ni persona hablante ha revisado este programa. Hasta entonces,
 
     doc('docs/RUTAS.md', 'Rutas profesionales y personales', rutas_doc())
 
+
+    # --- Atlas
+    def atl_table():
+        out = ['| Lengua | Grupo del prompt maestro | Tipo | Registro |', '|---|---|---|---|']
+        for a in ATLAS_ONLY: out.append(f"| {a['name']} | {a['group']} | {a['tipo']} | solo atlas |")
+        return '\n'.join(out)
+    doc('docs/ATLAS.md', 'Atlas lingüístico mundial', f"""
+El atlas distingue tres registros, como exige el [prompt maestro](../PROMPT-MAESTRO.md):
+
+| Registro | Significado | Cantidad hoy |
+|---|---|---:|
+| Itinerario desarrollado | Itinerario con clases desarrolladas y revisadas | 0 |
+| Itinerario planificado | Los {N_LANGS} itinerarios del catálogo ([lista](../curriculum/INDEX.md)) | {N_LANGS} |
+| Solo atlas | Lenguas mencionadas en el prompt maestro, **sin itinerario** | {N_ATLAS_LANG} (+ {N_ATLAS_GRP} grupos por especificar) |
+
+> [!WARNING]
+> El atlas contiene hoy **solo nombres y grupos**. Autodenominación, identificadores, familia, hablantes, vitalidad, escritura, recursos y mapas **no están cargados** y no se inventarán: cada dato exige fuente verificada (Glottolog, WALS, UNESCO, etc.). Los asteriscos del prompt («otras variedades», «otras lenguas originarias») se registran como *grupos por especificar*, no como lenguas.
+
+Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es ampliable y no tiene máximo.
+
+## Lenguas registradas solo en el atlas
+
+{atl_table()}
+""")
+
+    # --- Alcance ampliado
+    AL = [
+     ('6-7', 'Catálogo de idiomas y atlas', 'Parcial', f'{N_LANGS} itinerarios + {ATXT} solo en el atlas, con nombre y grupo ([Atlas](ATLAS.md)). Faltan los campos del §7, mapas, árboles y líneas de tiempo.'),
+     ('8', 'Niveles pre-A1 a C2 y especialización posterior', 'Parcial', '6 bloques por lengua con nombres propuestos; no hay bloque explícito pre-A1 ni de «especialización posterior» por idioma. La correspondencia con el MCER está por validar.'),
+     ('9', 'Contenidos por idioma (pronunciación, gramática, léxico, comunicación, cultura)', 'Parcial', 'Los títulos por idioma siguen una plantilla genérica; hay que adaptarlos lengua por lengua.'),
+     ('10', 'Lingüística general (más de 40 disciplinas)', 'Parcial', 'El núcleo tiene 99 fichas. Sin ficha propia: semiótica, gramática generativa, lingüística forense, lingüística clínica, onomástica, toponimia, filosofía del lenguaje, entre otras.'),
+     ('11', 'Historia y evolución del lenguaje', 'Parcial', 'Cubiertos escrituras, cambio, contacto y lenguas en peligro. Sin ficha: origen del lenguaje, pidgins y criollas, colonialismo, lenguaje en Internet.'),
+     ('12-13', 'Poliglotismo, neurociencia y psicología del aprendizaje', 'Parcial', 'Hay fichas de adquisición, memoria, práctica espaciada, transferencia y estrategias poliglotas. Sin ficha: cambio de código, intercomprensión, hiperpoliglotismo, ansiedad lingüística, neuromitos.'),
+     ('14', 'Metodologías de enseñanza comparadas (23)', 'Pendiente', 'No hay bloque de metodologías.'),
+     ('15', 'Comparación transversal por situación comunicativa', 'Parcial', 'Solo `core-03-010` Gramática comparada. Falta la dimensión transversal.'),
+     ('16', 'Traducción e interpretación (bloques completos)', 'Parcial', 'Cuatro fichas sueltas (`core-05-009`, `core-08-011`, `core-09-008`, `core-10-009`). Faltan jurídica, médica, audiovisual, localización, CAT, posedición, entre otras.'),
+     ('17', 'Idiomas aplicados a 38 profesiones', 'Pendiente', 'Solo existe `core-10` (10 fichas).'),
+     ('18', 'Ruta integral de inglés para tecnología', 'Parcial', 'Ruta propuesta en [Rutas](RUTAS.md) con `en-01` a `en-06`; faltan clases específicas (Git, PR, code review, DevOps, papers…).'),
+     ('19', 'Certificaciones lingüísticas (24)', 'Pendiente', 'Sin documento de certificaciones; ninguna fuente oficial consultada.'),
+     ('20', 'IA y lenguaje', 'Parcial', 'Fichas `core-08-010`, `core-08-013` y `core-09`. Faltan tokenización, embeddings, RAG, sesgos, entre otras.'),
+     ('21', 'Herramientas y aplicaciones', 'Parcial', 'Solo el visor del catálogo. Ver [Herramientas](HERRAMIENTAS.md).'),
+     ('22', 'Datos, corpus y recursos', 'Pendiente', 'No existe arquitectura de corpus ni registro de procedencia y licencias.'),
+     ('23', 'Estándar de clase de 40 elementos', 'Actualizado', 'La [estructura de clase](ESTRUCTURA-DE-CLASE.md) ya recoge los 40 elementos del prompt.'),
+     ('24', 'Estándar de bloque de 16 elementos', 'Actualizado', 'La [plantilla de guía](plantillas/PLANTILLA-GUIA-BLOQUE.md) ya recoge los 16 elementos.'),
+     ('25', 'Numeración independiente y tamaño variable', 'Cubierto', 'Cada bloque empieza en 001 y su tamaño varía. No hay migraciones registradas todavía.'),
+     ('26', 'Glosarios (10 tipos)', 'Parcial', 'Solo el [glosario general](GLOSARIO.md) con 6 términos.'),
+     ('27', 'Roles y rutas (32 roles, 14 campos cada una)', 'Parcial', f'10 rutas con bloques concretos ([Rutas](RUTAS.md)). El prompt lista 32 roles: faltan los no cubiertos y los campos de competencias, proyectos, certificaciones, salidas y duración.'),
+     ('28', 'Investigación científica', 'Parcial', 'Fichas `core-08` y `core-10-006/007`. Faltan tesis, revisión por pares, ciencia abierta, entre otras.'),
+     ('29', 'Lenguas indígenas y preservación', 'Parcial', 'Itinerarios de 4 lenguas y fichas `core-07`. Kawésqar y yagán están solo en el atlas; falta un bloque de preservación.'),
+     ('30', 'Arquitectura del repositorio', 'Parcial', 'Existen `catalog/`, `curriculum/`, `docs/`, `scripts/`, `assets/`. Las demás carpetas del prompt son orientativas y no se crean vacías (§32).'),
+     ('31', 'Sistema agéntico (agentes, skills, harness)', 'Pendiente', 'No existen `agents/`, `skills/` ni `harness/`.'),
+     ('32', 'Estados y registro de avance', 'Cubierto', '12 estados definidos ([Estados](ESTADOS.md)) y panel en [STATUS](../STATUS.md).'),
+     ('33', 'Recursos visuales pedagógicos', 'Parcial', 'Hay 5 SVG de documentación; ninguno pedagógico de lengua.'),
+     ('34', 'Formatos', 'Parcial', 'Existen Markdown, HTML, JSON, CSV y SVG. Faltan PDF, audio, notebooks y versión imprimible.'),
+     ('35', 'Fuentes científicas', 'Pendiente', 'Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras.'),
+     ('36', 'Integración con otros programas', 'Pendiente', 'Sin referencias a otros programas; se enlazará solo tras verificarlos.'),
+     ('37', 'Validaciones (23 comprobaciones)', 'Parcial', 'Hoy valida IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad.'),
+     ('38', 'Licencias', 'Divergencia', 'El repositorio usa CC BY-SA 4.0 para todo, elegida provisionalmente. El prompt propone MIT para código y licencia educativa para contenido, por decisión del propietario. Ver [Aprobación](APROBACION.md).'),
+     ('39', 'Metodología de implementación', 'Divergencia', 'El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**; esa instrucción prevalece.'),
+     ('40', 'Versionado y registros', 'Cubierto', 'Existen `VERSION`, [CHANGELOG](../CHANGELOG.md), [ROADMAP](../ROADMAP.md), [STATUS](../STATUS.md) y [DECISIONES](DECISIONES.md).'),
+    ]
+    al_rows = '\n'.join(f'| §{a} | {b} | **{c}** | {d} |' for a, b, c, d in AL)
+    doc('docs/ALCANCE-AMPLIADO.md', 'Alcance ampliado: cotejo con el prompt maestro', f"""
+El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálogo reconstruido. Esta página compara cada sección con lo que existe. **No se borró nada**; las diferencias son trabajo pendiente o decisiones por tomar.
+
+| Sección | Qué pide | Estado | Observación |
+|---|---|---|---|
+{al_rows}
+
+## Resumen
+
+| Estado | Secciones |
+|---|---:|
+| Cubierto | {sum(1 for a in AL if a[2]=='Cubierto')} |
+| Actualizado en este lote | {sum(1 for a in AL if a[2]=='Actualizado')} |
+| Parcial | {sum(1 for a in AL if a[2]=='Parcial')} |
+| Pendiente | {sum(1 for a in AL if a[2]=='Pendiente')} |
+| Divergencia por decidir | {sum(1 for a in AL if a[2]=='Divergencia')} |
+
+## Cómo se incorporará lo que falta
+
+Sin renumerar ni borrar: nuevos bloques con IDs nuevos, migraciones explícitas cuando algo cambie de lugar y aprobación previa de la propietaria o el propietario. Las fichas del catálogo no se amplían con archivos vacíos (§32); lo faltante se propone en [Aprobación](APROBACION.md).
+""")
+
+    # --- Decisiones
+    doc('docs/DECISIONES.md', 'Registro de decisiones', f"""
+| ID | Fecha | Decisión | Origen | Estado |
+|---|---|---|---|---|
+| D-001 | 2026-12-28 | Repositorio público en GitHub, con `main` validado por CI | Propietario | Aplicada |
+| D-002 | 2026-12-28 | Licencia CC BY-SA 4.0 para todo el repositorio | Asistente (provisional) | **Por confirmar** |
+| D-003 | 2026-12-28 | Publicación del visor con GitHub Pages | Propietario | Aplicada |
+| D-004 | 2026-12-28 | No desarrollar clases hasta aprobar el programa | Propietario | Vigente |
+| D-005 | 2026-12-28 | El prompt maestro ampliado reemplaza al resumido; el anterior queda en `docs/historico/` | Propietario | Aplicada |
+| D-006 | 2026-12-28 | Doce estados de clase, según el prompt maestro | Prompt maestro | Aplicada |
+| D-007 | 2026-12-28 | Atlas con tres registros: desarrollado, planificado y solo atlas | Prompt maestro | Aplicada (solo nombres) |
+| D-008 | 2026-12-28 | Documentación y navegación generadas desde `catalog/` con `scripts/build_docs.py` | Asistente | Aplicada |
+""")
+
     # docs/README índice
     doc('docs/README.md', 'Documentación', """
 | Documento | Para qué sirve |
@@ -722,6 +808,10 @@ Ninguna comunidad ni persona hablante ha revisado este programa. Hasta entonces,
 | [Estado actual](ESTADO.md) | Resumen del avance |
 | [Herramientas](HERRAMIENTAS.md) | Qué existe y qué no |
 | [Aprobación](APROBACION.md) | Decisiones pendientes y límites conocidos |
+| [Alcance ampliado](ALCANCE-AMPLIADO.md) | Cotejo con el prompt maestro vigente |
+| [Atlas](ATLAS.md) | Lenguas planificadas y registradas solo en el atlas |
+| [Decisiones](DECISIONES.md) | Registro de decisiones |
+| [STATUS](../STATUS.md) | Panel de métricas |
 | [Rutas](RUTAS.md) | Recorridos con bloques concretos |
 | [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md) | Adaptaciones |
 | [Ética y comunidades](ETICA-Y-COMUNIDADES.md) | Consentimiento y autoridad comunitaria |
@@ -743,6 +833,47 @@ Ninguna comunidad ni persona hablante ha revisado este programa. Hasta entonces,
         if name == 'ESTADO':
             extra = f"\n\n<!-- extra:inicio -->\n| Indicador | Valor |\n|---|---:|\n| Itinerarios de lengua | {N_LANGS} |\n| Bloques | {N_BLOCKS} |\n| Clases planificadas | {n(N_ROWS)} |\n| Borrador | 0 |\n| Revisadas | 0 |\n| Publicadas | 0 |\n\nVersión {VERSION}. Más en [Estados](ESTADOS.md) y [Aprobación](APROBACION.md).\n<!-- extra:fin -->\n"
         write(f, header(f, title) + txt.strip('\n') + extra + footer(f))
+
+
+    write('STATUS.md', f"""# STATUS — Programa Integral de Poliglotismo y Lingüística
+
+Versión {VERSION} · 2026-12-28 · generado desde `catalog/`. [Estados](docs/ESTADOS.md) · [Aprobación](docs/APROBACION.md)
+
+| Indicador | Valor |
+|---|---:|
+| Itinerarios de lengua planificados | {N_LANGS} |
+| Lenguas solo en el atlas | {N_ATLAS_LANG} (+ {N_ATLAS_GRP} grupos por especificar) |
+| Idiomas documentados (con datos verificados) | 0 |
+| Idiomas desarrollados | 0 |
+| Bloques planificados | {N_BLOCKS} |
+| Bloques desarrollados | 0 |
+| Clases planificadas | {n(N_ROWS)} |
+| Clases completas | 0 |
+| Clases en desarrollo o borrador | 0 |
+| Recursos visuales pedagógicos | 0 |
+| Recursos de audio | 0 |
+| Ejercicios | 0 |
+| Evaluaciones | 0 |
+| Glosarios | 1 (6 términos) |
+| Proyectos | 0 |
+| Fuentes verificadas | 0 |
+| Avance de contenido | 0 % |
+
+**Avance de contenido 0 %:** la estructura está catalogada, pero ninguna clase tiene contenido educativo.
+
+## Errores y límites conocidos
+
+- Títulos de clase de los {N_LANGS} itinerarios con plantilla genérica.
+- Alcance previo no recuperado; [cotejo con el prompt vigente](docs/ALCANCE-AMPLIADO.md).
+- Licencia provisional.
+- Sin revisión de hablantes ni de comunidades.
+
+## Próximas tareas
+
+1. Revisión y aprobación del programa ([Aprobación](docs/APROBACION.md)).
+2. Decidir licencias y lote piloto.
+3. Cargar datos verificados del atlas para el piloto.
+""")
 
     write('CONTRIBUTING.md', f"""# Contribuir
 
