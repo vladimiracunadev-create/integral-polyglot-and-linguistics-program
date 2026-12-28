@@ -13,6 +13,7 @@ Versión 0.1.0 · 2026-12-28 · generado desde `catalog/`. [Estados](docs/ESTADO
 | Clases planificadas | 2.105 |
 | Clases completas | 0 |
 | Clases en desarrollo o borrador | 0 |
+| Pruebas automáticas | 16 |
 | Recursos visuales pedagógicos | 0 |
 | Recursos de audio | 0 |
 | Ejercicios | 0 |

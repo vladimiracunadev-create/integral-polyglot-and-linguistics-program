@@ -18,7 +18,7 @@ Esta tabla declara **qué existe y qué no**. Ninguna herramienta marcada ❌ es
 
 | Herramienta | Para qué serviría | Estado |
 |---|---|---|
-| Visor del catálogo (`index.html`) | Explorar bloques y fichas, con filtro por idioma | ✅ Existe |
+| Visor del catálogo (`index.html`) | Buscar y filtrar bloques y fichas, ver atlas, roles y certificaciones | ✅ Existe |
 | Validador (`scripts/validate.py`) | Comprobar estructura, enlaces y cifras | ✅ Existe |
 | Lector de clases | Leer clases y seguir la navegación | ❌ Planificada |
 | Diccionario multilingüe offline | Consulta con licencias de datos claras | ❌ Planificada |

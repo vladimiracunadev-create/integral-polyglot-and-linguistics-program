@@ -26,6 +26,10 @@
 | [Aprobación](APROBACION.md) | Decisiones pendientes y límites conocidos |
 | [Alcance ampliado](ALCANCE-AMPLIADO.md) | Cotejo con el prompt maestro vigente |
 | [Atlas](ATLAS.md) | Lenguas planificadas y registradas solo en el atlas |
+| [Roles](ROLES.md) | Los 32 roles del prompt y su estado |
+| [Certificaciones](CERTIFICACIONES.md) | Las 24 certificaciones del prompt, sin datos verificados |
+| [Propuesta de bloques](PROPUESTA-BLOQUES.md) | Bloques nuevos sugeridos, sin crear |
+| [Arquitectura](ARQUITECTURA.md) | Carpetas y flujo de datos |
 | [Decisiones](DECISIONES.md) | Registro de decisiones |
 | [STATUS](../STATUS.md) | Panel de métricas |
 | [Rutas](RUTAS.md) | Recorridos con bloques concretos |

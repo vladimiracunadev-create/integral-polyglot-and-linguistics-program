@@ -8,3 +8,7 @@
 - Navegación anterior/siguiente en fichas y bloques; página por itinerario.
 - Diagramas SVG generados desde el catálogo.
 - Licencia CC BY-SA 4.0 (provisional).
+- Prompt maestro ampliado, atlas (solo nombres), 12 estados, STATUS y registro de decisiones.
+- Catálogos de 32 roles y 24 certificaciones (sin datos verificados) y propuesta de bloques nuevos (sin crear).
+- Visor offline con búsqueda sin tildes, filtros por itinerario y nivel, atlas, roles y certificaciones.
+- Pruebas unitarias (`tests/`) integradas en la CI.

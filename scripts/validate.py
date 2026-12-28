@@ -30,7 +30,11 @@ assert {a['code'] for a in atlas if a['code']} == {l['code'] for l in langs}, 'a
 names = [a['name'] for a in atlas]; assert len(names) == len(set(names)), 'nombres duplicados en el atlas'
 assert all(a['registro'] in ('itinerario desarrollado', 'itinerario planificado', 'solo atlas') for a in atlas)
 assert all(a['registro'] != 'solo atlas' or a['code'] is None for a in atlas)
-for f in ['STATUS.md', 'PROMPT-MAESTRO.md', 'docs/ATLAS.md', 'docs/ALCANCE-AMPLIADO.md', 'docs/DECISIONES.md']: assert (r/f).is_file(), f
+roles = json.loads((r/'catalog/roles.json').read_text()); certs = json.loads((r/'catalog/certificaciones.json').read_text())
+assert len({x['rol'] for x in roles}) == len(roles) == 32, 'roles'
+assert len({x['nombre'] for x in certs}) == len(certs), 'certificaciones duplicadas'
+assert all(x['fuente_oficial'] or x['estado'] == 'por verificar con fuente oficial' for x in certs), 'certificación con datos sin fuente'
+for f in ['docs/ROLES.md', 'docs/CERTIFICACIONES.md', 'docs/PROPUESTA-BLOQUES.md', 'docs/ARQUITECTURA.md', 'STATUS.md', 'PROMPT-MAESTRO.md', 'docs/ATLAS.md', 'docs/ALCANCE-AMPLIADO.md', 'docs/DECISIONES.md']: assert (r/f).is_file(), f
 # SVG y enlaces relativos
 for s in ['portada', 'estructura', 'flujo-clase', 'estados', 'niveles']: assert (r/f'assets/{s}.svg').is_file(), s
 broken = []

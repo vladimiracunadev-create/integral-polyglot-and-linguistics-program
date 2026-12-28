@@ -24,20 +24,20 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 | §10 | Lingüística general (más de 40 disciplinas) | **Parcial** | El núcleo tiene 99 fichas. Sin ficha propia: semiótica, gramática generativa, lingüística forense, lingüística clínica, onomástica, toponimia, filosofía del lenguaje, entre otras. |
 | §11 | Historia y evolución del lenguaje | **Parcial** | Cubiertos escrituras, cambio, contacto y lenguas en peligro. Sin ficha: origen del lenguaje, pidgins y criollas, colonialismo, lenguaje en Internet. |
 | §12-13 | Poliglotismo, neurociencia y psicología del aprendizaje | **Parcial** | Hay fichas de adquisición, memoria, práctica espaciada, transferencia y estrategias poliglotas. Sin ficha: cambio de código, intercomprensión, hiperpoliglotismo, ansiedad lingüística, neuromitos. |
-| §14 | Metodologías de enseñanza comparadas (23) | **Pendiente** | No hay bloque de metodologías. |
+| §14 | Metodologías de enseñanza comparadas (23) | **Pendiente** | No hay bloque; propuesto como `core-11` en [Propuesta de bloques](PROPUESTA-BLOQUES.md). |
 | §15 | Comparación transversal por situación comunicativa | **Parcial** | Solo `core-03-010` Gramática comparada. Falta la dimensión transversal. |
 | §16 | Traducción e interpretación (bloques completos) | **Parcial** | Cuatro fichas sueltas (`core-05-009`, `core-08-011`, `core-09-008`, `core-10-009`). Faltan jurídica, médica, audiovisual, localización, CAT, posedición, entre otras. |
 | §17 | Idiomas aplicados a 38 profesiones | **Pendiente** | Solo existe `core-10` (10 fichas). |
 | §18 | Ruta integral de inglés para tecnología | **Parcial** | Ruta propuesta en [Rutas](RUTAS.md) con `en-01` a `en-06`; faltan clases específicas (Git, PR, code review, DevOps, papers…). |
-| §19 | Certificaciones lingüísticas (24) | **Pendiente** | Sin documento de certificaciones; ninguna fuente oficial consultada. |
+| §19 | Certificaciones lingüísticas (24) | **Parcial** | Lista de 24 en [Certificaciones](CERTIFICACIONES.md), sin datos verificados. |
 | §20 | IA y lenguaje | **Parcial** | Fichas `core-08-010`, `core-08-013` y `core-09`. Faltan tokenización, embeddings, RAG, sesgos, entre otras. |
-| §21 | Herramientas y aplicaciones | **Parcial** | Solo el visor del catálogo. Ver [Herramientas](HERRAMIENTAS.md). |
+| §21 | Herramientas y aplicaciones | **Parcial** | Solo el visor del catálogo (búsqueda, filtros, atlas, roles y certificaciones). Ver [Herramientas](HERRAMIENTAS.md). |
 | §22 | Datos, corpus y recursos | **Pendiente** | No existe arquitectura de corpus ni registro de procedencia y licencias. |
 | §23 | Estándar de clase de 40 elementos | **Actualizado** | La [estructura de clase](ESTRUCTURA-DE-CLASE.md) ya recoge los 40 elementos del prompt. |
 | §24 | Estándar de bloque de 16 elementos | **Actualizado** | La [plantilla de guía](plantillas/PLANTILLA-GUIA-BLOQUE.md) ya recoge los 16 elementos. |
 | §25 | Numeración independiente y tamaño variable | **Cubierto** | Cada bloque empieza en 001 y su tamaño varía. No hay migraciones registradas todavía. |
 | §26 | Glosarios (10 tipos) | **Parcial** | Solo el [glosario general](GLOSARIO.md) con 6 términos. |
-| §27 | Roles y rutas (32 roles, 14 campos cada una) | **Parcial** | 10 rutas con bloques concretos ([Rutas](RUTAS.md)). El prompt lista 32 roles: faltan los no cubiertos y los campos de competencias, proyectos, certificaciones, salidas y duración. |
+| §27 | Roles y rutas (32 roles, 14 campos cada una) | **Parcial** | 10 rutas ([Rutas](RUTAS.md)) y los 32 roles registrados ([Roles](ROLES.md)); faltan los campos de competencias, proyectos, certificaciones, salidas y duración. |
 | §28 | Investigación científica | **Parcial** | Fichas `core-08` y `core-10-006/007`. Faltan tesis, revisión por pares, ciencia abierta, entre otras. |
 | §29 | Lenguas indígenas y preservación | **Parcial** | Itinerarios de 4 lenguas y fichas `core-07`. Kawésqar y yagán están solo en el atlas; falta un bloque de preservación. |
 | §30 | Arquitectura del repositorio | **Parcial** | Existen `catalog/`, `curriculum/`, `docs/`, `scripts/`, `assets/`. Las demás carpetas del prompt son orientativas y no se crean vacías (§32). |
@@ -47,7 +47,7 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 | §34 | Formatos | **Parcial** | Existen Markdown, HTML, JSON, CSV y SVG. Faltan PDF, audio, notebooks y versión imprimible. |
 | §35 | Fuentes científicas | **Pendiente** | Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras. |
 | §36 | Integración con otros programas | **Pendiente** | Sin referencias a otros programas; se enlazará solo tras verificarlos. |
-| §37 | Validaciones (23 comprobaciones) | **Parcial** | Hoy valida IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad. |
+| §37 | Validaciones (23 comprobaciones) | **Parcial** | Hay 16 pruebas unitarias en `tests/` y el validador comprueba IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad. |
 | §38 | Licencias | **Divergencia** | El repositorio usa CC BY-SA 4.0 para todo, elegida provisionalmente. El prompt propone MIT para código y licencia educativa para contenido, por decisión del propietario. Ver [Aprobación](APROBACION.md). |
 | §39 | Metodología de implementación | **Divergencia** | El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**; esa instrucción prevalece. |
 | §40 | Versionado y registros | **Cubierto** | Existen `VERSION`, [CHANGELOG](../CHANGELOG.md), [ROADMAP](../ROADMAP.md), [STATUS](../STATUS.md) y [DECISIONES](DECISIONES.md). |
@@ -58,13 +58,13 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 |---|---:|
 | Cubierto | 3 |
 | Actualizado en este lote | 2 |
-| Parcial | 19 |
-| Pendiente | 7 |
+| Parcial | 20 |
+| Pendiente | 6 |
 | Divergencia por decidir | 2 |
 
 ## Cómo se incorporará lo que falta
 
-Sin renumerar ni borrar: nuevos bloques con IDs nuevos, migraciones explícitas cuando algo cambie de lugar y aprobación previa de la propietaria o el propietario. Las fichas del catálogo no se amplían con archivos vacíos (§32); lo faltante se propone en [Aprobación](APROBACION.md).
+Los bloques nuevos están propuestos en [Propuesta de bloques](PROPUESTA-BLOQUES.md). Sin renumerar ni borrar: nuevos bloques con IDs nuevos, migraciones explícitas cuando algo cambie de lugar y aprobación previa de la propietaria o el propietario. Las fichas del catálogo no se amplían con archivos vacíos (§32); lo faltante se propone en [Aprobación](APROBACION.md).
 
 ---
 

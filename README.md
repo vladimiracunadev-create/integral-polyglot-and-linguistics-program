@@ -147,7 +147,8 @@ Diez rutas (principiante, inglés para TI, políglota, lingüista, traducción e
 | Saber qué lleva cada clase | [🧩 Estructura de una clase](docs/ESTRUCTURA-DE-CLASE.md) · [📐 Estándar pedagógico](docs/ESTANDAR-PEDAGOGICO.md) |
 | Saber qué es real y qué es plan | [🚦 Estados](docs/ESTADOS.md) · [📍 Estado actual](docs/ESTADO.md) · [🛠️ Herramientas](docs/HERRAMIENTAS.md) |
 | Aprobar el programa | [✅ Aprobación](docs/APROBACION.md) · [🔎 Alcance ampliado](docs/ALCANCE-AMPLIADO.md) · [🗺️ Hoja de ruta](ROADMAP.md) · [📊 STATUS](STATUS.md) · [🧾 Decisiones](docs/DECISIONES.md) |
-| Ver las lenguas | [🌐 Atlas](docs/ATLAS.md) |
+| Ver las lenguas, roles y certificaciones | [🌐 Atlas](docs/ATLAS.md) · [👥 Roles](docs/ROLES.md) · [🎓 Certificaciones](docs/CERTIFICACIONES.md) |
+| Entender el repositorio | [🏗️ Arquitectura](docs/ARQUITECTURA.md) · [🧱 Propuesta de bloques](docs/PROPUESTA-BLOQUES.md) |
 | Adaptar por edad y accesibilidad | [♿ Accesibilidad y edades](docs/ACCESIBILIDAD-Y-EDADES.md) |
 | Ética, consentimiento y comunidades | [🤝 Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
 | Dudas | [❓ Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) · [📚 Glosario](docs/GLOSARIO.md) |

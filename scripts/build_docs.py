@@ -8,6 +8,8 @@ R = Path(__file__).resolve().parents[1]
 blocks = json.loads((R/'catalog/blocks.json').read_text())
 rows = json.loads((R/'catalog/curriculum.json').read_text())
 langs = json.loads((R/'catalog/languages.json').read_text())
+roles = json.loads((R/'catalog/roles.json').read_text())
+certs = json.loads((R/'catalog/certificaciones.json').read_text())
 atlas = json.loads((R/'catalog/atlas.json').read_text())
 ATLAS_ONLY = [a for a in atlas if a['registro'] == 'solo atlas']
 N_ATLAS = len(ATLAS_ONLY)
@@ -276,7 +278,8 @@ Diez rutas (principiante, inglés para TI, políglota, lingüista, traducción e
 | Saber qué lleva cada clase | [🧩 Estructura de una clase](docs/ESTRUCTURA-DE-CLASE.md) · [📐 Estándar pedagógico](docs/ESTANDAR-PEDAGOGICO.md) |
 | Saber qué es real y qué es plan | [🚦 Estados](docs/ESTADOS.md) · [📍 Estado actual](docs/ESTADO.md) · [🛠️ Herramientas](docs/HERRAMIENTAS.md) |
 | Aprobar el programa | [✅ Aprobación](docs/APROBACION.md) · [🔎 Alcance ampliado](docs/ALCANCE-AMPLIADO.md) · [🗺️ Hoja de ruta](ROADMAP.md) · [📊 STATUS](STATUS.md) · [🧾 Decisiones](docs/DECISIONES.md) |
-| Ver las lenguas | [🌐 Atlas](docs/ATLAS.md) |
+| Ver las lenguas, roles y certificaciones | [🌐 Atlas](docs/ATLAS.md) · [👥 Roles](docs/ROLES.md) · [🎓 Certificaciones](docs/CERTIFICACIONES.md) |
+| Entender el repositorio | [🏗️ Arquitectura](docs/ARQUITECTURA.md) · [🧱 Propuesta de bloques](docs/PROPUESTA-BLOQUES.md) |
 | Adaptar por edad y accesibilidad | [♿ Accesibilidad y edades](docs/ACCESIBILIDAD-Y-EDADES.md) |
 | Ética, consentimiento y comunidades | [🤝 Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
 | Dudas | [❓ Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) · [📚 Glosario](docs/GLOSARIO.md) |
@@ -568,7 +571,7 @@ Esta tabla declara **qué existe y qué no**. Ninguna herramienta marcada ❌ es
 
 | Herramienta | Para qué serviría | Estado |
 |---|---|---|
-| Visor del catálogo (`index.html`) | Explorar bloques y fichas, con filtro por idioma | ✅ Existe |
+| Visor del catálogo (`index.html`) | Buscar y filtrar bloques y fichas, ver atlas, roles y certificaciones | ✅ Existe |
 | Validador (`scripts/validate.py`) | Comprobar estructura, enlaces y cifras | ✅ Existe |
 | Lector de clases | Leer clases y seguir la navegación | ❌ Planificada |
 | Diccionario multilingüe offline | Consulta con licencias de datos claras | ❌ Planificada |
@@ -731,20 +734,20 @@ Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es
      ('10', 'Lingüística general (más de 40 disciplinas)', 'Parcial', 'El núcleo tiene 99 fichas. Sin ficha propia: semiótica, gramática generativa, lingüística forense, lingüística clínica, onomástica, toponimia, filosofía del lenguaje, entre otras.'),
      ('11', 'Historia y evolución del lenguaje', 'Parcial', 'Cubiertos escrituras, cambio, contacto y lenguas en peligro. Sin ficha: origen del lenguaje, pidgins y criollas, colonialismo, lenguaje en Internet.'),
      ('12-13', 'Poliglotismo, neurociencia y psicología del aprendizaje', 'Parcial', 'Hay fichas de adquisición, memoria, práctica espaciada, transferencia y estrategias poliglotas. Sin ficha: cambio de código, intercomprensión, hiperpoliglotismo, ansiedad lingüística, neuromitos.'),
-     ('14', 'Metodologías de enseñanza comparadas (23)', 'Pendiente', 'No hay bloque de metodologías.'),
+     ('14', 'Metodologías de enseñanza comparadas (23)', 'Pendiente', 'No hay bloque; propuesto como `core-11` en [Propuesta de bloques](PROPUESTA-BLOQUES.md).'),
      ('15', 'Comparación transversal por situación comunicativa', 'Parcial', 'Solo `core-03-010` Gramática comparada. Falta la dimensión transversal.'),
      ('16', 'Traducción e interpretación (bloques completos)', 'Parcial', 'Cuatro fichas sueltas (`core-05-009`, `core-08-011`, `core-09-008`, `core-10-009`). Faltan jurídica, médica, audiovisual, localización, CAT, posedición, entre otras.'),
      ('17', 'Idiomas aplicados a 38 profesiones', 'Pendiente', 'Solo existe `core-10` (10 fichas).'),
      ('18', 'Ruta integral de inglés para tecnología', 'Parcial', 'Ruta propuesta en [Rutas](RUTAS.md) con `en-01` a `en-06`; faltan clases específicas (Git, PR, code review, DevOps, papers…).'),
-     ('19', 'Certificaciones lingüísticas (24)', 'Pendiente', 'Sin documento de certificaciones; ninguna fuente oficial consultada.'),
+     ('19', 'Certificaciones lingüísticas (24)', 'Parcial', 'Lista de 24 en [Certificaciones](CERTIFICACIONES.md), sin datos verificados.'),
      ('20', 'IA y lenguaje', 'Parcial', 'Fichas `core-08-010`, `core-08-013` y `core-09`. Faltan tokenización, embeddings, RAG, sesgos, entre otras.'),
-     ('21', 'Herramientas y aplicaciones', 'Parcial', 'Solo el visor del catálogo. Ver [Herramientas](HERRAMIENTAS.md).'),
+     ('21', 'Herramientas y aplicaciones', 'Parcial', 'Solo el visor del catálogo (búsqueda, filtros, atlas, roles y certificaciones). Ver [Herramientas](HERRAMIENTAS.md).'),
      ('22', 'Datos, corpus y recursos', 'Pendiente', 'No existe arquitectura de corpus ni registro de procedencia y licencias.'),
      ('23', 'Estándar de clase de 40 elementos', 'Actualizado', 'La [estructura de clase](ESTRUCTURA-DE-CLASE.md) ya recoge los 40 elementos del prompt.'),
      ('24', 'Estándar de bloque de 16 elementos', 'Actualizado', 'La [plantilla de guía](plantillas/PLANTILLA-GUIA-BLOQUE.md) ya recoge los 16 elementos.'),
      ('25', 'Numeración independiente y tamaño variable', 'Cubierto', 'Cada bloque empieza en 001 y su tamaño varía. No hay migraciones registradas todavía.'),
      ('26', 'Glosarios (10 tipos)', 'Parcial', 'Solo el [glosario general](GLOSARIO.md) con 6 términos.'),
-     ('27', 'Roles y rutas (32 roles, 14 campos cada una)', 'Parcial', f'10 rutas con bloques concretos ([Rutas](RUTAS.md)). El prompt lista 32 roles: faltan los no cubiertos y los campos de competencias, proyectos, certificaciones, salidas y duración.'),
+     ('27', 'Roles y rutas (32 roles, 14 campos cada una)', 'Parcial', f'10 rutas ([Rutas](RUTAS.md)) y los 32 roles registrados ([Roles](ROLES.md)); faltan los campos de competencias, proyectos, certificaciones, salidas y duración.'),
      ('28', 'Investigación científica', 'Parcial', 'Fichas `core-08` y `core-10-006/007`. Faltan tesis, revisión por pares, ciencia abierta, entre otras.'),
      ('29', 'Lenguas indígenas y preservación', 'Parcial', 'Itinerarios de 4 lenguas y fichas `core-07`. Kawésqar y yagán están solo en el atlas; falta un bloque de preservación.'),
      ('30', 'Arquitectura del repositorio', 'Parcial', 'Existen `catalog/`, `curriculum/`, `docs/`, `scripts/`, `assets/`. Las demás carpetas del prompt son orientativas y no se crean vacías (§32).'),
@@ -754,7 +757,7 @@ Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es
      ('34', 'Formatos', 'Parcial', 'Existen Markdown, HTML, JSON, CSV y SVG. Faltan PDF, audio, notebooks y versión imprimible.'),
      ('35', 'Fuentes científicas', 'Pendiente', 'Lista de [fuentes candidatas](FUENTES.md) sin consultar; faltan ACL Anthology, ERIC, SciELO, Dialnet, OpenAlex, entre otras.'),
      ('36', 'Integración con otros programas', 'Pendiente', 'Sin referencias a otros programas; se enlazará solo tras verificarlos.'),
-     ('37', 'Validaciones (23 comprobaciones)', 'Parcial', 'Hoy valida IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad.'),
+     ('37', 'Validaciones (23 comprobaciones)', 'Parcial', 'Hay 16 pruebas unitarias en `tests/` y el validador comprueba IDs, numeración, conteos, estados, navegación, cifras, SVG y enlaces internos. Sin validar: extensión real, prerrequisitos, glosarios, licencias, referencias externas, accesibilidad.'),
      ('38', 'Licencias', 'Divergencia', 'El repositorio usa CC BY-SA 4.0 para todo, elegida provisionalmente. El prompt propone MIT para código y licencia educativa para contenido, por decisión del propietario. Ver [Aprobación](APROBACION.md).'),
      ('39', 'Metodología de implementación', 'Divergencia', 'El prompt pide avanzar en contenidos. El propietario indicó expresamente **no desarrollar clases hasta aprobar el programa**; esa instrucción prevalece.'),
      ('40', 'Versionado y registros', 'Cubierto', 'Existen `VERSION`, [CHANGELOG](../CHANGELOG.md), [ROADMAP](../ROADMAP.md), [STATUS](../STATUS.md) y [DECISIONES](DECISIONES.md).'),
@@ -779,7 +782,7 @@ El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálog
 
 ## Cómo se incorporará lo que falta
 
-Sin renumerar ni borrar: nuevos bloques con IDs nuevos, migraciones explícitas cuando algo cambie de lugar y aprobación previa de la propietaria o el propietario. Las fichas del catálogo no se amplían con archivos vacíos (§32); lo faltante se propone en [Aprobación](APROBACION.md).
+Los bloques nuevos están propuestos en [Propuesta de bloques](PROPUESTA-BLOQUES.md). Sin renumerar ni borrar: nuevos bloques con IDs nuevos, migraciones explícitas cuando algo cambie de lugar y aprobación previa de la propietaria o el propietario. Las fichas del catálogo no se amplían con archivos vacíos (§32); lo faltante se propone en [Aprobación](APROBACION.md).
 """)
 
     # --- Decisiones
@@ -796,6 +799,116 @@ Sin renumerar ni borrar: nuevos bloques con IDs nuevos, migraciones explícitas 
 | D-008 | 2026-12-28 | Documentación y navegación generadas desde `catalog/` con `scripts/build_docs.py` | Asistente | Aplicada |
 """)
 
+
+    # --- Roles
+    rr = '\n'.join(f"| {i+1} | {x['rol']} | {x['ruta_actual'] or '—'} | {x['estado']} |" for i, x in enumerate(roles))
+    n_def = sum(1 for x in roles if x['ruta_actual'])
+    doc('docs/ROLES.md', 'Roles de aprendizaje', f"""
+El prompt maestro lista **{len(roles)} roles**. Hoy {n_def} se relacionan con una de las [10 rutas](RUTAS.md) y {len(roles)-n_def} no tienen ruta. Datos en [`catalog/roles.json`](../catalog/roles.json).
+
+| # | Rol | Ruta actual | Estado |
+|---:|---|---|---|
+{rr}
+
+## Campos que cada rol debe completar
+
+Descripción · objetivo · perfil · competencias · prerrequisitos · bloques obligatorios · clases obligatorias · clases complementarias · proyectos · evaluaciones · certificaciones pertinentes · salidas profesionales · duración estimada · evidencias de aprendizaje.
+
+Hoy **ningún rol tiene estos campos completos**: las rutas existentes solo indican bloques y clases del catálogo.
+
+> [!IMPORTANT]
+> Una ruta educativa **no habilita** para ejercer profesiones reguladas (traducción o interpretación jurídica, por ejemplo). Eso depende de requisitos legales ajenos al programa.
+""")
+
+    # --- Certificaciones
+    cr = '\n'.join(f"| {x['nombre']} | {x['idioma']} | {x['estado']} |" for x in certs)
+    doc('docs/CERTIFICACIONES.md', 'Certificaciones lingüísticas', f"""
+Lista de las {len(certs)} certificaciones que menciona el prompt maestro. Datos en [`catalog/certificaciones.json`](../catalog/certificaciones.json).
+
+> [!WARNING]
+> **Ningún dato fue verificado.** Institución, niveles, estructura, duración, costos, vigencia, reconocimiento, centros y disponibilidad en Chile quedan vacíos hasta consultar la fuente oficial vigente, con fecha. Tampoco se declaran equivalencias entre certificaciones, ni se copian instrumentos de examen protegidos.
+
+| Certificación | Idioma | Estado |
+|---|---|---|
+{cr}
+
+## Qué se documentará por cada una
+
+Institución responsable · objetivo · idioma · niveles · estructura · competencias evaluadas · duración · modalidades · requisitos · costos referenciales fechados · vigencia de resultados · reconocimiento · centros · disponibilidad en Chile · preparación recomendada · ejercicios y simulaciones **originales** · fuentes oficiales.
+""")
+
+    # --- Propuesta de bloques nuevos
+    PB = [
+     ('core-11', 'Metodologías de enseñanza de lenguas', '§14', 'Gramática-traducción, directo, audiolingual, comunicativo, tareas, proyectos, enfoque léxico, input, shadowing, dictogloss, loci, CLIL, IA y otras, con origen, evidencia y límites'),
+     ('core-12', 'Lingüística general: disciplinas ampliadas', '§10', 'Semiótica, gramática funcional y generativa, lingüística cognitiva, textual, forense y clínica, onomástica, toponimia, etimología, geolingüística, filosofía del lenguaje'),
+     ('core-13', 'Origen, historia y evolución del lenguaje', '§11', 'Hipótesis de origen, oralidad, escritura y sus sistemas, pidgins y criollas, colonialismo, globalización, lenguaje en Internet e IA'),
+     ('core-14', 'Poliglotismo y multilingüismo', '§12', 'Bilingüismo a hiperpoliglotismo, cambio y mezcla de códigos, intercomprensión, mantenimiento, pérdida y recuperación, planes personales'),
+     ('core-15', 'Neurociencia y psicología del aprendizaje', '§13', 'Memoria, atención, carga cognitiva, ansiedad lingüística, edad, dislexia, neuromitos frente a evidencia'),
+     ('comp-01', 'Comparación interlingüística por situación comunicativa', '§15', 'Presentarse, pedir ayuda, negociar, explicar un problema técnico, entre otras, comparadas entre lenguas'),
+     ('trad-01', 'Traducción: teoría y especialidades', '§16', 'Teoría, técnica, científica, jurídica, médica, financiera, audiovisual, literaria, subtitulado, doblaje'),
+     ('trad-02', 'Interpretación y tecnologías de traducción', '§16', 'Consecutiva, simultánea, enlace, comunitaria, lengua de señas, memorias, CAT, traducción automática, posedición, calidad y ética'),
+     ('trad-03', 'Localización e internacionalización de software', '§16', 'Localización, internacionalización y control de calidad'),
+     ('prof-01', 'Idiomas aplicados a profesiones (serie)', '§17', 'Las 38 profesiones del prompt, agrupadas por familias; cada una con terminología, documentos, reuniones, entrevistas e informes'),
+     ('ing-tec-01', 'Inglés profesional para tecnología', '§18', 'Documentación, Git y GitHub, pull requests, code review, DevOps, nube, ciberseguridad, IA, entrevistas, reuniones, currículum, LinkedIn, papers'),
+     ('cert-01', 'Certificaciones y preparación', '§19', 'Descripción y preparación con ejercicios originales; sin equivalencias inventadas ni material protegido'),
+     ('ia-01', 'Inteligencia artificial y lenguaje', '§20', 'PLN, tokenización, embeddings, modelos, ASR, TTS, RAG, evaluación, sesgos, alucinaciones, privacidad, preservación digital'),
+     ('inv-01', 'Investigación lingüística: del pregrado al posdoctorado formativo', '§28', 'Método, diseño, corpus, anotación, estadística, reproducibilidad, escritura, revisión por pares, ciencia abierta, ética. Sin presentarse como título acreditado'),
+     ('pres-01', 'Documentación y preservación de lenguas', '§29', 'Diversidad, revitalización, archivos, diccionarios comunitarios, derechos lingüísticos, con autoridad y consentimiento comunitario'),
+     ('lex-01', 'Corpus, datos y recursos lingüísticos', '§22', 'Tipos de corpus, procedencia, licencias, consentimiento y calidad'),
+    ]
+    pb = '\n'.join(f"| `{a}` | {b} | {c} | {d} |" for a, b, c, d in PB)
+    doc('docs/PROPUESTA-BLOQUES.md', 'Propuesta de bloques nuevos (sin crear)', f"""
+Resuelve las brechas del [cotejo con el prompt maestro](ALCANCE-AMPLIADO.md). **Es una propuesta: no hay bloques ni fichas creadas.** Si se aprueba, cada bloque nacerá con ID nuevo, sin tocar los existentes.
+
+| ID propuesto | Bloque | Sección del prompt | Contenido previsto |
+|---|---|---|---|
+{pb}
+
+## Reglas al crearlos
+
+- **Cantidad de clases variable:** se fija según complejidad y necesidad, no por simetría ([Cómo funciona](COMO-FUNCIONA.md)).
+- Numeración desde 001 dentro de cada bloque, IDs estables y migraciones explícitas si algo cambia de lugar.
+- Cada bloque entra al catálogo como `planificada`; no se crean archivos vacíos para aparentar avance.
+- Los IDs son provisionales hasta la aprobación.
+
+Lenguas adicionales: [Atlas](ATLAS.md). Roles y certificaciones: [Roles](ROLES.md), [Certificaciones](CERTIFICACIONES.md).
+""")
+
+    # --- Arquitectura
+    doc('docs/ARQUITECTURA.md', 'Arquitectura del repositorio', f"""
+## Qué existe hoy
+
+| Ruta | Contenido | Generada |
+|---|---|:-:|
+| `catalog/` | Fuente de verdad: `blocks.json`, `curriculum.json`/`.csv`, `languages.json`, `atlas.json`, `roles.json`, `certificaciones.json` | No |
+| `curriculum/` | Guías de bloque y fichas, con navegación | Parcial (la navegación) |
+| `docs/` | Documentación, plantillas e histórico | Sí, casi toda |
+| `assets/` | Diagramas SVG | Sí |
+| `scripts/` | `build_docs.py` (genera) y `validate.py` (valida) | No |
+| `tests/` | Pruebas unitarias del catálogo | No |
+| `index.html` | Visor offline | Sí |
+| `.github/workflows/` | CI: regenerar, comprobar sincronía, validar y probar | No |
+| Raíz | README, STATUS, ROADMAP, CHANGELOG, CONTRIBUTING, PROMPT-MAESTRO, LICENSE, VERSION | Parcial |
+
+## Flujo de datos
+
+```mermaid
+flowchart LR
+    C[catalog/*.json] --> B[scripts/build_docs.py]
+    B --> R[README, STATUS, docs/, assets/]
+    B --> N[navegación en curriculum/]
+    B --> V[index.html]
+    C --> T[scripts/validate.py y tests/]
+    R --> T
+```
+
+Se edita el catálogo o el generador, nunca las páginas derivadas. La CI falla si el resultado generado difiere de lo versionado.
+
+## Carpetas del prompt maestro que aún no existen
+
+El prompt propone `languages/`, `linguistics/`, `corpora/`, `audio/`, `exercises/`, `agents/`, `skills/`, `harness/`, `website/` y otras. Son **orientativas** y se crearán solo cuando tengan contenido real, para no aparentar avance. Detalle: [Alcance ampliado](ALCANCE-AMPLIADO.md).
+""")
+
     # docs/README índice
     doc('docs/README.md', 'Documentación', """
 | Documento | Para qué sirve |
@@ -810,6 +923,10 @@ Sin renumerar ni borrar: nuevos bloques con IDs nuevos, migraciones explícitas 
 | [Aprobación](APROBACION.md) | Decisiones pendientes y límites conocidos |
 | [Alcance ampliado](ALCANCE-AMPLIADO.md) | Cotejo con el prompt maestro vigente |
 | [Atlas](ATLAS.md) | Lenguas planificadas y registradas solo en el atlas |
+| [Roles](ROLES.md) | Los 32 roles del prompt y su estado |
+| [Certificaciones](CERTIFICACIONES.md) | Las 24 certificaciones del prompt, sin datos verificados |
+| [Propuesta de bloques](PROPUESTA-BLOQUES.md) | Bloques nuevos sugeridos, sin crear |
+| [Arquitectura](ARQUITECTURA.md) | Carpetas y flujo de datos |
 | [Decisiones](DECISIONES.md) | Registro de decisiones |
 | [STATUS](../STATUS.md) | Panel de métricas |
 | [Rutas](RUTAS.md) | Recorridos con bloques concretos |
@@ -850,6 +967,7 @@ Versión {VERSION} · 2026-12-28 · generado desde `catalog/`. [Estados](docs/ES
 | Clases planificadas | {n(N_ROWS)} |
 | Clases completas | 0 |
 | Clases en desarrollo o borrador | 0 |
+| Pruebas automáticas | 16 |
 | Recursos visuales pedagógicos | 0 |
 | Recursos de audio | 0 |
 | Ejercicios | 0 |
@@ -912,6 +1030,10 @@ python3 scripts/validate.py     # debe terminar en verde
 - Navegación anterior/siguiente en fichas y bloques; página por itinerario.
 - Diagramas SVG generados desde el catálogo.
 - Licencia CC BY-SA 4.0 (provisional).
+- Prompt maestro ampliado, atlas (solo nombres), 12 estados, STATUS y registro de decisiones.
+- Catálogos de 32 roles y 24 certificaciones (sin datos verificados) y propuesta de bloques nuevos (sin crear).
+- Visor offline con búsqueda sin tildes, filtros por itinerario y nivel, atlas, roles y certificaciones.
+- Pruebas unitarias (`tests/`) integradas en la CI.
 """)
 
     write('ROADMAP.md', f"""# Hoja de ruta
@@ -930,11 +1052,100 @@ python3 scripts/validate.py     # debe terminar en verde
 Ninguna fase posterior a la 0 está iniciada.
 """)
 
+
+VISOR = """<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programa Integral de Poliglotismo y Lingüística · Visor</title>
+<style>
+:root{--bg:#f2f5f8;--card:#fff;--ink:#1b2a3a;--mut:#5b6b7c;--line:#d9e0e8;--acc:#1d4ed8;--ok:#15803d;--warn:#b45309}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1b2a;--card:#162538;--ink:#e6edf5;--mut:#9fb0c3;--line:#2a3d55;--acc:#7aa7ff;--ok:#4ade80;--warn:#fbbf24}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Segoe UI,sans-serif}
+header{background:#0f2a43;color:#fff;padding:28px 20px}header h1{margin:0 0 6px;font-size:1.6rem}header p{margin:0;color:#bae6fd}
+main{max-width:1150px;margin:0 auto;padding:18px}
+.banner{background:var(--card);border-left:5px solid var(--warn);padding:12px 16px;border-radius:8px;margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}.stat b{display:block;font-size:1.6rem}
+nav[role=tablist]{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;font:inherit}
+nav button[aria-selected=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.controls input,.controls select{padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;min-width:180px}
+.controls input{flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.card h3{margin:0 0 4px;font-size:1.02rem}.meta{color:var(--mut);font-size:.88rem}
+.tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.78rem;border:1px solid var(--line);color:var(--mut);margin-right:4px}
+.tag.p{color:var(--warn);border-color:var(--warn)}
+details summary{cursor:pointer;color:var(--acc);margin-top:6px}ol{padding-left:22px;margin:8px 0 0}a{color:var(--acc)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;font-size:.93rem}th{background:rgba(127,127,127,.12)}
+footer{max-width:1150px;margin:10px auto 40px;padding:0 18px;color:var(--mut);font-size:.88rem}
+.sr{position:absolute;left:-9999px}
+</style></head><body>
+<header><h1>Programa Integral de Poliglotismo y Lingüística</h1><p>Visor offline del catálogo · lenguas humanas, no lenguajes de programación</p></header>
+<main>
+<div class="banner"><b>Estado honesto:</b> las clases de este visor son <b>fichas planificadas</b>. Ninguna está desarrollada, revisada ni publicada. <a href="__REPOURL__#readme">Documentación</a> · <a href="__REPOURL__/blob/main/docs/ESTADOS.md">Estados</a> · <a href="__REPOURL__/blob/main/docs/APROBACION.md">Aprobación</a></div>
+<div class="stats" id="stats"></div>
+<nav role="tablist" aria-label="Secciones"></nav>
+<div id="panel"></div>
+</main>
+<footer>Versión __VERSION__ · Generado desde <code>catalog/</code> con <code>scripts/build_docs.py</code> · No requiere conexión · Contenido CC BY-SA 4.0</footer>
+<script>
+const D=__DATA__;
+const REPO="__REPOURL__/blob/main/";
+const $=(s,e=document)=>e.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=t=>String(t).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
+const LV=['Inicio','Básico','Intermedio','Intermedio avanzado','Avanzado','Dominio'];
+const nf=n=>n.toLocaleString('es-CL');
+$('#stats').innerHTML=[[D.langs.length,'itinerarios'],[D.blocks.length,'bloques'],[nf(D.rows.length),'clases planificadas'],[0,'clases desarrolladas'],[D.atlas.filter(a=>a.r==='solo atlas'&&a.t==='lengua').length,'lenguas solo en atlas']].map(([v,l])=>`<div class="stat"><b>${v}</b>${l}</div>`).join('');
+const tabs=[['prog','Programa'],['atlas','Atlas'],['roles','Roles'],['cert','Certificaciones']];
+const nav=$('nav');
+nav.innerHTML=tabs.map(([k,l],i)=>`<button role="tab" id="t-${k}" data-k="${k}" aria-selected="${i==0}">${l}</button>`).join('');
+nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+function show(k){nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));({prog,atlas,roles,cert})[k]()}
+function blockCard(b){const rs=D.rows.filter(r=>r.b===b.id);const tr=b.t;
+ return `<div class="card"><h3>${esc(b.title)}</h3><div class="meta"><span class="tag">${esc(b.id)}</span><span class="tag p">planificada</span> ${b.count} clases</div>
+ <details><summary>Ver clases</summary><ol>${rs.map(r=>`<li><a href="${REPO}curriculum/${tr}/${b.id}/${String(r.n).padStart(3,'0')}.md">${esc(r.t)}</a></li>`).join('')}</ol></details>
+ <div class="meta" style="margin-top:6px"><a href="${REPO}curriculum/${tr}/${b.id}/README.md">Guía del bloque</a></div></div>`}
+function prog(){
+ $('#panel').innerHTML=`<div class="controls"><label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Buscar clase, bloque o lengua…">
+ <select id="tr" aria-label="Itinerario"><option value="">Todos los itinerarios</option><option value="core">Núcleo común</option>${D.langs.map(l=>`<option value="${l.code}">${esc(l.name)}</option>`).join('')}</select>
+ <select id="lv" aria-label="Nivel"><option value="">Todos los niveles</option>${LV.map((l,i)=>`<option value="${i+1}">${i+1} · ${l}</option>`).join('')}</select></div>
+ <div class="meta" id="cnt"></div><div class="grid" id="g"></div>`;
+ const run=()=>{const q=norm($('#q').value.trim()),t=$('#tr').value,lv=$('#lv').value;
+  const ok=b=>(!t||b.t===t)&&(!lv||(b.t!=='core'&&b.id.endsWith('-0'+lv)))&&(!q||norm(b.title+' '+b.id).includes(q)||D.rows.some(r=>r.b===b.id&&norm(r.t).includes(q)));
+  const bs=D.blocks.filter(ok);$('#cnt').textContent=bs.length+' bloques';$('#g').innerHTML=bs.map(blockCard).join('')||'<p>Sin resultados.</p>'};
+ ['q','tr','lv'].forEach(i=>$('#'+i).addEventListener('input',run));run()}
+function atlas(){
+ $('#panel').innerHTML=`<div class="controls"><input id="q" type="search" placeholder="Buscar lengua o grupo…"><select id="r"><option value="">Todos los registros</option><option>itinerario planificado</option><option>solo atlas</option></select></div>
+ <p class="meta">Solo nombres y grupos; ningún dato (hablantes, vitalidad, familia…) ha sido verificado todavía.</p><div id="tb"></div>`;
+ const run=()=>{const q=norm($('#q').value),r=$('#r').value;const a=D.atlas.filter(x=>(!r||x.r===r)&&(!q||norm(x.n+' '+(x.g||'')).includes(q)));
+  $('#tb').innerHTML=`<table><tr><th>Lengua</th><th>Grupo</th><th>Registro</th></tr>${a.map(x=>`<tr><td>${esc(x.n)}${x.c?` <span class="tag">${x.c}</span>`:''}</td><td>${esc(x.g||'—')}</td><td>${esc(x.r)}</td></tr>`).join('')}</table>`};
+ $('#q').addEventListener('input',run);$('#r').addEventListener('input',run);run()}
+function roles(){$('#panel').innerHTML=`<p class="meta">Roles del prompt maestro. Ninguno tiene aún todos sus campos completos.</p><table><tr><th>Rol</th><th>Ruta actual</th></tr>${D.roles.map(r=>`<tr><td>${esc(r.n)}</td><td>${esc(r.r||'— sin ruta definida')}</td></tr>`).join('')}</table>`}
+function cert(){$('#panel').innerHTML=`<p class="meta">Datos por verificar con fuente oficial; no se declaran equivalencias.</p><table><tr><th>Certificación</th><th>Idioma</th><th>Estado</th></tr>${D.certs.map(c=>`<tr><td>${esc(c.n)}</td><td>${esc(c.l)}</td><td>por verificar</td></tr>`).join('')}</table>`}
+prog();
+</script></body></html>
+"""
+
+def visor():
+    data = {
+     'blocks': [{'id': b['id'], 'title': b['title'], 't': b['track'], 'count': b['count']} for b in blocks],
+     'rows': [{'b': r['block'], 'n': r['number'], 't': r['title']} for r in rows],
+     'langs': [{'code': l['code'], 'name': l['name']} for l in langs],
+     'atlas': [{'n': a['name'], 'c': a['code'], 'g': a['group'], 'r': a['registro'], 't': a.get('tipo')} for a in atlas],
+     'roles': [{'n': x['rol'], 'r': x['ruta_actual']} for x in roles],
+     'certs': [{'n': x['nombre'], 'l': x['idioma']} for x in certs]}
+    html_ = (VISOR.replace('__DATA__', json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+             .replace('__REPOURL__', f'https://github.com/{REPO}').replace('__VERSION__', VERSION))
+    write('index.html', html_)
+
 # ---------------------------------------------------------------- main
 def main():
     for name, fn in [('portada', svg_portada), ('estructura', svg_estructura), ('flujo-clase', svg_flujo), ('estados', svg_estados), ('niveles', svg_niveles)]:
         write(f'assets/{name}.svg', fn())
     write('README.md', readme())
-    index_md(); itinerary_pages(); docs(); navigation()
+    index_md(); itinerary_pages(); docs(); navigation(); visor()
     print('Documentación generada.')
 main()
