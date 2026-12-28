@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Propuesta de bloques nuevos (sin crear)](../assets/docs/propuesta-bloques.svg)
+
 Resuelve las brechas del [cotejo con el prompt maestro](ALCANCE-AMPLIADO.md). **Es una propuesta: no hay bloques ni fichas creadas.** Si se aprueba, cada bloque nacerá con ID nuevo, sin tocar los existentes.
 
 | ID propuesto | Bloque | Sección del prompt | Contenido previsto |
@@ -46,4 +48,4 @@ Lenguas adicionales: [Atlas](ATLAS.md). Roles y certificaciones: [Roles](ROLES.m
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

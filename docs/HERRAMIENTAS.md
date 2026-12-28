@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Herramientas de estudio](../assets/docs/herramientas.svg)
+
 Esta tabla declara **qué existe y qué no**. Ninguna herramienta marcada ❌ está implementada.
 
 | Herramienta | Para qué serviría | Estado |
@@ -40,4 +42,4 @@ Esta tabla declara **qué existe y qué no**. Ninguna herramienta marcada ❌ es
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Estado actual](../assets/docs/estado.svg)
+
 Currículo preliminar, fichas planificadas y estructura. Clases extensas, audios, referencias verificadas, ejercicios y aplicaciones completas pendientes. El inventario de idiomas y las cantidades son decisiones de esta reconstrucción, no una recuperación literal.
 
 <!-- extra:inicio -->
@@ -31,4 +33,4 @@ Versión 0.1.0. Más en [Estados](ESTADOS.md) y [Aprobación](APROBACION.md).
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

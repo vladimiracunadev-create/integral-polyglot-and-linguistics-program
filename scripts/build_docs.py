@@ -149,8 +149,17 @@ def header(frm, title, img=None):
     if img: s += f"![{title}]({rel(frm, img)})\n\n"
     return s
 def footer(frm):
-    return f"\n---\n\n<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados]({rel(frm,'docs/ESTADOS.md')}) · [Ética y comunidades]({rel(frm,'docs/ETICA-Y-COMUNIDADES.md')}) · [Licencia]({rel(frm,'LICENSE')})</sub>\n"
+    return (f"\n---\n\n<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. "
+            f"[Seguridad y límites]({rel(frm,'docs/SEGURIDAD-Y-LIMITES.md')}) · [Política de fuentes]({rel(frm,'docs/FUENTES.md')}) · [Estados]({rel(frm,'docs/ESTADOS.md')}) · [Ética y comunidades]({rel(frm,'docs/ETICA-Y-COMUNIDADES.md')}) · [Licencia]({rel(frm,'LICENSE')})</sub>\n")
+def banner(slug, title, sub):
+    b = f"<rect x='0' y='0' width='10' height='140' rx='4' fill='#38bdf8'/>" + t(40, 62, title, 30, weight=700, anchor='start') + t(40, 96, sub, 16, '#bae6fd', anchor='start')
+    b += t(40, 124, f'Programa Integral de Poliglotismo y Lingüística · v{VERSION}', 13, '#94a3b8', anchor='start')
+    write(f'assets/docs/{slug}.svg', svg(960, 140, title, sub, b))
+def slugify(path): return re.sub(r'[^a-z0-9]+', '-', Path(path).stem.lower()).strip('-')
+SUBS = {}
 def doc(path, title, body, img=None):
+    if img is None:
+        sl = slugify(path); banner(sl, title, SUBS.get(sl, 'Documento del programa')); img = f'assets/docs/{sl}.svg'
     write(path, header(path, title, img) + body.strip('\n') + '\n' + footer(path))
 
 def block_link(frm, b): return f"[{b['id']}]({rel(frm, f'curriculum/{b['track']}/{b['id']}/README.md')})"
@@ -282,7 +291,9 @@ Diez rutas (principiante, inglés para TI, políglota, lingüista, traducción e
 | Entender el repositorio | [🏗️ Arquitectura](docs/ARQUITECTURA.md) · [🧱 Propuesta de bloques](docs/PROPUESTA-BLOQUES.md) |
 | Adaptar por edad y accesibilidad | [♿ Accesibilidad y edades](docs/ACCESIBILIDAD-Y-EDADES.md) |
 | Ética, consentimiento y comunidades | [🤝 Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
-| Dudas | [❓ Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) · [📚 Glosario](docs/GLOSARIO.md) |
+| Estudiar o enseñar | [🎒 Guía del estudiante](docs/GUIA-DEL-ESTUDIANTE.md) · [🧑‍🏫 Guía del formador](docs/GUIA-DEL-FORMADOR.md) · [🎯 Competencias](docs/COMPETENCIAS.md) · [🧪 Metodología](docs/METODOLOGIA.md) |
+| Alcance y calidad | [🔭 Alcance](docs/ALCANCE.md) · [🗂️ Programa](docs/PROGRAMA.md) · [📏 Evidencia](docs/ESTANDARES-DE-EVIDENCIA.md) · [🧮 Cobertura](docs/MATRIZ-DE-COBERTURA.md) · [✔️ Validación](docs/VALIDACION.md) · [🏛️ Gobernanza](docs/GOBERNANZA.md) |
+| Dudas | [❓ Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) · [📚 Glosario](docs/GLOSARIO.md) · [🛠️ Instalar](INSTALL.md) |
 | Contribuir | [🤝 Contribuir](CONTRIBUTING.md) · [📝 Cambios](CHANGELOG.md) · [🧭 Prompt maestro](PROMPT-MAESTRO.md) |
 
 ## 🔧 Validar y regenerar
@@ -294,9 +305,35 @@ python3 scripts/build_docs.py    # regenera README, índices, SVG y navegación 
 
 Las cifras de esta página salen del catálogo; no se editan a mano.
 
+## 🤝 Comunidad
+
+[Contribuir](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Soporte](SUPPORT.md) · [Seguridad del repositorio](SECURITY.md) · [Seguridad y límites](docs/SEGURIDAD-Y-LIMITES.md) · [Gobernanza](docs/GOBERNANZA.md) · [Roadmap](ROADMAP.md) · [Cambios](CHANGELOG.md) · [Citar](CITATION.cff)
+
 ## 📄 Licencia
 
-Contenido bajo [CC BY-SA 4.0](LICENSE). Materiales de terceros, textos de comunidades y audios futuros conservan su licencia, consentimiento y autoridad comunitaria.
+Contenido bajo [CC BY-SA 4.0](LICENSE) (provisional; ver [Auditoría de licencias](LICENSING_AUDIT.md)). Materiales de terceros, textos de comunidades y audios futuros conservan su licencia, consentimiento y autoridad comunitaria. [Datos](DATA_LICENSES.md) · [Recursos gráficos](ASSET_LICENSES.md) · [Terceros](THIRD_PARTY_NOTICES.md) · [Marcas](TRADEMARKS.md)
+
+---
+
+<div align="center">
+
+**Hecho para quien quiere aprender lenguas y estudiar el lenguaje en serio, empezando desde donde esté.**
+
+[⬆️ Empezar por el índice de clases](curriculum/INDEX.md) · [👋 ¿No sabes por dónde entrar?](docs/EMPIEZA-AQUI.md) · [🧭 Elige tu ruta](docs/RUTAS.md)
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/{REPO}?style=social)](https://github.com/{REPO}/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/{REPO}?style=social)](https://github.com/{REPO}/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material educativo en preparación: no sustituye docencia, certificación oficial ni acreditación profesional.</sub>
+
+Hecho con 🌍 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
 """
 
 # ---------------------------------------------------------------- INDEX y páginas de itinerario
@@ -316,7 +353,7 @@ def itinerary_pages():
     for l in langs:
         f = f"curriculum/{l['code']}/README.md"; bl = lang_blocks[l['code']]
         cav = CAVEAT[l['reference']] + ('\n\n' + CAVEAT_CSG if l['code'] == 'csg' else '')
-        s = header(f, f"Itinerario: {l['name']}")
+        banner('it-'+l['code'], f"Itinerario: {l['name']}", f"{l['family']} · {l['script']} · {sum(b['count'] for b in lang_blocks[l['code']])} clases planificadas"); s = header(f, f"Itinerario: {l['name']}", f"assets/docs/it-{l['code']}.svg")
         s += f"| Dato | Valor |\n|---|---|\n| Código | `{l['code']}` |\n| Familia | {l['family']} |\n| Escritura | {l['script']} |\n| Referencia de niveles | {l['reference']} |\n| Estado de la propuesta | {l['status']} |\n| Clases planificadas | {sum(b['count'] for b in bl)} |\n\n> [!NOTE]\n> {cav.replace(chr(10)+chr(10), chr(10)+'> ')}\n\n"
         s += "## Los seis bloques\n\n| Nivel | Bloque | Clases | Estado |\n|---|---|---:|---|\n"
         for i, b in enumerate(bl): s += f"| {i+1} · {LEVELS[i]} | [{b['id']}]({b['id']}/README.md) | {b['count']} | planificada |\n"
@@ -909,35 +946,424 @@ Se edita el catálogo o el generador, nunca las páginas derivadas. La CI falla 
 El prompt propone `languages/`, `linguistics/`, `corpora/`, `audio/`, `exercises/`, `agents/`, `skills/`, `harness/`, `website/` y otras. Son **orientativas** y se crearán solo cuando tengan contenido real, para no aparentar avance. Detalle: [Alcance ampliado](ALCANCE-AMPLIADO.md).
 """)
 
-    # docs/README índice
+
+    # ================= documentos de gobierno, guías y comunidad (paridad con los otros programas)
+    SUBS.update({})
+    doc('docs/ALCANCE.md', 'Alcance', f"""
+## Qué es el programa
+
+Un currículo para estudiar **lenguas humanas** y **lingüística**, desde el nivel cero hasta el dominio, la especialización profesional y la investigación formativa.
+
+## Qué incluye
+
+| Dimensión | Alcance |
+|---|---|
+| Lenguas | {N_LANGS} itinerarios planificados; {N_ATLAS_LANG} lenguas más en el [atlas](ATLAS.md); ampliable sin máximo |
+| Niveles | 6 bloques por lengua, adaptados a cada una; no se impone el MCER a todas |
+| Destrezas | Comprensión, producción, interacción y mediación (en lenguas de señas, de forma visogestual) |
+| Núcleo común | {len(core)} bloques de lingüística, aprendizaje, traducción, investigación y tecnología |
+| Públicos | Infancia, escolares, adultos, mayores, personas con discapacidad, hablantes de herencia, profesionales |
+| Salidas | Uso personal, profesional, docencia, traducción, investigación y preservación |
+
+## Qué no es
+
+- No es un curso de **lenguajes de programación**.
+- No es una **certificación** ni prepara con material de examen protegido ([Certificaciones](CERTIFICACIONES.md)).
+- No **habilita** para traducir o interpretar en contextos regulados.
+- No sustituye a docentes, hablantes nativos ni evaluación profesional de trastornos del lenguaje.
+- Las rutas de investigación **no son títulos** de pregrado, magíster, doctorado ni posdoctorado.
+
+## Lo que hoy existe
+
+La estructura, no el contenido: ver [Estados](ESTADOS.md) y [Alcance ampliado](ALCANCE-AMPLIADO.md).
+""")
+
+    doc('docs/GOBERNANZA.md', 'Gobernanza', f"""
+## Responsable
+
+El programa lo mantiene su autor, Vladimir Acuña, que decide qué se incorpora y cuándo se publica. **No hay comité académico ni revisores acreditados todavía**; la revisión de hablantes, lingüistas y comunidades está pendiente ([Ética y comunidades](ETICA-Y-COMUNIDADES.md)).
+
+## Cómo se aprueba un cambio
+
+1. Propuesta o issue con el problema y la fuente.
+2. Cambio en `catalog/` o en `scripts/build_docs.py` (nunca en páginas generadas).
+3. `python3 scripts/build_docs.py`, validador y pruebas en verde.
+4. Revisión del mantenedor y fusión.
+
+Los cambios de estructura (mover, dividir o unir bloques y clases) requieren **migración explícita** y no borran IDs.
+
+## Compuerta de aprobación
+
+Mientras el programa no sea aprobado ([Aprobación](APROBACION.md)), no se desarrolla ninguna clase. Las decisiones se registran en [Decisiones](DECISIONES.md).
+
+## Versiones
+
+| Cambio | Número |
+|---|---|
+| Versión de desarrollo actual | {VERSION}, que se mantiene salvo indicación del propietario |
+| Correcciones | 0.x.y |
+| Un hito de la [hoja de ruta](../ROADMAP.md) | 0.x.0 |
+| Contenido completo, revisado y publicado | 1.0.0 |
+""")
+
+    doc('docs/GUIA-DEL-ESTUDIANTE.md', 'Guía del estudiante', f"""
+> [!NOTE]
+> Describe cómo se estudiará **cuando existan clases desarrolladas**. Hoy solo hay fichas planificadas.
+
+## Cómo estudiar una clase
+
+| Momento | Qué haces |
+|---|---|
+| Antes | Lee objetivo y prerrequisitos; anota qué crees saber |
+| Input | Lee o escucha con la transcripción; repite la escucha a distinta velocidad |
+| Ejemplos | Sigue los ejemplos graduados sin saltar al más difícil |
+| Práctica | Resuelve los ejercicios **antes** de abrir la solución explicada |
+| Producción | Habla, señala o escribe; guarda la producción en tu portafolio |
+| Cierre | Autoevalúa por destreza y programa el repaso |
+
+## Cómo estudiar un bloque
+
+1. Lee la guía del bloque.
+2. Recorre las clases en orden; respeta los prerrequisitos.
+3. Haz las actividades integradoras y el proyecto práctico.
+4. Evalúa el bloque antes de pasar al siguiente.
+
+## Si estudias varias lenguas
+
+Mantén un ritmo sostenible, separa los contextos de práctica y consulta el bloque de poliglotismo ([propuesto](PROPUESTA-BLOQUES.md)). No presentes anécdotas de otras personas como evidencia.
+
+## Autonomía
+
+Usa el [autodiagnóstico y las rutas](RUTAS.md), registra tu progreso y repasa con espaciado. Si tienes una necesidad específica, revisa [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md).
+""")
+
+    doc('docs/GUIA-DEL-FORMADOR.md', 'Guía del formador', """
+> [!NOTE]
+> Orientación para docentes e instructores. Aún no hay clases para usar en el aula.
+
+## Cómo usar el programa
+
+| Tarea | Propuesta |
+|---|---|
+| Elegir el punto de partida | Ubicar a la persona por destreza, no por un solo nivel global |
+| Secuenciar | Seguir el orden del bloque y sus prerrequisitos |
+| Adaptar | Por edad y necesidades ([Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md)) |
+| Evaluar | Con criterios explícitos por destreza ([Competencias](COMPETENCIAS.md)) |
+| Corregir | Priorizar la comunicación; no patologizar acentos ni variedades |
+| Lenguas comunitarias o de señas | Trabajar con referentes de la comunidad ([Ética y comunidades](ETICA-Y-COMUNIDADES.md)) |
+
+## Cuidados
+
+- No presentar niveles del programa como equivalentes a certificaciones.
+- Citar siempre las fuentes de los materiales que se agreguen.
+- Reportar errores con el ID de la clase ([Contribuir](../CONTRIBUTING.md)).
+""")
+
+    doc('docs/METODOLOGIA.md', 'Metodología', """
+## Principios
+
+1. **No hay un único método universal:** se comparan enfoques y se elige según la lengua, el objetivo y la persona.
+2. **Comprender y producir:** se combinan input comprensible, práctica de producción e interacción.
+3. **Recuperar activamente y espaciar:** el repaso es parte de cada clase.
+4. **Comparar lenguas:** cada lengua se enseña desde su propia estructura, no desde el modelo del inglés ni del español.
+5. **Evidencia por encima de la anécdota:** se distingue lo investigado de los neuromitos y de las afirmaciones comerciales ([Estándares de evidencia](ESTANDARES-DE-EVIDENCIA.md)).
+6. **Cultura y uso real:** pragmática, registro, variación y mediación desde el inicio.
+7. **Accesibilidad y diversidad** como diseño, no como excepción.
+
+## Enfoques que se estudiarán y compararán
+
+Gramática-traducción, directo, audiolingual, comunicativo, basado en tareas y proyectos, léxico, input comprensible, inmersión, lectura extensiva e intensiva, shadowing, dictado y dictogloss, conversación, repetición espaciada, recuperación activa, loci, aprendizaje adaptativo, AICLE/CLIL y aprendizaje asistido por IA. Para cada uno se documentarán origen, fundamentos, procedimiento, ventajas, límites, evidencia y público: ver el bloque `core-11` en [Propuesta de bloques](PROPUESTA-BLOQUES.md).
+
+Esta página enumera los enfoques; **aún no los desarrolla**.
+""")
+
+    doc('docs/COMPETENCIAS.md', 'Competencias', """
+Marco de destrezas con el que se describirá y evaluará cada bloque. Los descriptores concretos **están por definir lengua por lengua**.
+
+| Destreza | Qué describe | En lenguas de señas |
+|---|---|---|
+| Comprensión auditiva | Entender lo que se oye, en distintas variedades y velocidades | Comprensión de video signado |
+| Comprensión lectora | Entender textos de distinto género | Lectura de glosas y textos solo como apoyo; no sustituye la lengua |
+| Expresión oral | Hablar con claridad y adecuación | Producción signada |
+| Expresión escrita | Escribir con corrección y registro | Escritura como lengua segunda y de apoyo |
+| Interacción | Conversar y reparar la comunicación | Interacción visogestual con espacio signante y rasgos no manuales |
+| Mediación | Facilitar la comprensión entre personas, textos o lenguas | Mediación y, en su caso, interpretación |
+| Competencia intercultural | Entender y adecuarse a normas sociales y culturales | Cultura de la comunidad sorda |
+
+## Reglas
+
+- Las destrezas se evalúan por separado; una persona puede estar en niveles distintos.
+- **No** se declaran equivalencias oficiales con MCER, HSK, JLPT, TOPIK u otros sin fuente oficial ([Fuentes](FUENTES.md)).
+- Los descriptores se contrastarán con marcos pertinentes a cada lengua (por ejemplo, el volumen complementario del MCER para lenguas con referencia MCER), una vez verificado.
+""")
+
+    doc('docs/ESTANDARES-DE-EVIDENCIA.md', 'Estándares de evidencia', """
+Cada afirmación sustantiva de una clase deberá llevar una etiqueta de evidencia.
+
+| Etiqueta | Cuándo se usa |
+|---|---|
+| ✅ Verificada | Hay fuente consultada con autoría, edición, URL o DOI y fecha, y coincide con lo afirmado |
+| 📚 Consenso | Ampliamente aceptada, con fuentes secundarias fiables |
+| 🧪 Hipótesis | Propuesta en debate científico |
+| ⚖️ Controvertida | Hay posiciones enfrentadas; se presentan ambas |
+| 📣 Anecdótica | Testimonio o experiencia personal; **no es evidencia científica** |
+| ⏳ Por verificar | Sin comprobar; no se cita como respaldo |
+
+## Fuentes
+
+Se distinguen **primarias, secundarias y divulgativas**. Para cada fuente se registra edición, autoría, URL, fecha de consulta, pertinencia y licencia. No se inventan autores, libros, papers ni DOI.
+
+## Estado actual
+
+**Ninguna fuente ha sido consultada.** La lista de [fuentes candidatas](FUENTES.md) es solo un punto de partida.
+""")
+
+    ml = '\n'.join(f"| [{l['name']}](../curriculum/{l['code']}/README.md) | {l['reference']} | {sum(b['count'] for b in lang_blocks[l['code']])} | 0 | 0 % |" for l in langs)
+    mc = '\n'.join(f"| [{b['id']}](../curriculum/core/{b['id']}/README.md) | {b['title']} | {b['count']} | 0 | 0 % |" for b in core)
+    doc('docs/MATRIZ-DE-COBERTURA.md', 'Matriz de cobertura', f"""
+Generada desde el catálogo. «Desarrolladas» son clases con contenido educativo completo; hoy **ninguna**.
+
+## Núcleo común
+
+| Bloque | Tema | Planificadas | Desarrolladas | Avance |
+|---|---|---:|---:|---:|
+{mc}
+
+## Itinerarios de lengua
+
+| Lengua | Referencia | Planificadas | Desarrolladas | Avance |
+|---|---|---:|---:|---:|
+{ml}
+
+Contenidos del prompt maestro sin cobertura todavía: [Alcance ampliado](ALCANCE-AMPLIADO.md).
+""")
+
+    doc('docs/PROGRAMA.md', 'Programa académico', f"""
+Secuencia propuesta (por validar). Cada fase usa bloques del catálogo.
+
+| Fase | Qué se estudia | Bloques |
+|---|---|---|
+| 1 · Fundamentos | Cómo se aprende y cómo suenan y se estructuran las lenguas | [core-01](../curriculum/core/core-01/README.md), [core-02](../curriculum/core/core-02/README.md), [core-03](../curriculum/core/core-03/README.md), [core-04](../curriculum/core/core-04/README.md) |
+| 2 · Una lengua | Itinerario escogido, de Inicio a Intermedio | `<lengua>-01` a `<lengua>-03` |
+| 3 · Comunicación y escritura | Discurso, escrituras y mediación | [core-05](../curriculum/core/core-05/README.md), [core-06](../curriculum/core/core-06/README.md) |
+| 4 · Dominio | Itinerario de Intermedio avanzado a Dominio | `<lengua>-04` a `<lengua>-06` |
+| 5 · Contexto y variación | Historia, contacto, sociolingüística | [core-07](../curriculum/core/core-07/README.md) |
+| 6 · Aplicación e investigación | Tecnología, profesión, investigación | [core-08](../curriculum/core/core-08/README.md), [core-09](../curriculum/core/core-09/README.md), [core-10](../curriculum/core/core-10/README.md) |
+
+Las lenguas adicionales se pueden estudiar en paralelo ([Rutas](RUTAS.md)). El detalle completo está en el [índice](../curriculum/INDEX.md).
+""")
+
+    doc('docs/SEGURIDAD-Y-LIMITES.md', 'Seguridad y límites', """
+| Tema | Límite |
+|---|---|
+| Certificaciones | El programa **no certifica** ni garantiza resultados en exámenes |
+| Traducción e interpretación | La competencia lingüística avanzada **no equivale** a acreditación para contextos regulados (jurídicos, sanitarios u oficiales) |
+| Dificultades del lenguaje | Dislexia o trastornos del lenguaje requieren evaluación profesional; el programa no diagnostica |
+| Tecnología del habla | Las puntuaciones de reconocimiento de voz son orientativas, **no medidas infalibles** de dominio |
+| IA | Puede equivocarse o inventar; el tutor IA es opcional y no sustituye a hablantes ni docentes |
+| Datos personales | Grabaciones y progreso son privados por defecto; nada se envía sin consentimiento |
+| Comunidades | No se publican traducciones ni materiales de lenguas indígenas o de señas sin validación y consentimiento comunitarios |
+| Contenido de terceros | No se redistribuye material protegido |
+
+Para problemas del repositorio: [Seguridad del repositorio](../SECURITY.md).
+""")
+
+    doc('docs/VALIDACION.md', 'Validación', f"""
+## Qué se valida hoy
+
+| Comprobación | Dónde |
+|---|---|
+| IDs únicos y coherentes con bloque y número | `validate.py`, `tests/` |
+| Numeración independiente desde 001 y tamaño variable | `validate.py`, `tests/` |
+| Estados válidos (12) y compuerta: todas planificadas | `validate.py`, `tests/` |
+| Archivos de ficha, guía y navegación presentes | `validate.py`, `tests/` |
+| Atlas, roles y certificaciones consistentes | `validate.py`, `tests/` |
+| Cifras de la documentación sincronizadas con el catálogo | `validate.py`, CI |
+| Documentación regenerada sin cambios | CI (`git diff --exit-code`) |
+| Enlaces relativos y SVG existentes | `validate.py`, `tests/` |
+| Visor con todas las clases | `tests/` |
+
+```bash
+python3 scripts/build_docs.py
+python3 scripts/validate.py
+python3 -m unittest discover -s tests -v
+```
+
+## Qué todavía no se valida
+
+Extensión real de clases y guías, prerrequisitos circulares, glosarios, licencias de recursos, referencias externas, accesibilidad del visor, compatibilidad entre sistemas y exportaciones. Se añadirán cuando existan los contenidos que verificar. Ninguna prueba se informa como aprobada si no se ejecutó.
+""")
+
     doc('docs/README.md', 'Documentación', """
 | Documento | Para qué sirve |
 |---|---|
 | [Empieza aquí](EMPIEZA-AQUI.md) | Primeros pasos según quién eres |
 | [Cómo funciona](COMO-FUNCIONA.md) | Cómo se arma, procesa y publica |
-| [Estructura de una clase](ESTRUCTURA-DE-CLASE.md) | Plantilla de clase desarrollada |
-| [Estándar pedagógico](ESTANDAR-PEDAGOGICO.md) | Requisitos de calidad |
-| [Estados](ESTADOS.md) | Qué es real y qué es plan |
-| [Estado actual](ESTADO.md) | Resumen del avance |
+| [Programa académico](PROGRAMA.md) | Secuencia de fases y bloques |
+| [Alcance](ALCANCE.md) · [Alcance ampliado](ALCANCE-AMPLIADO.md) | Qué es y qué no es; cotejo con el prompt maestro |
+| [Estructura de una clase](ESTRUCTURA-DE-CLASE.md) · [Estándar pedagógico](ESTANDAR-PEDAGOGICO.md) | Requisitos de cada clase |
+| [Metodología](METODOLOGIA.md) · [Competencias](COMPETENCIAS.md) · [Estándares de evidencia](ESTANDARES-DE-EVIDENCIA.md) | Cómo se enseña, se evalúa y se respalda |
+| [Guía del estudiante](GUIA-DEL-ESTUDIANTE.md) · [Guía del formador](GUIA-DEL-FORMADOR.md) | Para quien estudia y para quien enseña |
+| [Estados](ESTADOS.md) · [Estado actual](ESTADO.md) · [Matriz de cobertura](MATRIZ-DE-COBERTURA.md) · [STATUS](../STATUS.md) | Qué es real y cuánto avanzó |
 | [Herramientas](HERRAMIENTAS.md) | Qué existe y qué no |
-| [Aprobación](APROBACION.md) | Decisiones pendientes y límites conocidos |
-| [Alcance ampliado](ALCANCE-AMPLIADO.md) | Cotejo con el prompt maestro vigente |
-| [Atlas](ATLAS.md) | Lenguas planificadas y registradas solo en el atlas |
-| [Roles](ROLES.md) | Los 32 roles del prompt y su estado |
-| [Certificaciones](CERTIFICACIONES.md) | Las 24 certificaciones del prompt, sin datos verificados |
-| [Propuesta de bloques](PROPUESTA-BLOQUES.md) | Bloques nuevos sugeridos, sin crear |
-| [Arquitectura](ARQUITECTURA.md) | Carpetas y flujo de datos |
-| [Decisiones](DECISIONES.md) | Registro de decisiones |
-| [STATUS](../STATUS.md) | Panel de métricas |
-| [Rutas](RUTAS.md) | Recorridos con bloques concretos |
-| [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md) | Adaptaciones |
-| [Ética y comunidades](ETICA-Y-COMUNIDADES.md) | Consentimiento y autoridad comunitaria |
-| [Fuentes](FUENTES.md) | Fuentes candidatas (sin verificar) |
-| [Glosario](GLOSARIO.md) | Términos simples y formales |
-| [Preguntas frecuentes](PREGUNTAS-FRECUENTES.md) | Dudas comunes |
-| [Plantilla de clase](plantillas/PLANTILLA-CLASE.md) · [Plantilla de guía](plantillas/PLANTILLA-GUIA-BLOQUE.md) | Moldes de redacción |
+| [Aprobación](APROBACION.md) · [Decisiones](DECISIONES.md) · [Gobernanza](GOBERNANZA.md) | Decisiones y responsables |
+| [Atlas](ATLAS.md) · [Roles](ROLES.md) · [Certificaciones](CERTIFICACIONES.md) · [Rutas](RUTAS.md) | Lenguas, roles, certificaciones y recorridos |
+| [Propuesta de bloques](PROPUESTA-BLOQUES.md) · [Arquitectura](ARQUITECTURA.md) | Qué falta crear y cómo está armado el repositorio |
+| [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) | Inclusión, consentimiento y límites |
+| [Validación](VALIDACION.md) | Qué se comprueba y cómo |
+| [Fuentes](FUENTES.md) · [Glosario](GLOSARIO.md) · [Preguntas frecuentes](PREGUNTAS-FRECUENTES.md) | Referencias y dudas |
+| [Plantilla de clase](plantillas/PLANTILLA-CLASE.md) · [Plantilla de guía](plantillas/PLANTILLA-GUIA-BLOQUE.md) · [Prompt maestro](../PROMPT-MAESTRO.md) | Moldes y origen del proyecto |
+| [Licencias](../LICENSING_AUDIT.md) · [Marcas](../TRADEMARKS.md) · [Avisos de terceros](../THIRD_PARTY_NOTICES.md) | Propiedad intelectual |
 """)
 
+    # ---------------- raíz: comunidad y licencias
+    doc('INSTALL.md', 'Instalación y uso local', """
+Para **leer** no hay que instalar nada: navega el repositorio en GitHub desde el [índice](curriculum/INDEX.md) o abre el [visor en línea](https://vladimiracunadev-create.github.io/integral-polyglot-and-linguistics-program/).
+
+## Uso local
+
+| Necesitas | Para |
+|---|---|
+| Un navegador moderno | Abrir `index.html` (funciona sin conexión) |
+| Python 3.12 o superior, sin dependencias externas | Regenerar la documentación y validar |
+
+```bash
+git clone https://github.com/vladimiracunadev-create/integral-polyglot-and-linguistics-program.git
+cd integral-polyglot-and-linguistics-program
+python3 scripts/build_docs.py
+python3 scripts/validate.py
+python3 -m unittest discover -s tests -v
+```
+
+Si en el futuro se agregan dependencias, se gestionarán con `uv` (Python) y `pnpm` (JavaScript).
+""")
+    doc('SUPPORT.md', 'Soporte', """
+| Necesidad | Dónde |
+|---|---|
+| Dudas sobre el programa | [Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) |
+| Problemas al validar o generar | [Instalación](INSTALL.md) |
+| Errores de contenido o enlaces | Issue con el ID de la ficha y la frase |
+| Proponer una lengua, bloque o ruta | Issue explicando el vacío y sus fuentes |
+| Datos personales o vulnerabilidades | [Seguridad del repositorio](SECURITY.md) |
+| Revisión de hablantes o comunidades | Issue indicando lengua y variedad |
+
+Es un proyecto mantenido por una persona; no hay plazos de respuesta comprometidos.
+""")
+    doc('SECURITY.md', 'Seguridad del repositorio', """
+## Qué reportar
+
+- Vulnerabilidades en los scripts o en los flujos de CI.
+- Datos personales, grabaciones o materiales de comunidades publicados sin consentimiento.
+- Contenido que infrinja derechos de autor.
+
+## Cómo reportar
+
+Abre un issue **sin incluir datos sensibles** y, si es delicado, di solo que necesitas un canal privado; se acordará uno. No publiques detalles de una vulnerabilidad hasta que se corrija.
+
+## Qué no cubre
+
+Seguridad de sitios o servicios de terceros enlazados, ni la de las herramientas futuras que aún no existen. Ver [Seguridad y límites](docs/SEGURIDAD-Y-LIMITES.md).
+""")
+    doc('CODE_OF_CONDUCT.md', 'Código de conducta', """
+Aplica a issues, pull requests y cualquier espacio del proyecto.
+
+## Compromisos
+
+- Trato respetuoso, sin acoso ni discriminación.
+- **Respeto a la diversidad lingüística:** ninguna lengua, variedad o acento se trata como inferior.
+- Respeto a las comunidades de hablantes y a su autoridad sobre sus lenguas.
+- Críticas al contenido, no a las personas.
+- Honestidad: no inventar fuentes, traducciones ni datos.
+
+## Incumplimientos
+
+Se pueden reportar por issue o por el canal de [Seguridad](SECURITY.md). El mantenedor puede editar, ocultar o rechazar contribuciones y limitar la participación.
+""")
+    write('CITATION.cff', f"""cff-version: 1.2.0
+title: "Programa Integral de Poliglotismo y Lingüística"
+message: "Si usas este material, cítalo así."
+type: dataset
+authors:
+  - family-names: "Acuña"
+    given-names: "Vladimir"
+version: "{VERSION}"
+date-released: "2026-12-28"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/{REPO}"
+""")
+    doc('DATA_LICENSES.md', 'Licencias de datos', f"""
+| Datos | Origen | Licencia | Estado |
+|---|---|---|---|
+| `catalog/` (bloques, clases, lenguas, atlas, roles, certificaciones) | Elaboración propia | [CC BY-SA 4.0](LICENSE) | Provisional ([decisión D-002](docs/DECISIONES.md)) |
+| Nombres de lenguas del atlas | Los registra el prompt maestro; son nombres, sin datos de terceros | CC BY-SA 4.0 | Solo nombres |
+| Corpus, diccionarios, listas de frecuencia, audio | **No incluidos** | — | — |
+
+## Reglas para datos futuros
+
+Registrar procedencia, licencia, autoría, idioma, variedad, fecha, revisión, restricciones, calidad y consentimiento. No asumir que lo disponible en Internet es redistribuible. Los datos de terceros (Glottolog, WALS, PHOIBLE, Universal Dependencies y otros) conservan su licencia y atribución.
+""")
+    doc('ASSET_LICENSES.md', 'Licencias de recursos gráficos', """
+| Recurso | Origen | Licencia |
+|---|---|---|
+| SVG de `assets/` y `assets/docs/` | Generados por `scripts/build_docs.py` | [CC BY-SA 4.0](LICENSE) |
+| Emojis | Los dibuja el sistema de quien lee | No se distribuyen |
+| Insignias | Servidas por shields.io y GitHub | Condiciones de esos servicios |
+| Audio, video, fuentes, fotografías | **No incluidos** | — |
+
+Todo recurso futuro de terceros llevará su licencia y atribución en [Avisos de terceros](THIRD_PARTY_NOTICES.md).
+""")
+    doc('THIRD_PARTY_NOTICES.md', 'Avisos de terceros', """
+Hoy el repositorio **no redistribuye materiales de terceros**: ni corpus, ni diccionarios, ni audio, ni textos de exámenes.
+
+Cuando se incorporen, cada uno se listará aquí con autoría, fuente, licencia, atribución exigida y restricciones. El GitHub Pages y las insignias usan servicios de GitHub y shields.io bajo sus propias condiciones.
+""")
+    doc('TRADEMARKS.md', 'Marcas', """
+Los nombres de exámenes, certificaciones, marcos, instituciones y productos que aparecen en el material (por ejemplo MCER, IELTS, TOEFL, DELE, DELF, HSK, JLPT, TOPIK, ACTFL) pertenecen a sus titulares. Se citan para estudiarlos y su mención **no implica afiliación, respaldo ni certificación**. El programa no reproduce instrumentos de examen protegidos.
+""")
+    doc('LICENSING_AUDIT.md', 'Auditoría de licencias', """
+| Componente | Licencia vigente | Observación |
+|---|---|---|
+| Contenido y catálogo | CC BY-SA 4.0 | Elegida provisionalmente por el asistente, no por el propietario |
+| Código (`scripts/`, `tests/`, visor) | CC BY-SA 4.0 | El prompt maestro propone MIT para código; **decisión pendiente** |
+| Recursos de terceros | — | No hay |
+| Datos de comunidades | — | No hay; requieren consentimiento y licencia comunitaria |
+
+Ver [Aprobación](docs/APROBACION.md), [Decisiones](docs/DECISIONES.md) y [Datos](DATA_LICENSES.md). **No se cambia ninguna licencia sin decisión del propietario.**
+""")
+    # plantillas de GitHub
+    write('.github/PULL_REQUEST_TEMPLATE.md', """## Qué cambia
+
+## Checklist
+- [ ] Edité `catalog/` o `scripts/build_docs.py`, no páginas generadas
+- [ ] `python3 scripts/build_docs.py` sin diferencias pendientes
+- [ ] `python3 scripts/validate.py` y `python3 -m unittest discover -s tests` en verde
+- [ ] No inventé fuentes, pronunciaciones ni traducciones
+- [ ] Respeté licencias, consentimiento y autoridad comunitaria
+""")
+    write('.github/ISSUE_TEMPLATE/error-de-contenido.md', """---
+name: Error de contenido o enlace
+about: Reportar un error en una ficha, documento o enlace
+---
+
+**ID de la ficha o documento:**
+
+**Qué está mal:**
+
+**Fuente que lo respalda (si existe):**
+""")
+    write('.github/ISSUE_TEMPLATE/propuesta.md', """---
+name: Proponer lengua, bloque o ruta
+about: Ampliar el programa
+---
+
+**Qué se propone:**
+
+**Qué vacío cubre:**
+
+**Fuentes verificables:**
+
+**¿Requiere revisión de hablantes o comunidad?**
+""")
     # documentos preexistentes: se conserva el contenido, se añade cabecera
     for name, title in [('ESTANDAR-PEDAGOGICO', 'Estándar pedagógico'), ('GLOSARIO', 'Glosario'), ('FUENTES', 'Fuentes candidatas'), ('ESTADO', 'Estado actual')]:
         f = f'docs/{name}.md'
@@ -949,7 +1375,7 @@ El prompt propone `languages/`, `linguistics/`, `corpora/`, `audio/`, `exercises
         extra = ''
         if name == 'ESTADO':
             extra = f"\n\n<!-- extra:inicio -->\n| Indicador | Valor |\n|---|---:|\n| Itinerarios de lengua | {N_LANGS} |\n| Bloques | {N_BLOCKS} |\n| Clases planificadas | {n(N_ROWS)} |\n| Borrador | 0 |\n| Revisadas | 0 |\n| Publicadas | 0 |\n\nVersión {VERSION}. Más en [Estados](ESTADOS.md) y [Aprobación](APROBACION.md).\n<!-- extra:fin -->\n"
-        write(f, header(f, title) + txt.strip('\n') + extra + footer(f))
+        sl = slugify(f); banner(sl, title, 'Documento del programa'); write(f, header(f, title, f'assets/docs/{sl}.svg') + txt.strip('\n') + extra + footer(f))
 
 
     write('STATUS.md', f"""# STATUS — Programa Integral de Poliglotismo y Lingüística
@@ -1034,6 +1460,7 @@ python3 scripts/validate.py     # debe terminar en verde
 - Catálogos de 32 roles y 24 certificaciones (sin datos verificados) y propuesta de bloques nuevos (sin crear).
 - Visor offline con búsqueda sin tildes, filtros por itinerario y nivel, atlas, roles y certificaciones.
 - Pruebas unitarias (`tests/`) integradas en la CI.
+- Paridad documental con los otros programas: pie de página con comunidad, banner por documento, alcance, gobernanza, guías del estudiante y del formador, metodología, competencias, evidencia, cobertura, validación, soporte, seguridad, código de conducta, CITATION.cff, auditoría de licencias, marcas y plantillas de GitHub.
 """)
 
     write('ROADMAP.md', f"""# Hoja de ruta

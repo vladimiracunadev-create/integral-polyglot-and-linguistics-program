@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Roles de aprendizaje](../assets/docs/roles.svg)
+
 El prompt maestro lista **32 roles**. Hoy 12 se relacionan con una de las [10 rutas](RUTAS.md) y 20 no tienen ruta. Datos en [`catalog/roles.json`](../catalog/roles.json).
 
 | # | Rol | Ruta actual | Estado |
@@ -62,4 +64,4 @@ Hoy **ningún rol tiene estos campos completos**: las rutas existentes solo indi
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

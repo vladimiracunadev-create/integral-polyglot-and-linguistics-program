@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Preguntas frecuentes](../assets/docs/preguntas-frecuentes.svg)
+
 **¿Puedo estudiar ya una clase?** No. Las clases son fichas planificadas. Ver [Estados](ESTADOS.md).
 
 **¿Qué diferencia hay entre ficha y clase?** La ficha tiene título y resultado esperado; la clase desarrollada cumple la [estructura completa](ESTRUCTURA-DE-CLASE.md).
@@ -36,4 +38,4 @@
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

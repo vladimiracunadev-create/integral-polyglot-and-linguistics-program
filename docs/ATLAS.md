@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Atlas lingüístico mundial](../assets/docs/atlas.svg)
+
 El atlas distingue tres registros, como exige el [prompt maestro](../PROMPT-MAESTRO.md):
 
 | Registro | Significado | Cantidad hoy |
@@ -125,4 +127,4 @@ Los datos están en [`catalog/atlas.json`](../catalog/atlas.json). Esta lista es
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

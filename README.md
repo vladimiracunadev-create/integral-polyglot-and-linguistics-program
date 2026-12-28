@@ -151,7 +151,9 @@ Diez rutas (principiante, inglés para TI, políglota, lingüista, traducción e
 | Entender el repositorio | [🏗️ Arquitectura](docs/ARQUITECTURA.md) · [🧱 Propuesta de bloques](docs/PROPUESTA-BLOQUES.md) |
 | Adaptar por edad y accesibilidad | [♿ Accesibilidad y edades](docs/ACCESIBILIDAD-Y-EDADES.md) |
 | Ética, consentimiento y comunidades | [🤝 Ética y comunidades](docs/ETICA-Y-COMUNIDADES.md) |
-| Dudas | [❓ Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) · [📚 Glosario](docs/GLOSARIO.md) |
+| Estudiar o enseñar | [🎒 Guía del estudiante](docs/GUIA-DEL-ESTUDIANTE.md) · [🧑‍🏫 Guía del formador](docs/GUIA-DEL-FORMADOR.md) · [🎯 Competencias](docs/COMPETENCIAS.md) · [🧪 Metodología](docs/METODOLOGIA.md) |
+| Alcance y calidad | [🔭 Alcance](docs/ALCANCE.md) · [🗂️ Programa](docs/PROGRAMA.md) · [📏 Evidencia](docs/ESTANDARES-DE-EVIDENCIA.md) · [🧮 Cobertura](docs/MATRIZ-DE-COBERTURA.md) · [✔️ Validación](docs/VALIDACION.md) · [🏛️ Gobernanza](docs/GOBERNANZA.md) |
+| Dudas | [❓ Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md) · [📚 Glosario](docs/GLOSARIO.md) · [🛠️ Instalar](INSTALL.md) |
 | Contribuir | [🤝 Contribuir](CONTRIBUTING.md) · [📝 Cambios](CHANGELOG.md) · [🧭 Prompt maestro](PROMPT-MAESTRO.md) |
 
 ## 🔧 Validar y regenerar
@@ -163,6 +165,32 @@ python3 scripts/build_docs.py    # regenera README, índices, SVG y navegación 
 
 Las cifras de esta página salen del catálogo; no se editan a mano.
 
+## 🤝 Comunidad
+
+[Contribuir](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Soporte](SUPPORT.md) · [Seguridad del repositorio](SECURITY.md) · [Seguridad y límites](docs/SEGURIDAD-Y-LIMITES.md) · [Gobernanza](docs/GOBERNANZA.md) · [Roadmap](ROADMAP.md) · [Cambios](CHANGELOG.md) · [Citar](CITATION.cff)
+
 ## 📄 Licencia
 
-Contenido bajo [CC BY-SA 4.0](LICENSE). Materiales de terceros, textos de comunidades y audios futuros conservan su licencia, consentimiento y autoridad comunitaria.
+Contenido bajo [CC BY-SA 4.0](LICENSE) (provisional; ver [Auditoría de licencias](LICENSING_AUDIT.md)). Materiales de terceros, textos de comunidades y audios futuros conservan su licencia, consentimiento y autoridad comunitaria. [Datos](DATA_LICENSES.md) · [Recursos gráficos](ASSET_LICENSES.md) · [Terceros](THIRD_PARTY_NOTICES.md) · [Marcas](TRADEMARKS.md)
+
+---
+
+<div align="center">
+
+**Hecho para quien quiere aprender lenguas y estudiar el lenguaje en serio, empezando desde donde esté.**
+
+[⬆️ Empezar por el índice de clases](curriculum/INDEX.md) · [👋 ¿No sabes por dónde entrar?](docs/EMPIEZA-AQUI.md) · [🧭 Elige tu ruta](docs/RUTAS.md)
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-polyglot-and-linguistics-program?style=social)](https://github.com/vladimiracunadev-create/integral-polyglot-and-linguistics-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-polyglot-and-linguistics-program?style=social)](https://github.com/vladimiracunadev-create/integral-polyglot-and-linguistics-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material educativo en preparación: no sustituye docencia, certificación oficial ni acreditación profesional.</sub>
+
+Hecho con 🌍 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>

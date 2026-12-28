@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Fuentes candidatas](../assets/docs/fuentes.svg)
+
 Verificar vigencia, edición, URL, licencias y pertinencia antes de citar. No se han consultado en esta generación.
 - Consejo de Europa: CEFR Companion Volume y descriptores.
 - International Phonetic Association: tabla AFI.
@@ -25,4 +27,4 @@ Verificar vigencia, edición, URL, licencias y pertinencia antes de citar. No se
 - Corpus y diccionarios por lengua: registrar licencia, variedad, edición y procedencia.
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Rutas profesionales y personales](../assets/docs/rutas.svg)
+
 Una **ruta** es una selección ordenada de bloques y clases según un objetivo. No agrega contenido: reordena el catálogo. Todas son **propuestas por validar**; `<lengua>` se reemplaza por el código del itinerario (`en`, `ja`, `csg`…).
 
 | Ruta | Para quién | Recorrido (bloques y clases) |
@@ -59,4 +61,4 @@ flowchart TD
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

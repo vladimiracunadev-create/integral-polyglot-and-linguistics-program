@@ -14,32 +14,28 @@
 ---
 <!-- cabecera:fin -->
 
+![Documentación](../assets/docs/readme.svg)
+
 | Documento | Para qué sirve |
 |---|---|
 | [Empieza aquí](EMPIEZA-AQUI.md) | Primeros pasos según quién eres |
 | [Cómo funciona](COMO-FUNCIONA.md) | Cómo se arma, procesa y publica |
-| [Estructura de una clase](ESTRUCTURA-DE-CLASE.md) | Plantilla de clase desarrollada |
-| [Estándar pedagógico](ESTANDAR-PEDAGOGICO.md) | Requisitos de calidad |
-| [Estados](ESTADOS.md) | Qué es real y qué es plan |
-| [Estado actual](ESTADO.md) | Resumen del avance |
+| [Programa académico](PROGRAMA.md) | Secuencia de fases y bloques |
+| [Alcance](ALCANCE.md) · [Alcance ampliado](ALCANCE-AMPLIADO.md) | Qué es y qué no es; cotejo con el prompt maestro |
+| [Estructura de una clase](ESTRUCTURA-DE-CLASE.md) · [Estándar pedagógico](ESTANDAR-PEDAGOGICO.md) | Requisitos de cada clase |
+| [Metodología](METODOLOGIA.md) · [Competencias](COMPETENCIAS.md) · [Estándares de evidencia](ESTANDARES-DE-EVIDENCIA.md) | Cómo se enseña, se evalúa y se respalda |
+| [Guía del estudiante](GUIA-DEL-ESTUDIANTE.md) · [Guía del formador](GUIA-DEL-FORMADOR.md) | Para quien estudia y para quien enseña |
+| [Estados](ESTADOS.md) · [Estado actual](ESTADO.md) · [Matriz de cobertura](MATRIZ-DE-COBERTURA.md) · [STATUS](../STATUS.md) | Qué es real y cuánto avanzó |
 | [Herramientas](HERRAMIENTAS.md) | Qué existe y qué no |
-| [Aprobación](APROBACION.md) | Decisiones pendientes y límites conocidos |
-| [Alcance ampliado](ALCANCE-AMPLIADO.md) | Cotejo con el prompt maestro vigente |
-| [Atlas](ATLAS.md) | Lenguas planificadas y registradas solo en el atlas |
-| [Roles](ROLES.md) | Los 32 roles del prompt y su estado |
-| [Certificaciones](CERTIFICACIONES.md) | Las 24 certificaciones del prompt, sin datos verificados |
-| [Propuesta de bloques](PROPUESTA-BLOQUES.md) | Bloques nuevos sugeridos, sin crear |
-| [Arquitectura](ARQUITECTURA.md) | Carpetas y flujo de datos |
-| [Decisiones](DECISIONES.md) | Registro de decisiones |
-| [STATUS](../STATUS.md) | Panel de métricas |
-| [Rutas](RUTAS.md) | Recorridos con bloques concretos |
-| [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md) | Adaptaciones |
-| [Ética y comunidades](ETICA-Y-COMUNIDADES.md) | Consentimiento y autoridad comunitaria |
-| [Fuentes](FUENTES.md) | Fuentes candidatas (sin verificar) |
-| [Glosario](GLOSARIO.md) | Términos simples y formales |
-| [Preguntas frecuentes](PREGUNTAS-FRECUENTES.md) | Dudas comunes |
-| [Plantilla de clase](plantillas/PLANTILLA-CLASE.md) · [Plantilla de guía](plantillas/PLANTILLA-GUIA-BLOQUE.md) | Moldes de redacción |
+| [Aprobación](APROBACION.md) · [Decisiones](DECISIONES.md) · [Gobernanza](GOBERNANZA.md) | Decisiones y responsables |
+| [Atlas](ATLAS.md) · [Roles](ROLES.md) · [Certificaciones](CERTIFICACIONES.md) · [Rutas](RUTAS.md) | Lenguas, roles, certificaciones y recorridos |
+| [Propuesta de bloques](PROPUESTA-BLOQUES.md) · [Arquitectura](ARQUITECTURA.md) | Qué falta crear y cómo está armado el repositorio |
+| [Accesibilidad y edades](ACCESIBILIDAD-Y-EDADES.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) | Inclusión, consentimiento y límites |
+| [Validación](VALIDACION.md) | Qué se comprueba y cómo |
+| [Fuentes](FUENTES.md) · [Glosario](GLOSARIO.md) · [Preguntas frecuentes](PREGUNTAS-FRECUENTES.md) | Referencias y dudas |
+| [Plantilla de clase](plantillas/PLANTILLA-CLASE.md) · [Plantilla de guía](plantillas/PLANTILLA-GUIA-BLOQUE.md) · [Prompt maestro](../PROMPT-MAESTRO.md) | Moldes y origen del proyecto |
+| [Licencias](../LICENSING_AUDIT.md) · [Marcas](../TRADEMARKS.md) · [Avisos de terceros](../THIRD_PARTY_NOTICES.md) | Propiedad intelectual |
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

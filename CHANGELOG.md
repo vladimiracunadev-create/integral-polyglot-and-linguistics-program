@@ -12,3 +12,4 @@
 - Catálogos de 32 roles y 24 certificaciones (sin datos verificados) y propuesta de bloques nuevos (sin crear).
 - Visor offline con búsqueda sin tildes, filtros por itinerario y nivel, atlas, roles y certificaciones.
 - Pruebas unitarias (`tests/`) integradas en la CI.
+- Paridad documental con los otros programas: pie de página con comunidad, banner por documento, alcance, gobernanza, guías del estudiante y del formador, metodología, competencias, evidencia, cobertura, validación, soporte, seguridad, código de conducta, CITATION.cff, auditoría de licencias, marcas y plantillas de GitHub.

@@ -14,8 +14,10 @@
 ---
 <!-- cabecera:fin -->
 
+![Estándar pedagógico](../assets/docs/estandar-pedagogico.svg)
+
 Cada clase teórica desarrollada: mínimo 5.000 palabras sustantivas, con objetivo, prerrequisitos, definición simple y formal, fundamentos, ejemplos originales graduados, errores frecuentes, comparación, diagramas SVG originales útiles, ejercicios con solución y criterios, glosario, referencias verificadas, evaluación y conexiones. Cada bloque desarrollado incluye guía de al menos 5.000 palabras sin repetir las clases. Microprácticas de audio, conversación, señas y tarjetas son complementarias y no requieren inflarse a esa extensión. 
 Distinguir MCER A1–C2 de equivalencias orientativas: no declarar equivalencias oficiales con HSK, JLPT, TOPIK u otros sin fuentes. Diseñar descriptores por destreza. Enseñar ortografía, producción, percepción, pragmática, cultura y variación según lengua; no imponer categorías gramaticales de español. Lenguas de señas requieren video e interacción visogestual; no pronunciación oral. Lenguas indígenas requieren participación comunitaria, grafemarios contextualizados y consentimiento. Latín prioriza lectura histórica y filología. Diseñar recursos para infancia, escolares, adultos, mayores, hablantes de herencia, autoaprendizaje y necesidades de accesibilidad; evaluar sin patologizar acento ni diversidad.
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

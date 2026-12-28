@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Alcance ampliado: cotejo con el prompt maestro](../assets/docs/alcance-ampliado.svg)
+
 El [prompt maestro](../PROMPT-MAESTRO.md) vigente es más amplio que el catálogo reconstruido. Esta página compara cada sección con lo que existe. **No se borró nada**; las diferencias son trabajo pendiente o decisiones por tomar.
 
 | Sección | Qué pide | Estado | Observación |
@@ -68,4 +70,4 @@ Los bloques nuevos están propuestos en [Propuesta de bloques](PROPUESTA-BLOQUES
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

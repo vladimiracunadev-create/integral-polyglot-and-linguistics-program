@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Aprobación del programa](../assets/docs/aprobacion.svg)
+
 **Compuerta:** no se desarrolla ninguna clase hasta que este programa sea aprobado.
 
 ## Qué se pide aprobar
@@ -51,4 +53,4 @@ A 5.000 palabras por clase, 2.105 clases suman unas **10.525.000 palabras**, y l
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>

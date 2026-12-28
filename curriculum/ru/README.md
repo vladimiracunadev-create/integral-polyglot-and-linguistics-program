@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Itinerario: Ruso](../../assets/docs/it-ru.svg)
+
 | Dato | Valor |
 |---|---|
 | Código | `ru` |
@@ -42,4 +44,4 @@
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](../../docs/ESTADOS.md) · [Ética y comunidades](../../docs/ETICA-Y-COMUNIDADES.md) · [Licencia](../../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](../../docs/SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](../../docs/FUENTES.md) · [Estados](../../docs/ESTADOS.md) · [Ética y comunidades](../../docs/ETICA-Y-COMUNIDADES.md) · [Licencia](../../LICENSE)</sub>

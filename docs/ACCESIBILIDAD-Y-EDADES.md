@@ -14,6 +14,8 @@
 ---
 <!-- cabecera:fin -->
 
+![Accesibilidad y edades](../assets/docs/accesibilidad-y-edades.svg)
+
 Principios de diseño que cada clase desarrollada deberá cumplir. Son criterios, no contenido ya existente.
 
 ## Por edad y trayectoria
@@ -43,4 +45,4 @@ Se evalúa la comunicación lograda, **sin patologizar el acento ni la diversida
 
 ---
 
-<sub>Material educativo en preparación. Ninguna clase está desarrollada ni validada aún. [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
+<sub>Material educativo en preparación: ninguna clase está desarrollada ni validada aún. No reemplaza docencia, certificación oficial ni acreditación profesional. [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) · [Política de fuentes](FUENTES.md) · [Estados](ESTADOS.md) · [Ética y comunidades](ETICA-Y-COMUNIDADES.md) · [Licencia](../LICENSE)</sub>
